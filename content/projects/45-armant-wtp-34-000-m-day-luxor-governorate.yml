@@ -1,0 +1,22 @@
+title_en: Armant WTP – 34,000 m³/day, Luxor Governorate
+title_ar: محطة مياه أرمنت – 34,000 م³/يوم، محافظة الأقصر
+section: automation
+type: wtp
+order: 45
+featured: false
+cover: /assets/uploads/projects/45.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Veolia Water Technologies Egypt</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>34,000 m³/day</strong><br>Location: <strong>Armant, Luxor Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2019–2020</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, manufacturing, FAT, NOPWASD test, SAT, programming and commissioning of the plant control panels, filter control desks, SCADA and communication system as a turnkey package, together with seven new MCCs.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 6 local control panels (LCP-01 to LCP-06) with Schneider Electric Modicon M340 PLCs, X80 I/O, a 10.4-inch Magelis HMI and a Connexium switch each, plus 12 filter control desks with Modicon M221 PLCs and 5.7-inch Magelis HMIs. Offered I/O capacity: 932 points in the LCPs (672 DI, 192 DO, 64 AI, 4 AO) and 62 points per filter desk.</li>
+  <li><strong>SCADA system:</strong> Schneider Electric Citect SCADA (now AVEVA Plant SCADA) with one server and two client workstations; the intake is linked to the plant by radio.</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>فيوليا لتكنولوجيا المياه – مصر</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>34,000 م³/يوم</strong><br>الموقع: <strong>أرمنت، محافظة الأقصر، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب</strong><br>السنة: <strong>2019–2020</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم وتصنيع واختبار المصنع (FAT) واختبار الهيئة القومية والاختبار في الموقع (SAT) وبرمجة وتشغيل لوحات التحكم ولوحات المرشحات ونظام SCADA والاتصالات بنظام تسليم المفتاح، إلى جانب سبع لوحات MCC جديدة.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 6 لوحات تحكم محلية (LCP-01 إلى LCP-06) بوحدات تحكم Schneider Electric Modicon M340 ووحدات إدخال وإخراج X80، وفي كل منها شاشة Magelis مقاس 10.4 بوصة ومبدّل شبكة Connexium، إضافة إلى 12 لوحة تحكم للمرشحات بوحدات Modicon M221 وشاشات Magelis مقاس 5.7 بوصة. سعة نقاط الإدخال والإخراج المعروضة: 932 نقطة في لوحات LCP ‏(672 DI و192 DO و64 AI و4 AO)، و62 نقطة لكل لوحة مرشح.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> برنامج Schneider Electric Citect SCADA (المعروف حاليًا باسم AVEVA Plant SCADA) بخادم واحد ومحطتي تشغيل، مع ربط المأخذ بالمحطة لاسلكيًا.</li>
+  </ol>

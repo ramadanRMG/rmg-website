@@ -1,0 +1,24 @@
+title_en: Ashment Extension WTP – 51,000 m³/day, Beni Suef Governorate
+title_ar: توسعات محطة مياه أشمنت – 51,000 م³/يوم، محافظة بني سويف
+section: automation
+type: wtp
+order: 51
+featured: false
+cover: /assets/uploads/projects/51.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>51,000 m³/day (extension)</strong><br>Location: <strong>Ashment, Nasser District, Beni Suef Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming and installation supervision of the filter control system and plant instrumentation, including the control philosophy and P&amp;ID.</p>
+  <ol>
+  <li><strong>Automation system:</strong> One master control panel with a Schneider Electric Modicon M340 PLC, X80 I/O, a 12-inch Harmony HMI and a 30-minute UPS, plus 8 filter control desks with Modicon M221 PLCs, TM3 I/O and digital displays, and an overflow alarm panel. Offered I/O capacity: 104 points in the master panel (64 DI, 32 DO, 8 AI) and 62 points per filter desk.</li>
+  <li><strong>Instrumentation (48 devices):</strong> 17 ultrasonic level transmitters, 21 float level switches, 9 pressure transmitters (8 for filter loss of head) and 1 ultrasonic flow meter.</li>
+  </ol>
+  <p>The panels and instruments passed visual inspection at RMG with Arab Contractors on 23 March 2025, and NOPWASD's testing department inspected the level transmitters and float switches on 25 May 2025.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>51,000 م³/يوم (توسعات)</strong><br>الموقع: <strong>أشمنت، مركز ناصر، محافظة بني سويف، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (حياة كريمة)</strong><br>السنة: <strong>2024–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد وبرمجة منظومة التحكم في المرشحات وأجهزة القياس بالمحطة والإشراف على تركيبها، بما في ذلك فلسفة التشغيل ومخطط P&amp;ID.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بوحدة تحكم Schneider Electric Modicon M340 ووحدات X80 وشاشة Harmony مقاس 12 بوصة ووحدة UPS لمدة 30 دقيقة، إضافة إلى 8 ترابيزات تحكم للمرشحات بوحدات Modicon M221 ووحدات TM3 وشاشات عرض رقمية، ولوحة إنذار للفائض. سعة نقاط الإدخال والإخراج المعروضة: 104 نقاط في اللوحة الرئيسية (64 DI و32 DO و8 AI)، و62 نقطة لكل ترابيزة مرشح.</li>
+  <li><strong>أجهزة القياس (48 جهازًا):</strong> 17 جهاز قياس منسوب بالموجات فوق الصوتية، و21 مفتاح منسوب عوامي، و9 أجهزة قياس ضغط (منها 8 لفاقد الضاغط في المرشحات)، وجهاز قياس تصرف بالموجات فوق الصوتية.</li>
+  </ol>
+  <p>اجتازت اللوحات وأجهزة القياس الفحص الظاهري في مقر RMG بحضور المقاولون العرب في 23 مارس 2025، وفحصت إدارة الاختبارات بالهيئة القومية أجهزة قياس المنسوب ومفاتيح العوامات في 25 مايو 2025.</p>

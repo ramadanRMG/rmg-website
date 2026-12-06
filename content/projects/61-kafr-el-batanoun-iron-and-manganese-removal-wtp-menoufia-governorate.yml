@@ -1,0 +1,20 @@
+title_en: Kafr El-Batanoun (Iron and Manganese Removal) WTP – Menoufia Governorate
+title_ar: محطة مياه كفر البتانون (إزالة الحديد والمنجنيز) – محافظة المنوفية
+section: automation
+type: wtp
+order: 61
+featured: false
+cover: /assets/uploads/projects/61.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Location: <strong>Kafr El-Batanoun, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (iron and manganese removal)</strong><br>Year: <strong>2017–2018</strong></p>
+  <p><strong>Scope of work:</strong><br>Maintenance, repair and rehabilitation of the electromechanical works of the plant filters, awarded by the water company through a public tender in November 2017 and extended by an additional works order in 2018, including design, supply, programming and testing of a new filter control system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> four panels with Schneider Electric Modicon M221 PLCs: a main control panel with a 5.7-inch HMI and an 8-port Ethernet switch, controlling the backwash pumps, blowers and motorised valves, and three filter control desks handling the pneumatic and regulating valves of each filter. 180 installed I/O points (96 DI, 64 DO, 12 AI, 8 AO).</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالمنوفية</strong><br>الموقع: <strong>كفر البتانون، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (إزالة الحديد والمنجنيز)</strong><br>السنة: <strong>2017–2018</strong></p>
+  <p><strong>نطاق العمل:</strong><br>صيانة وإصلاح وإعادة تأهيل الأعمال الكهروميكانيكية لمرشحات المحطة، وقد أسندتها شركة المياه عبر مناقصة عامة في نوفمبر 2017 وزيدت بأمر أعمال إضافية عام 2018، وتشمل تصميم منظومة تحكم جديدة للمرشحات وتوريدها وبرمجتها واختبارها.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> أربع لوحات بحاكمات Schneider Electric Modicon M221: لوحة تحكم رئيسية بشاشة HMI مقاس 5.7 بوصة ومحوّل Ethernet بثمانية منافذ، تتحكم في طلمبات ونوافخ الغسيل العكسي والمحابس الكهربائية، وثلاث ترابيزات تحكم للمرشحات تتحكم في المحابس الهوائية ومحابس التنظيم لكل مرشح. إجمالي نقاط الدخل والخرج المركّبة 180 نقطة (96 دخلًا رقميًا، و64 خرجًا رقميًا، و12 دخلًا تناظريًا، و8 خروج تناظرية).</li>
+  </ol>

@@ -1,0 +1,22 @@
+title_en: New El-Nasriya WWTP – 7,000 m³/day, Faraskour, Damietta Governorate
+title_ar: محطة معالجة الصرف الصحي بالناصرية الجديدة – 7,000 م³/يوم، فارسكور، محافظة دمياط
+section: automation
+type: wwtp
+order: 76
+featured: false
+cover: /assets/uploads/projects/76.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Damietta Water and Wastewater Company</strong><br>Capacity: <strong>7,000 m³/day</strong><br>Location: <strong>New El-Nasriya, Faraskour, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (SBR), Sustainable Rural Sanitation Services Program (SRSSP)</strong><br>Year: <strong>2022–2023</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation and commissioning of the plant control and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 PLC panels, each with a Schneider Electric Modicon M340 PLC with X80 I/O and a 12.1-inch Harmony touch-screen HMI. PLC 1 covers the screens, grit removal, equalization and SBR tanks with their blowers; PLC 2 covers the sludge, dewatering, chlorination and treated-water areas. Together they provide 512 installed I/O points (320 DI, 128 DO, 48 AI, 16 AO).</li>
+  </ol>
+  <p>The control-system shop drawings were approved by the programme consultant on 15 January 2023.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بدمياط</strong><br>الطاقة: <strong>7,000 م³/يوم</strong><br>الموقع: <strong>الناصرية الجديدة، مركز فارسكور، محافظة دمياط، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي بنظام SBR، ضمن برنامج خدمات الصرف الصحي المستدامة بالمناطق الريفية (SRSSP)</strong><br>السنة: <strong>2022–2023</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم والمراقبة SCADA للمحطة وتوريده وتركيبه وتشغيله.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم، في كل منهما وحدة تحكم Schneider Electric Modicon M340 بوحدات دخل وخرج X80 وشاشة تشغيل لمسية Harmony مقاس 12.1 بوصة. تخدم اللوحة الأولى المصافي وإزالة الرمال وأحواض الموازنة وأحواض SBR ونوافخ الهواء الخاصة بها، وتخدم الثانية مناطق الحمأة ونزع المياه والكلورة والمياه المعالجة. ويبلغ إجمالي نقاط الدخل والخرج المركبة 512 نقطة (320 دخلًا رقميًا، و128 خرجًا رقميًا، و48 دخلًا تناظريًا، و16 خرجًا تناظريًا).</li>
+  </ol>
+  <p>اعتمد استشاري البرنامج الرسومات التنفيذية لنظام التحكم في 15 يناير 2023.</p>

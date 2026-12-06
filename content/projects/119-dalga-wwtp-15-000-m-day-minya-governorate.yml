@@ -1,0 +1,22 @@
+title_en: Dalga WWTP – 15,000 m³/day, Minya Governorate
+title_ar: محطة معالجة الصرف الصحي بدلجا – 15,000 م³/يوم، محافظة المنيا
+section: automation
+type: wwtp
+order: 119
+featured: false
+cover: /assets/uploads/projects/119.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>15,000 m³/day</strong><br>Location: <strong>Dalga, Deir Mawas, Minya Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and PLC/HMI programming of the plant control system with spare parts, plus supervision of installation and commissioning.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 IP54 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 504 installed I/O points (320 DI, 128 DO, 40 AI, 16 AO).</li>
+  </ol>
+  <p>NOPWASD's Testing and Industrial Control Department inspected both panels in August 2025 and found them compliant with the approved technical offer.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>فاباج (VA TECH WABAG)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>15,000 م³/يوم</strong><br>الموقع: <strong>دلجا، مركز ديرمواس، محافظة المنيا، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2025</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المحطة وبرمجة وحدات PLC وشاشات HMI مع قطع الغيار، إلى جانب الإشراف على التركيب والتشغيل.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم بدرجة حماية IP54 بوحدات Schneider Electric Modicon M340، في كل منهما شاشة HMI لمسية مقاس 12 بوصة، ومربوطتان عبر مبدّلات شبكة Modicon مُدارة بمنافذ ألياف ضوئية أحادية النمط. إجمالي 504 نقطة إدخال وإخراج مركّبة (320 DI، و128 DO، و40 AI، و16 AO).</li>
+  </ol>
+  <p>فحصت إدارة الاختبارات والرقابة على الصناعة بالهيئة القومية لمياه الشرب والصرف الصحي اللوحتين في أغسطس 2025، وثبتت مطابقتهما للعرض الفني المعتمد.</p>

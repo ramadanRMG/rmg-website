@@ -1,0 +1,24 @@
+title_en: El-Sharouna WWTP – Edfu, Aswan Governorate
+title_ar: محطة معالجة الصرف الصحي بقرية الشراونة – إدفو، محافظة أسوان
+section: automation
+type: wwtp
+order: 84
+featured: false
+cover: /assets/uploads/projects/84.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Aircraft Factory, Arab Organization for Industrialization (AOI)</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>El-Sharouna village, Edfu, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant, Haya Karima initiative</strong><br>Year: <strong>2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and commissioning of the plant control and monitoring system and its instrumentation, with spare parts.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 PLC control panels (IP54) with Schneider Electric Modicon M340 PLCs and Schneider Electric HMIs.</li>
+  <li><strong>Instrumentation (44 devices):</strong> 4 flow meters (1 open-channel, 1 ultrasonic and 2 electromagnetic), 6 ultrasonic level meters, 1 pressure transmitter, 15 pressure switches, 15 pressure gauges, and 3 analysers (2 dissolved oxygen and 1 pH).</li>
+  </ol>
+  <p>The 2 control panels and all 44 instruments passed the NOPWASD inspection on 3 May 2026 and were found to conform to the approved technical offer.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>مصنع الطائرات، الهيئة العربية للتصنيع</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>قرية الشراونة، مركز إدفو، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي ضمن مبادرة حياة كريمة</strong><br>السنة: <strong>2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد نظام التحكم الآلي والمراقبة وأجهزة القياس للمحطة وتشغيلها، مع قطع الغيار.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم بدرجة حماية IP54، بوحدات تحكم Schneider Electric Modicon M340 وشاشات تشغيل من Schneider Electric.</li>
+  <li><strong>أجهزة القياس (44 جهازًا):</strong> 4 أجهزة لقياس التدفق (جهاز للقنوات المفتوحة، وجهاز بالموجات فوق الصوتية، وجهازان كهرومغناطيسيان)، و6 أجهزة لقياس المنسوب بالموجات فوق الصوتية، وجهاز لقياس الضغط، و15 مفتاح ضغط، و15 مقياس ضغط، و3 محللات (جهازان للأكسجين الذائب وجهاز للأس الهيدروجيني).</li>
+  </ol>
+  <p>اجتازت لوحتا التحكم وأجهزة القياس الأربعة والأربعون فحص الهيئة القومية لمياه الشرب والصرف الصحي في 3 مايو 2026، وثبتت مطابقتها للعرض الفني المعتمد.</p>

@@ -1,0 +1,20 @@
+title_en: Deshna Extension WTP – Qena Governorate
+title_ar: توسعات محطة مياه دشنا – محافظة قنا
+section: automation
+type: wtp
+order: 44
+featured: false
+cover: /assets/uploads/projects/44.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Veolia Water Technologies Egypt</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Deshna, Qena Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension)</strong><br>Year: <strong>2019</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, engineering, supply, installation and commissioning of the filter control desks, the control and monitoring panels and four low-voltage MCCs.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 6 filter control desks (FCDs), each with a Schneider Electric Modicon M221 PLC, TM3 I/O expansion and a Magelis touch HMI, controlling the filter inlet, outlet and backwash valves and the filter level and pressure signals. Two control and monitoring panels with Modicon M221 PLCs: the filter master panel (backwash pumps and air blowers) and the sludge treatment panel (sludge pumps, motorised penstocks and valves), the latter with its own HMI. RMG also built 4 MCCs for the treated water, sludge treatment and multiflow areas.</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>فيوليا لتكنولوجيا المياه – مصر</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>دشنا، محافظة قنا، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (توسعات)</strong><br>السنة: <strong>2019</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم وهندسة وتوريد وتركيب وتشغيل لوحات التحكم في المرشحات ولوحات التحكم والمراقبة وأربع لوحات MCC للجهد المنخفض.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 6 لوحات تحكم للمرشحات (FCD)، في كل منها وحدة تحكم Schneider Electric Modicon M221 مع وحدات توسعة TM3 وشاشة لمس Magelis، للتحكم في محابس الدخول والخروج والغسيل العكسي وقراءة إشارات المنسوب والضغط. ولوحتا تحكم ومراقبة بوحدات Modicon M221: اللوحة الرئيسية للمرشحات (طلمبات الغسيل العكسي ونافخات الهواء)، ولوحة معالجة الحمأة (طلمبات الحمأة والبوابات والمحابس الكهربائية) مزودة بشاشة خاصة بها. كما نفذت RMG أربع لوحات MCC لمناطق المياه المرشحة ومعالجة الحمأة والـ Multiflow.</li>
+  </ol>

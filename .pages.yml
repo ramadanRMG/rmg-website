@@ -1,0 +1,112 @@
+# Pages CMS dashboard config (https://app.pagescms.org)
+media:
+  input: assets/uploads
+  output: /assets/uploads
+  categories: [image]
+  rename: safe
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: projects
+    label: المشاريع (Projects)
+    type: collection
+    path: content/projects
+    filename: '{title_en}.yml'
+    create:
+      label: إضافة مشروع جديد
+    view:
+      primary: title_ar
+      fields: [title_ar, section, type, featured]
+      search: [title_ar, title_en]
+      sort: [order, title_ar]
+      default:
+        sort: order
+        order: desc
+    fields:
+      - name: title_ar
+        label: اسم المشروع (عربي)
+        type: string
+        required: true
+      - name: title_en
+        label: Project title (English)
+        type: string
+        required: true
+      - name: section
+        label: القسم الرئيسي
+        type: select
+        required: true
+        default: automation
+        options:
+          values:
+            - { value: automation, label: الأتمتة (Automation) }
+            - { value: electromechanical, label: الكهروميكانيكا (Electromechanical) }
+      - name: type
+        label: القسم الفرعي
+        type: select
+        required: true
+        default: wwtp
+        options:
+          values:
+            - { value: wwtp, label: محطات المعالجة (Wastewater treatment) }
+            - { value: wtp, label: محطات التنقية (Water treatment) }
+            - { value: lifting, label: محطات الرفع / الروافع (Pumping stations) }
+      - name: order
+        label: ترتيب الظهور
+        description: الرقم الأكبر يظهر أولًا. المشاريع الحالية من 8 إلى 133؛ اكتب رقمًا أكبر من 133 ليظهر المشروع الجديد في الأول.
+        type: number
+        default: 200
+      - name: featured
+        label: يظهر في الصفحة الرئيسية
+        description: أول 6 مشاريع مختارة فقط تظهر في الرئيسية.
+        type: boolean
+        default: false
+      - name: draft
+        label: مسودة (لا يظهر على الموقع)
+        type: boolean
+        default: false
+      - name: cover
+        label: صورة الغلاف
+        description: صورة أفقية واضحة. الموقع يصغّرها تلقائيًا.
+        type: image
+      - name: gallery
+        label: صور إضافية للمشروع
+        type: image
+        options:
+          multiple: { max: 20 }
+          unique: true
+      - name: body_ar
+        label: وصف المشروع (عربي)
+        type: rich-text
+        options:
+          format: html
+          media: false
+      - name: body_en
+        label: Project description (English)
+        type: rich-text
+        options:
+          format: html
+          media: false
+
+  - name: settings
+    label: بيانات الشركة (Settings)
+    type: file
+    path: content/settings.yml
+    operations: false
+    fields:
+      - { name: founded_year, label: سنة التأسيس (سنوات الخبرة تُحسب تلقائيًا منها), type: number }
+      - { name: clients_count, label: عدد العملاء, type: number }
+      - { name: largest_plant_ar, label: أكبر محطة (عربي), type: string }
+      - { name: largest_plant_en, label: Largest plant (English), type: string }
+      - { name: email, label: البريد الإلكتروني, type: string }
+      - { name: phone_1, label: رقم التليفون 1, type: string }
+      - { name: phone_2, label: رقم التليفون 2, type: string }
+      - { name: address_cairo_ar, label: عنوان القاهرة (عربي), type: string }
+      - { name: address_cairo_en, label: Cairo address (English), type: string }
+      - { name: address_riyadh_ar, label: عنوان الرياض (عربي), type: string }
+      - { name: address_riyadh_en, label: Riyadh address (English), type: string }
+      - { name: hours_ar, label: مواعيد العمل (عربي), type: string }
+      - { name: hours_en, label: Working hours (English), type: string }
+      - { name: linkedin, label: رابط صفحة LinkedIn للشركة, type: string }

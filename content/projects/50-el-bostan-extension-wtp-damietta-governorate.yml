@@ -1,0 +1,22 @@
+title_en: El-Bostan Extension WTP – Damietta Governorate
+title_ar: توسعات محطة مياه البستان – محافظة دمياط
+section: automation
+type: wtp
+order: 50
+featured: false
+cover: /assets/uploads/projects/50.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Damietta Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension)</strong><br>Year: <strong>2023–2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and installation supervision of the filter control and instrumentation system, as per the approved technical offer.</p>
+  <ol>
+  <li><strong>Automation system:</strong> One main control panel in the filter building with a Schneider Electric Modicon M340 PLC, X80 I/O and a 10-inch HMI, controlling the backwash pumps and air blowers, plus 8 filter control desks (IP54) with Schneider Electric Modicon M221 PLCs, TM3 I/O, level and loss-of-head indicators and 5.7-inch HMIs. Offered I/O capacity: 140 points in the main panel (64 DI, 64 DO, 8 AI, 4 AO) and 64 points per filter desk.</li>
+  <li><strong>Instrumentation (17 devices):</strong> 8 ultrasonic level transmitters, 8 loss-of-head pressure transmitters and 1 ultrasonic flow meter (DN 1000).</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>محافظة دمياط، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (توسعات)</strong><br>السنة: <strong>2023–2024</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المرشحات وأجهزة القياس والإشراف على تركيبها، وفقًا للعرض الفني المعتمد.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بمبنى المرشحات بوحدة تحكم Schneider Electric Modicon M340 ووحدات X80 وشاشة مقاس 10 بوصات، للتحكم في طلمبات الغسيل العكسي ونافخات الهواء، إضافة إلى 8 ترابيزات تحكم للمرشحات (IP54) بوحدات تحكم Schneider Electric Modicon M221 ووحدات TM3 ومبيّنات للمنسوب وفاقد الضاغط وشاشات مقاس 5.7 بوصة. سعة نقاط الإدخال والإخراج المعروضة: 140 نقطة في اللوحة الرئيسية (64 DI و64 DO و8 AI و4 AO)، و64 نقطة لكل ترابيزة مرشح.</li>
+  <li><strong>أجهزة القياس (17 جهازًا):</strong> 8 أجهزة قياس منسوب بالموجات فوق الصوتية، و8 أجهزة قياس ضغط لفاقد الضاغط، وجهاز قياس تصرف بالموجات فوق الصوتية قطر 1000 مم.</li>
+  </ol>

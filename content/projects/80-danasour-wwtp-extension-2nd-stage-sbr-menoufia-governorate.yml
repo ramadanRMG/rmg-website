@@ -1,0 +1,24 @@
+title_en: Danasour WWTP Extension (2nd-stage SBR) – Menoufia Governorate
+title_ar: توسعات محطة معالجة الصرف الصحي بدناصور (المرحلة الثانية SBR) – محافظة المنوفية
+section: automation
+type: wwtp
+order: 80
+featured: false
+cover: /assets/uploads/projects/80.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Location: <strong>Danasour, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant extension (SBR)</strong><br>Year: <strong>2022–2023</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation and commissioning of the control system for the plant extension, including the control panel and UPS, and its integration into the existing plant SCADA.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC with X80 I/O, a 12.1-inch Harmony touch-screen HMI, an Ethernet switch and a 60-minute UPS, controlling the second-stage SBR blowers, air valves, excess-sludge pumps and decanter, with level, DO, pH, conductivity and temperature measurements.</li>
+  <li><strong>SCADA system:</strong> The extension was added to the plant's existing SCADA application.</li>
+  </ol>
+  <p>The field signals were connected and tested in early May 2023, and a works-completion record signed on site on 24 May 2023 confirms that the whole system was operated from the HMI.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالمنوفية</strong><br>الموقع: <strong>دناصور، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>توسعات محطة معالجة صرف صحي بنظام SBR</strong><br>السنة: <strong>2022–2023</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد نظام التحكم لتوسعات المحطة وتركيبه وتشغيله، بما في ذلك لوحة التحكم ومصدر الطاقة غير المنقطعة، وربطه بنظام SCADA القائم في المحطة.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بوحدة تحكم Schneider Electric Modicon M340 بوحدات دخل وخرج X80، وشاشة تشغيل لمسية Harmony مقاس 12.1 بوصة، ومحوّل شبكة Ethernet، ومصدر طاقة غير منقطعة يكفي 60 دقيقة، للتحكم في نوافخ الهواء ومحابس الهواء وطلمبات الحمأة الزائدة والديكانتر في المرحلة الثانية SBR، مع قياسات المنسوب والأكسجين الذائب والأس الهيدروجيني والتوصيلية ودرجة الحرارة.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> أُضيفت التوسعات إلى تطبيق SCADA القائم في المحطة.</li>
+  </ol>
+  <p>جرى توصيل الإشارات الميدانية واختبارها في أوائل مايو 2023، ويثبت محضر إنهاء أعمال وُقّع في الموقع في 24 مايو 2023 تشغيل المنظومة بالكامل من شاشة التشغيل.</p>

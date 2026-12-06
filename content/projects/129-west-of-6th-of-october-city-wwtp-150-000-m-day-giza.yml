@@ -1,0 +1,24 @@
+title_en: West of 6th of October City WWTP – 150,000 m³/day, Giza
+title_ar: محطة معالجة الصرف الصحي بغرب مدينة السادس من أكتوبر – 150,000 م³/يوم، الجيزة
+section: automation
+type: wwtp
+order: 129
+featured: true
+cover: /assets/uploads/projects/129.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>Electrical contractor: <strong>Fine Peak Electrical &amp; Industrial Constructions</strong><br>End user: <strong>6th of October City Development Authority</strong><br>Capacity: <strong>150,000 m³/day</strong><br>Location: <strong>West of 6th of October City, Giza Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2021–2023</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming and installation supervision of the control panels, filter control desks, SCADA system, fibre optic network and all plant instrumentation, including P&amp;IDs, the operating philosophy and the links to the low-voltage panels.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 8 main control panels with Schneider Electric Modicon M340 PLCs (inlet works, three aeration and sedimentation streams, blowers, sludge and tertiary treatment), 9 remote I/O panels and 24 filter control desks with Modicon M241 PLCs and Magelis HMIs, on an Ethernet network with fibre optic links for runs over 90 m.</li>
+  <li><strong>SCADA system:</strong> AVEVA Plant SCADA with 2 redundant servers, 2 clients and a historian server (5,000 tags).</li>
+  <li><strong>Instrumentation (103 devices):</strong> 14 open-channel flow meters, 3 ultrasonic flow meters, 6 air flow meters, 36 ultrasonic level transmitters, 6 differential level transmitters, 3 sludge blanket meters, 13 level switches, 1 pressure transmitter, 4 pressure switches and 17 analysers (12 dissolved oxygen, 2 pH, 2 conductivity, 1 turbidity).</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>مقاول الأعمال الكهربائية: <strong>شركة فاين بيك للتركيبات الكهربائية والصناعية</strong><br>المستخدم النهائي: <strong>جهاز تنمية مدينة السادس من أكتوبر</strong><br>الطاقة: <strong>150,000 م³/يوم</strong><br>الموقع: <strong>غرب مدينة السادس من أكتوبر، محافظة الجيزة، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2021–2023</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد وبرمجة لوحات التحكم وترابيزات تشغيل الفلاتر ونظام المراقبة SCADA وشبكة الألياف الضوئية وجميع أجهزة القياس بالمحطة والإشراف على تركيبها، بما في ذلك إعداد لوحات P&amp;ID وفلسفة التشغيل والربط مع لوحات الجهد المنخفض.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 8 لوحات تحكم رئيسية بوحدات PLC من طراز Modicon M340 من شنايدر إلكتريك (أعمال المدخل، وخطوط التهوية والترسيب الثلاثة، والنوافخ، والحمأة، والمعالجة الثلاثية)، و9 لوحات دخل وخرج عن بُعد، و24 ترابيزة تشغيل فلاتر بوحدات Modicon M241 وشاشات Magelis، على شبكة Ethernet مع وصلات ألياف ضوئية للمسافات الأطول من 90 مترًا.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> AVEVA Plant SCADA بخادمين احتياطيين ومحطتي عميل وخادم أرشفة (5,000 نقطة).</li>
+  <li><strong>أجهزة القياس (103 أجهزة):</strong> 14 جهاز قياس تصرف للقنوات المفتوحة، و3 أجهزة قياس تصرف بالموجات فوق الصوتية، و6 أجهزة قياس تصرف هواء، و36 جهاز قياس منسوب بالموجات فوق الصوتية، و6 أجهزة قياس فرق منسوب، و3 أجهزة قياس منسوب الحمأة، و13 مفتاح منسوب، وجهاز قياس ضغط، و4 مفاتيح ضغط، و17 جهاز تحليل (12 للأكسجين الذائب، و2 للأس الهيدروجيني، و2 للتوصيلية، و1 للعكارة).</li>
+  </ol>

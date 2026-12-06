@@ -1,0 +1,22 @@
+title_en: El-Robiki Industrial WWTP – 24,000 m³/day (phases 1 and 2), Leather City, Cairo
+title_ar: محطة معالجة الصرف الصناعي بالروبيكي – 24,000 م³/يوم (المرحلتان الأولى والثانية)، مدينة الجلود، القاهرة
+section: automation
+type: wwtp
+order: 93
+featured: false
+cover: /assets/uploads/projects/93.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Kharafi National</strong><br>End user: <strong>Industrial Development Authority (IDA)</strong><br>Capacity: <strong>24,000 m³/day (phases 1 and 2)</strong><br>Location: <strong>El-Robiki Leather City, Badr City, Cairo Governorate, Egypt</strong><br>Project type: <strong>Industrial wastewater treatment plant – rehabilitation and expansion</strong><br>Year: <strong>2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Rehabilitation and reprogramming of the existing control panels and SCADA for phase 1, supply, installation and commissioning of new control panels, SCADA and instrumentation for phase 2, and rehabilitation of the filter press system including its automation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 14 PLC control panels (8 for phase 1, 6 for phase 2), each with a Schneider Electric Modicon M340 PLC and a 15-inch touch HMI. 4,940 installed I/O points (3,520 DI, 1,216 DO, 192 AI, 12 AO).</li>
+  <li><strong>SCADA system:</strong> AVEVA InTouch with 10,000 tags: SCADA server, engineering and operator workstations and a 60-inch overview screen in the central control room, linked to the panels over a fibre-optic ring.</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>الخرافي ناشيونال</strong><br>المستخدم النهائي: <strong>الهيئة العامة للتنمية الصناعية</strong><br>الطاقة: <strong>24,000 م³/يوم (المرحلتان الأولى والثانية)</strong><br>الموقع: <strong>مدينة الجلود بالروبيكي، مدينة بدر، محافظة القاهرة، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صناعي – إعادة تأهيل وتوسعة</strong><br>السنة: <strong>2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>إعادة تأهيل لوحات التحكم ونظام SCADA القائمة وإعادة برمجتها للمرحلة الأولى، وتوريد لوحات تحكم ونظام SCADA وأجهزة قياس جديدة للمرحلة الثانية وتركيبها وتشغيلها، وإعادة تأهيل منظومة مكابس الحمأة (Filter Press) بما فيها أعمال التحكم الآلي.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 14 لوحة تحكم PLC (8 للمرحلة الأولى و6 للمرحلة الثانية)، في كل منها وحدة تحكم منطقي Schneider Electric Modicon M340 وشاشة HMI لمسية مقاس 15 بوصة، بإجمالي 4,940 نقطة إدخال وإخراج مركّبة (3,520 DI و1,216 DO و192 AI و12 AO).</li>
+  <li><strong>نظام المراقبة SCADA:</strong> AVEVA InTouch بسعة 10,000 نقطة (Tag): خادم SCADA ومحطتا هندسة وتشغيل وشاشة عرض عامة مقاس 60 بوصة في غرفة التحكم المركزية، مرتبطة باللوحات عبر حلقة من الألياف الضوئية.</li>
+  </ol>

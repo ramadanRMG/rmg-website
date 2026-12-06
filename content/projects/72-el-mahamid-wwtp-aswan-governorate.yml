@@ -1,0 +1,26 @@
+title_en: El-Mahamid WWTP – Aswan Governorate
+title_ar: محطة معالجة الصرف الصحي بالمحاميد – محافظة أسوان
+section: automation
+type: wwtp
+order: 72
+featured: false
+cover: /assets/uploads/projects/72.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Devash Control Systems (DCS)</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>El-Mahamid, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2019–2021</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming and commissioning of the control panels, instrumentation and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC, linked to zone control panels with Modicon M221 controllers and TM3 expansion modules covering the inlet works, grit removal and disc filters, sedimentation and sludge, supernatant, surface aerators, thickeners and treated-water pumping.</li>
+  <li><strong>SCADA system:</strong> Vijeo Citect (now AVEVA Plant SCADA) on a dedicated operator workstation.</li>
+  <li><strong>Instrumentation:</strong> flow meters (open-channel and ultrasonic), level and differential level meters, and pH and conductivity analysers.</li>
+  </ol>
+  <p>A works-completion record dated 20 February 2021 confirms that the control and monitoring system was completed and tested on site.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>ديفاش لنظم التحكم (DCS)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>المحاميد، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2019–2021</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم لوحات التحكم وأجهزة القياس ونظام المراقبة SCADA وتوريدها وتركيبها وبرمجتها وتشغيلها.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بوحدة تحكم Schneider Electric Modicon M340، مرتبطة بلوحات تحكم للمناطق بوحدات Modicon M221 ووحدات توسعة TM3، تغطي أعمال المدخل، وإزالة الرمال والمرشحات القرصية، والترسيب والحمأة، والسائل الطافي، والمهويات السطحية، والمكثفات، وطلمبات المياه المعالجة.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> برنامج Vijeo Citect (المعروف حاليًا باسم AVEVA Plant SCADA) على محطة تشغيل مخصصة.</li>
+  <li><strong>أجهزة القياس:</strong> أجهزة لقياس التدفق (للقنوات المفتوحة وبالموجات فوق الصوتية)، وأجهزة لقياس المنسوب وفرق المنسوب، ومحللات للأس الهيدروجيني والتوصيلية.</li>
+  </ol>
+  <p>يثبت محضر إنهاء أعمال مؤرخ في 20 فبراير 2021 استكمال منظومة التحكم والمراقبة واختبارها في الموقع.</p>

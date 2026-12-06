@@ -1,0 +1,22 @@
+title_en: Nagrig WWTP – Gharbia Governorate
+title_ar: محطة معالجة الصرف الصحي بنجريج – محافظة الغربية
+section: automation
+type: wwtp
+order: 81
+featured: false
+cover: /assets/uploads/projects/81.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Gharbia Water and Wastewater Company</strong><br>Location: <strong>Nagrig, Gharbia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2023–2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming and commissioning of the plant control and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 PLC panels (the air-blower panel and the supernatant pumping-station panel), each with a conformal-coated Schneider Electric Modicon M340 PLC with X80 I/O and a 12.1-inch coated Harmony touch-screen HMI. The panels provide 552 installed I/O points (384 DI, 128 DO, 40 AI), including signals from the plant's flow, level, pressure, DO, MLSS, pH, conductivity and chlorine measurements.</li>
+  <li><strong>SCADA system:</strong> Citect SCADA (now AVEVA Plant SCADA) server licensed for 1,500 points.</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالغربية</strong><br>الموقع: <strong>نجريج، محافظة الغربية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2023–2024</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم والمراقبة SCADA للمحطة وتوريده وبرمجته وتشغيله.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم (لوحة نوافخ الهواء ولوحة محطة رفع السائل الطافي)، في كل منهما وحدة تحكم Schneider Electric Modicon M340 مطلية بطبقة حماية، بوحدات دخل وخرج X80، وشاشة تشغيل لمسية Harmony مطلية مقاس 12.1 بوصة. ويبلغ إجمالي نقاط الدخل والخرج المركبة 552 نقطة (384 دخلًا رقميًا، و128 خرجًا رقميًا، و40 دخلًا تناظريًا)، تشمل إشارات قياسات التدفق والمنسوب والضغط والأكسجين الذائب وتركيز المواد الصلبة المعلقة (MLSS) والأس الهيدروجيني والتوصيلية والكلور.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> خادم Citect SCADA (المعروف حاليًا باسم AVEVA Plant SCADA) بترخيص سعته 1,500 نقطة.</li>
+  </ol>

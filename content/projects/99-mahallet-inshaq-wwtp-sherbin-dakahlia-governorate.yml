@@ -1,0 +1,22 @@
+title_en: Mahallet Inshaq WWTP – Sherbin, Dakahlia Governorate
+title_ar: محطة معالجة الصرف الصحي بمحلة إنجاق – شربين، محافظة الدقهلية
+section: automation
+type: wwtp
+order: 99
+featured: false
+cover: /assets/uploads/projects/99.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Hassan Allam Construction</strong><br>End user: <strong>Dakahlia Water and Wastewater Company</strong><br>Location: <strong>Mahallet Inshaq village, Sherbin, Dakahlia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (MBBR) – Haya Karima initiative</strong><br>Year: <strong>2024–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control system and instrumentation, delivered together with the El-Wekala and El-Sheikh Attia plants of the same package.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 3 PLC control panels (a main panel and 2 remote panels), each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, linked over a fibre-optic network, covering the inlet works and drum screens, balancing tank, MBBR reactors and blowers, sludge pumping and thickening and the treated-effluent pumping station, with about 460 engineered I/O signals.</li>
+  </ol>
+  <p>The instruments for the three Sherbin plants passed inspection on 2 August and 3 November 2026, witnessed by Hassan Allam Construction and the consultant.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>حسن علام للإنشاءات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالدقهلية</strong><br>الموقع: <strong>قرية محلة إنجاق، مركز شربين، محافظة الدقهلية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (MBBR) – مبادرة حياة كريمة</strong><br>السنة: <strong>2024–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم وأجهزة القياس بالمحطة وتوريده وبرمجته واختباره وتشغيله، ضمن حزمة واحدة تضم محطتي الوكالة والشيخ عطية.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 3 لوحات تحكم PLC (لوحة رئيسية ولوحتان فرعيتان)، في كل منها وحدة تحكم منطقي Schneider Electric Modicon M340 مقوّاة وشاشة HMI لمسية مقاس 12.1 بوصة، مرتبطة عبر شبكة من الألياف الضوئية، تغطي أعمال المدخل والمصافي الأسطوانية وحوض الموازنة ومفاعلات MBBR والنوافخ وطلمبات الحمأة وتكثيفها ومحطة رفع المياه المعالجة، بإجمالي نحو 460 إشارة إدخال وإخراج.</li>
+  </ol>
+  <p>اجتازت أجهزة القياس الخاصة بمحطات شربين الثلاث الفحص يومي 2 أغسطس و3 نوفمبر 2026 بحضور حسن علام للإنشاءات والاستشاري.</p>

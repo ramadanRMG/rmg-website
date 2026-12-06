@@ -1,0 +1,26 @@
+title_en: Kafr Shukr WTP – 45,000 m³/day, Qalyubia Governorate
+title_ar: محطة مياه كفر شكر – 45,000 م³/يوم، محافظة القليوبية
+section: automation
+type: wtp
+order: 53
+featured: false
+cover: /assets/uploads/projects/53.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Capacity: <strong>45,000 m³/day</strong><br>Location: <strong>Kafr Shukr, Qalyubia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (Haya Karima)</strong><br>Year: <strong>2023–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming, testing and installation supervision of the plant PLC control system, SCADA and instrumentation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 7 control panels with Schneider Electric Modicon M340 PLCs and X80 I/O for the raw water pumping station, treated water pumping station, filter house, sludge area, chlorine and chemical building, clarifiers and distribution shaft, and genset/transformer room, with 12.1-inch HMIs on the process panels, plus 6 filter control desks with Modicon M221 PLCs. Offered I/O capacity: 860 points in the control panels (576 DI, 192 DO, 72 AI, 20 AO) and 54 points per filter desk, linked over Connexium Ethernet switches.</li>
+  <li><strong>SCADA system:</strong> Schneider Electric Citect SCADA (now AVEVA Plant SCADA) server and client, 1,500 tags each.</li>
+  <li><strong>Instrumentation (30 devices):</strong> 13 ultrasonic level transmitters, 7 electrode level switches, 2 flow meters, 2 pressure transmitters and 6 analysers (pH, residual chlorine and turbidity).</li>
+  </ol>
+  <p>Plant operation from SCADA was tested successfully with Arab Contractors on 25 November 2026 (control system handover minutes).</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الجهاز التنفيذي لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>45,000 م³/يوم</strong><br>الموقع: <strong>كفر شكر، محافظة القليوبية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (حياة كريمة)</strong><br>السنة: <strong>2023–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد وبرمجة واختبار منظومة التحكم بوحدات PLC ونظام SCADA وأجهزة القياس بالمحطة والإشراف على تركيبها.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 7 لوحات تحكم بوحدات Schneider Electric Modicon M340 ووحدات X80 لمحطة رفع المياه العكرة، ومحطة رفع المياه المرشحة، ومبنى المرشحات، ومنطقة الحمأة، ومبنى الكلور والكيماويات، والمروقات وغرفة التوزيع، وغرفة المولد والمحولات، مع شاشات مقاس 12.1 بوصة على لوحات العمليات، إضافة إلى 6 ترابيزات تحكم للمرشحات بوحدات Modicon M221. سعة نقاط الإدخال والإخراج المعروضة: 860 نقطة في لوحات التحكم (576 DI و192 DO و72 AI و20 AO)، و54 نقطة لكل ترابيزة مرشح، مع ربطها عبر مبدّلات شبكة Connexium.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> خادم Schneider Electric Citect SCADA (المعروف حاليًا باسم AVEVA Plant SCADA) وعميل بسعة 1,500 نقطة لكل منهما.</li>
+  <li><strong>أجهزة القياس (30 جهازًا):</strong> 13 جهاز قياس منسوب بالموجات فوق الصوتية، و7 مفاتيح منسوب بالأقطاب، وجهازان لقياس التصرف، وجهازان لقياس الضغط، و6 محللات (الأس الهيدروجيني والكلور المتبقي والعكارة).</li>
+  </ol>
+  <p>اختُبر تشغيل المحطة من نظام SCADA بنجاح بحضور المقاولون العرب في 25 نوفمبر 2026، وفق محضر تسليم منظومة التحكم.</p>

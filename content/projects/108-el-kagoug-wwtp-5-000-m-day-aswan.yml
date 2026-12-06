@@ -1,0 +1,22 @@
+title_en: El-Kagoug WWTP – 5,000 m³/day, Aswan
+title_ar: محطة معالجة الصرف الصحي بالكاجوج – 5,000 م³/يوم، أسوان
+section: automation
+type: wwtp
+order: 108
+featured: false
+cover: /assets/uploads/projects/108.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Veolia Water Technologies</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>5,000 m³/day</strong><br>Location: <strong>El-Kagoug, Edfu, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Hardware and software engineering, supply, programming, installation supervision, testing and commissioning of the plant control system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 local control panels with Schneider Electric Modicon M340 PLCs and 12-inch HMIs: the main control panel (LCP-01) and the chlorination panel (LCP-02), each with a managed Ethernet switch and a fibre-optic link. 560 installed I/O points (384 DI, 128 DO, 32 AI, 16 AO), with digital displays on the panel doors for the field instruments.</li>
+  </ol>
+  <p>The automation technical submittal was approved in May 2025. The panels passed visual inspection at RMG on 22 December 2025, witnessed by Veolia, and were found to conform to the approved technical offer.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>فيوليا لتكنولوجيا المياه</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>5,000 م³/يوم</strong><br>الموقع: <strong>الكاجوج، مركز إدفو، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2025</strong></p>
+  <p><strong>نطاق العمل:</strong><br>الهندسة الكاملة للمكونات والبرمجيات، وتوريد نظام التحكم بالمحطة وبرمجته، والإشراف على تركيبه، واختباره وتشغيله.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم محليتان مزودتان بوحدات تحكم منطقي Schneider Electric Modicon M340 وشاشات HMI مقاس 12 بوصة: لوحة التحكم الرئيسية (LCP-01) ولوحة الكلورة (LCP-02)، وفي كل منهما محول إيثرنت مُدار ووصلة ألياف ضوئية. إجمالي نقاط الإدخال والإخراج المركبة 560 نقطة (384 DI و128 DO و32 AI و16 AO)، مع شاشات عرض رقمية على أبواب اللوحات لقراءات أجهزة القياس.</li>
+  </ol>
+  <p>اعتُمد المستند الفني لنظام التحكم في مايو 2025، واجتازت اللوحات الفحص الظاهري في مقر RMG يوم 22 ديسمبر 2025 بحضور ممثلي فيوليا، وثبتت مطابقتها للعرض الفني المعتمد.</p>

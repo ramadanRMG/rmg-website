@@ -1,0 +1,22 @@
+title_en: Nahtay WWTP Extension – 5,000–10,000 m³/day, Gharbia
+title_ar: توسعات محطة معالجة الصرف الصحي بنهطاي – 5,000–10,000 م³/يوم، الغربية
+section: automation
+type: wwtp
+order: 109
+featured: false
+cover: /assets/uploads/projects/109.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Development &amp; Housing Company for Utilities (DHCU)</strong><br>Electromechanical contractor: <strong>Veolia Water Technologies</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>5,000–10,000 m³/day</strong><br>Location: <strong>Nahtay, Zefta, Gharbia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant extension (Haya Karima)</strong><br>Year: <strong>2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Hardware and software engineering, supply, programming, installation supervision, testing and commissioning of the PLC and automation system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 3 local control panels with Schneider Electric Modicon M340 PLCs and 12-inch HMIs: the main control panel (LCP-01) in the electrical building, LCP-05 and the chlorination panel (LCP-09), each with a managed Ethernet switch, plus 21 panel-door digital displays for field readings. 748 installed I/O points (512 DI, 192 DO, 32 AI, 12 AO).</li>
+  </ol>
+  <p>The PLC and automation technical offer was approved by NOPWASD on 14 May 2024. The panels were inspected at RMG by Veolia on 8 August 2024 and passed the NOPWASD inspection on 19 August 2024.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>شركة التعمير والإسكان للمرافق</strong><br>مقاول الأعمال الكهروميكانيكية: <strong>فيوليا لتكنولوجيا المياه</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>5,000–10,000 م³/يوم</strong><br>الموقع: <strong>نهطاي، مركز زفتى، محافظة الغربية، مصر</strong><br>نوع المشروع: <strong>توسعات محطة معالجة صرف صحي (حياة كريمة)</strong><br>السنة: <strong>2024</strong></p>
+  <p><strong>نطاق العمل:</strong><br>الهندسة الكاملة للمكونات والبرمجيات، وتوريد منظومة التحكم ووحدات التحكم المنطقي وبرمجتها، والإشراف على تركيبها، واختبارها وتشغيلها.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 3 لوحات تحكم محلية مزودة بوحدات تحكم منطقي Schneider Electric Modicon M340 وشاشات HMI مقاس 12 بوصة: لوحة التحكم الرئيسية (LCP-01) في مبنى الكهرباء، واللوحة LCP-05، ولوحة الكلورة (LCP-09)، وفي كل منها محول إيثرنت مُدار، إضافة إلى 21 شاشة عرض رقمية على أبواب اللوحات لقراءات الموقع. إجمالي نقاط الإدخال والإخراج المركبة 748 نقطة (512 DI و192 DO و32 AI و12 AO).</li>
+  </ol>
+  <p>اعتمدت الهيئة القومية لمياه الشرب والصرف الصحي العرض الفني لمنظومة التحكم في 14 مايو 2024، وفحصت فيوليا اللوحات في مقر RMG يوم 8 أغسطس 2024، ثم اجتازت فحص الهيئة في 19 أغسطس 2024.</p>

@@ -1,0 +1,22 @@
+title_en: Kafr Dawood and El-Khatatba WWTP (Stage 1) – Menoufia Governorate
+title_ar: محطة معالجة الصرف الصحي بكفر داود والخطاطبة (المرحلة الأولى) – محافظة المنوفية
+section: automation
+type: wwtp
+order: 112
+featured: false
+cover: /assets/uploads/projects/112.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>The Arab Contractors</strong><br>Electromechanical contractor: <strong>Fine Peak Electrical &amp; Industrial Constructions</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>Kafr Dawood and El-Khatatba, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2020–2021</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming and installation supervision of the plant instrumentation, control panels, SCADA system and fibre-optic network, including the interface with the low-voltage panels and technical support up to provisional handover.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC and an Ethernet I/O scanner, and 6 zone panels with Modicon STB remote I/O islands: inlet works, sludge and thickening, aeration, filtration with return and excess sludge, chlorination and the emergency pumps. The panels are linked by Ethernet switches with fibre-optic ports.</li>
+  <li><strong>SCADA system:</strong> Plant-wide SCADA collecting the signals of all electromechanical equipment.</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>مقاول الأعمال الكهروميكانيكية: <strong>فاين بيك للتركيبات الكهربائية والصناعية</strong><br>المستخدم النهائي: <strong>الجهاز التنفيذي لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>كفر داود والخطاطبة، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2020–2021</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد أجهزة القياس ولوحات التحكم ونظام SCADA وشبكة الألياف الضوئية للمحطة وبرمجتها والإشراف على تركيبها، مع الربط بلوحات الجهد المنخفض وتقديم الدعم الفني حتى التسليم الابتدائي.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية مزودة بوحدة تحكم منطقي Schneider Electric Modicon M340 ووحدة مسح إدخال وإخراج عبر الإيثرنت، و6 لوحات للمناطق مزودة بوحدات إدخال وإخراج بعيدة Modicon STB: أعمال المدخل، والحمأة والتكثيف، والتهوية، والترشيح مع الحمأة المعادة والزائدة، والكلورة، وطلمبات الطوارئ. وترتبط اللوحات عبر محولات إيثرنت بمنافذ ألياف ضوئية.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> نظام SCADA على مستوى المحطة يجمع إشارات جميع المعدات الكهروميكانيكية.</li>
+  </ol>

@@ -1,0 +1,22 @@
+title_en: Wadi Kurkur WWTP Extension – Aswan Governorate
+title_ar: توسعات محطة معالجة الصرف الصحي بوادي كركر – محافظة أسوان
+section: automation
+type: wwtp
+order: 104
+featured: false
+cover: /assets/uploads/projects/104.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Wadi Kurkur, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (extension)</strong><br>Year: <strong>2023–2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and installation supervision of the instrumentation and control system for the plant extension.</p>
+  <ol>
+  <li><strong>Automation system:</strong> One pump control panel with a Schneider Electric Modicon M340 PLC (IP54, 2 mm sheet steel) for 4 pumps, with manual/automatic changeover, duty rotation based on flow and level readings, dry-run protection and an audible and visual alarm system.</li>
+  <li><strong>Instrumentation (4 devices):</strong> 2 electromagnetic flow meters (DN 250 and DN 100), 1 ultrasonic open-channel flow meter and 1 capacitive level electrode.</li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>وادي كركر، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (توسعات)</strong><br>السنة: <strong>2023–2024</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد منظومة أجهزة القياس والتحكم لتوسعات المحطة والإشراف على تركيبها.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم واحدة للطلمبات مزودة بوحدة تحكم منطقي Schneider Electric Modicon M340 (بدرجة حماية IP54 وصاج بسمك 2 مم) للتحكم في 4 طلمبات، مع التحويل بين التشغيل اليدوي والآلي، والتشغيل التبادلي وفق قراءات التصرف والمنسوب، والحماية من التشغيل على الجاف، ونظام إنذار صوتي وضوئي.</li>
+  <li><strong>أجهزة القياس (4 أجهزة):</strong> جهازا قياس تصرف كهرومغناطيسيان (قطر 250 مم و100 مم)، وجهاز قياس تصرف بالموجات فوق الصوتية للقنوات المفتوحة، ومجس منسوب سعوي.</li>
+  </ol>

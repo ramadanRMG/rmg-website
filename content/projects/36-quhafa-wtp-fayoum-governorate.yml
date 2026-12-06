@@ -1,0 +1,26 @@
+title_en: Quhafa WTP – Fayoum Governorate
+title_ar: محطة مياه قحافة – محافظة الفيوم
+section: automation
+type: wtp
+order: 36
+featured: false
+cover: /assets/uploads/projects/36.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Engineering Establishment for Civil Works (ECO)</strong><br>End user: <strong>Fayoum Water and Wastewater Company</strong><br>Location: <strong>Quhafa, Fayoum Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2022–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control system, SCADA system and instrumentation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 3 main control panels with Schneider Electric Modicon M340 PLCs for the raw and treated water pumping stations, the filter house, and the sludge and recirculation area, with 1,004 installed I/O points (704 DI, 256 DO, 40 AI, 4 AO), plus 4 filter control desks with Schneider Electric Modicon M221 PLCs.</li>
+  <li><strong>SCADA system:</strong> AVEVA Plant SCADA (Citect) server and client licences, a SCADA server, an operator workstation with two 24-inch monitors, a 65-inch display and a printer.</li>
+  <li><strong>Instrumentation (34 devices):</strong> 14 ultrasonic level transmitters, 7 level electrode switches, 7 flow meters, 2 pressure transmitters, 2 pH analysers and 2 turbidity analysers.</li>
+  </ol>
+  <p>The panels, filter desks, instruments and SCADA equipment passed a visual inspection on 26 December 2023, witnessed by Fayoum Water and Wastewater Company, the consultant and ECO.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>المؤسسة الهندسية للأعمال المدنية (إيكو)</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالفيوم</strong><br>الموقع: <strong>قحافة، محافظة الفيوم، مصر</strong><br>نوع المشروع: <strong>محطة تنقية مياه شرب</strong><br>السنة: <strong>2022–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم وتوريد وبرمجة واختبار وتشغيل نظام التحكم الآلي ونظام المراقبة SCADA وأجهزة القياس بالمحطة.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 3 لوحات تحكم رئيسية بوحدات Schneider Electric Modicon M340 لمحطتي رفع المياه العكرة والمرشحة، ومبنى المرشحات، ومنطقة الحمأة وإعادة التدوير، تضم 1,004 نقاط إدخال وإخراج مركّبة (704 مداخل رقمية و256 مخرجًا رقميًا و40 مدخلًا تناظريًا و4 مخارج تناظرية)، إضافة إلى 4 ترابيزات تشغيل للمرشحات بوحدات Schneider Electric Modicon M221.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> تراخيص خادم وعميل AVEVA Plant SCADA (Citect)، وخادم SCADA، ومحطة تشغيل بشاشتين مقاس 24 بوصة، وشاشة عرض مقاس 65 بوصة، وطابعة.</li>
+  <li><strong>أجهزة القياس (34 جهازًا):</strong> 14 جهاز قياس منسوب بالموجات فوق الصوتية، و7 مفاتيح منسوب بالأقطاب، و7 أجهزة قياس تصرف، وجهازا قياس ضغط، وجهازا قياس أس هيدروجيني، وجهازا قياس عكارة.</li>
+  </ol>
+  <p>اجتازت اللوحات وترابيزات المرشحات وأجهزة القياس ومعدات SCADA الفحص الظاهري في 26 ديسمبر 2023، بحضور شركة مياه الشرب والصرف الصحي بالفيوم والاستشاري وشركة إيكو.</p>

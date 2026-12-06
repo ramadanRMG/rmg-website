@@ -1,0 +1,26 @@
+title_en: Kom Abu Radi Industrial WWTP – 10,000 m³/day, Beni Suef
+title_ar: محطة معالجة الصرف الصناعي بكوم أبو راضي – 10,000 م³/يوم، بني سويف
+section: automation
+type: wwtp
+order: 94
+featured: false
+cover: /assets/uploads/projects/94.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Kharafi National</strong><br>End user: <strong>Industrial Development Authority (IDA)</strong><br>Capacity: <strong>10,000 m³/day (phase 1), expandable to 20,000 m³/day</strong><br>Location: <strong>Kom Abu Radi Industrial Zone, Beni Suef Governorate, Egypt</strong><br>Project type: <strong>Industrial wastewater treatment plant (IFAS/CAS)</strong><br>Year: <strong>2024–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming, testing and commissioning of the plant control and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 6 control panels with Schneider Electric Modicon M340 PLCs: the main PLC panel with a 12-inch HMI and 5 RTU panels (blowers and IFAS/CAS, thickeners, entrance area, power plant, chlorination building). 808 installed I/O points (512 DI, 160 DO, 128 AI, 8 AO), with a 30-minute standby UPS and a managed Ethernet switch in every panel.</li>
+  <li><strong>SCADA system:</strong> AVEVA InTouch with 2,500 tags, server and workstation PCs, a 42-inch monitoring screen and web access for 5 clients.</li>
+  <li><strong>Network:</strong> fibre-optic network linking all panels to the control room.</li>
+  </ol>
+  <p>The panels and the SCADA system passed inspection and the factory acceptance test at RMG on 27 January 2026, witnessed by Kharafi National and the consultant.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>الخرافي ناشيونال</strong><br>المستخدم النهائي: <strong>الهيئة العامة للتنمية الصناعية</strong><br>الطاقة: <strong>10,000 م³/يوم (المرحلة الأولى)، قابلة للزيادة إلى 20,000 م³/يوم</strong><br>الموقع: <strong>المنطقة الصناعية بكوم أبو راضي، محافظة بني سويف، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صناعي (IFAS/CAS)</strong><br>السنة: <strong>2024–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد نظام التحكم والمراقبة (SCADA) للمحطة وبرمجته واختباره وتشغيله.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 6 لوحات تحكم بوحدات Schneider Electric Modicon M340: لوحة التحكم الرئيسية بشاشة تشغيل مقاس 12 بوصة، و5 لوحات RTU (النوافخ وأحواض IFAS/CAS، والمكثفات، ومنطقة المدخل، ومحطة الكهرباء، ومبنى الكلور). 808 نقاط دخل وخرج مركّبة (512 DI و160 DO و128 AI و8 AO)، مع UPS احتياطي يكفي 30 دقيقة ومحوّل إيثرنت مُدار في كل لوحة.</li>
+  <li><strong>نظام المراقبة SCADA:</strong> AVEVA InTouch بسعة 2,500 نقطة، وحاسبا خادم ومحطة تشغيل، وشاشة مراقبة مقاس 42 بوصة، ووصول عبر الويب لخمسة مستخدمين.</li>
+  <li><strong>الشبكة:</strong> شبكة ألياف ضوئية تربط جميع اللوحات بغرفة التحكم.</li>
+  </ol>
+  <p>اجتازت اللوحات ونظام SCADA الفحص الظاهري واختبار القبول في المصنع بمقر RMG في 27 يناير 2026، بحضور الخرافي ناشيونال والاستشاري.</p>

@@ -1,0 +1,24 @@
+title_en: Tanoub WWTP – 2,000–3,000 m³/day, Edfu, Aswan Governorate
+title_ar: محطة معالجة الصرف الصحي بالطوناب – 2,000–3,000 م³/يوم، إدفو، محافظة أسوان
+section: automation
+type: wwtp
+order: 97
+featured: false
+cover: /assets/uploads/projects/97.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Badr Construction</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>2,000–3,000 m³/day</strong><br>Location: <strong>El-Tanoub village, Edfu, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation and commissioning of the plant instrumentation and control system, including the internal panel cabling, the cable list and the fibre-optic cabling.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 1 main control panel with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, covering the intake and biological treatment. 224 installed I/O points (128 DI, 64 DO, 24 AI, 8 AO).</li>
+  <li><strong>Instrumentation (23 devices):</strong> 3 flow meters, 4 level transmitters, 4 level electrode switches, 3 pressure transmitters, 5 pressure gauges, 1 temperature transmitter and 3 analysers (pH and DO).</li>
+  </ol>
+  <p>The control panel passed the factory acceptance test at RMG on 5 January 2026, and the panel and 22 instruments passed the NOPWASD test at RMG on 20 January 2026.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>بدر للإنشاءات</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>2,000–3,000 م³/يوم</strong><br>الموقع: <strong>قرية الطوناب، مركز إدفو، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2025–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد أجهزة القياس ونظام التحكم الآلي والمراقبة للمحطة وتركيبها وتشغيلها، بما في ذلك التوصيلات الداخلية للوحات وإعداد جدول الكابلات وتوريد كابلات الألياف الضوئية وتركيبها.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بوحدة تحكم منطقي Schneider Electric Modicon M340 مقوّاة وشاشة HMI لمسية مقاس 12.1 بوصة، تغطي المأخذ والمعالجة البيولوجية، بإجمالي 224 نقطة إدخال وإخراج مركّبة (128 DI و64 DO و24 AI و8 AO).</li>
+  <li><strong>أجهزة القياس (23 جهازًا):</strong> 3 أجهزة لقياس التصرف، و4 أجهزة لقياس المنسوب، و4 مفاتيح منسوب بالإلكترودات، و3 أجهزة لقياس الضغط، و5 مقاييس ضغط (عدادات)، وجهاز لقياس الحرارة، و3 أجهزة تحليل (pH والأكسجين الذائب).</li>
+  </ol>
+  <p>اجتازت لوحة التحكم اختبار القبول بالمصنع في RMG يوم 5 يناير 2026، واجتازت اللوحة و22 جهاز قياس اختبار الهيئة القومية لمياه الشرب والصرف الصحي في RMG يوم 20 يناير 2026.</p>

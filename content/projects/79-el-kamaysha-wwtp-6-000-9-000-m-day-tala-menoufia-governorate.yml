@@ -1,0 +1,24 @@
+title_en: El-Kamaysha WWTP – 6,000–9,000 m³/day, Tala, Menoufia Governorate
+title_ar: محطة معالجة الصرف الصحي بالكمايشة – 6,000–9,000 م³/يوم، تلا، محافظة المنوفية
+section: automation
+type: wwtp
+order: 79
+featured: false
+cover: /assets/uploads/projects/79.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Capacity: <strong>6,000–9,000 m³/day</strong><br>Location: <strong>El-Kamaysha, Tala, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2022–2023</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation and commissioning of the plant control and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 5 PLC panels (main distribution board, air blowers, head works, RAS/WAS pumping and chlorination), each with a conformal-coated Schneider Electric Modicon M340 PLC with X80 I/O, a 12-inch Magelis HMI and an Ethernet switch. The panels provide 704 installed I/O points (512 DI, 128 DO, 56 AI, 8 AO).</li>
+  <li><strong>SCADA system:</strong> Schneider Electric SCADA software with 2 server licences and 1 client licence, 1,500 tags each.</li>
+  </ol>
+  <p>The technical offer for the control panels was approved with comments by the consultant in August 2023.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالمنوفية</strong><br>الطاقة: <strong>6,000–9,000 م³/يوم</strong><br>الموقع: <strong>الكمايشة، مركز تلا، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2022–2023</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم والمراقبة SCADA للمحطة وتوريده وتركيبه وتشغيله.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 5 لوحات تحكم (لوحة التوزيع الرئيسية، ونوافخ الهواء، وأعمال المدخل، وطلمبات الحمأة المعادة والزائدة، والكلورة)، في كل منها وحدة تحكم Schneider Electric Modicon M340 مطلية بطبقة حماية، بوحدات دخل وخرج X80، وشاشة تشغيل Magelis مقاس 12 بوصة، ومحوّل شبكة Ethernet. ويبلغ إجمالي نقاط الدخل والخرج المركبة 704 نقاط (512 دخلًا رقميًا، و128 خرجًا رقميًا، و56 دخلًا تناظريًا، و8 مخارج تناظرية).</li>
+  <li><strong>نظام المراقبة SCADA:</strong> برنامج SCADA من Schneider Electric بترخيصين للخادم وترخيص لمحطة عميل، سعة كل منها 1,500 نقطة بيانات.</li>
+  </ol>
+  <p>اعتمد الاستشاري العرض الفني للوحات التحكم مع ملاحظات في أغسطس 2023.</p>

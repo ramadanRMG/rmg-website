@@ -1,0 +1,22 @@
+title_en: Hagz Bahary WWTP – 3,000–5,000 m³/day, Aswan Governorate
+title_ar: محطة معالجة الصرف الصحي بالحجز بحري – 3,000–5,000 م³/يوم، محافظة أسوان
+section: automation
+type: wwtp
+order: 123
+featured: false
+cover: /assets/uploads/projects/123.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>3,000–5,000 m³/day</strong><br>Location: <strong>El-Hagz Bahary, Edfu, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima initiative)</strong><br>Year: <strong>2024–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and PLC/HMI programming of the plant control system with spare parts, plus supervision of installation and commissioning.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 IP54 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 376 installed I/O points (256 DI, 64 DO, 40 AI, 16 AO). NOPWASD approved the I/O list and the automation technical offer in September 2024.</li>
+  </ol>
+  <p>NOPWASD's Testing and Industrial Control Department tested both panels on 10 May 2025 (100% of the supplied quantity) and found them compliant with the approved technical offer.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>فاباج (VA TECH WABAG)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>3,000–5,000 م³/يوم</strong><br>الموقع: <strong>الحجز بحري، مركز إدفو، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (مبادرة حياة كريمة)</strong><br>السنة: <strong>2024–2025</strong></p>
+  <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المحطة وبرمجة وحدات PLC وشاشات HMI مع قطع الغيار، إلى جانب الإشراف على التركيب والتشغيل.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم بدرجة حماية IP54 بوحدات Schneider Electric Modicon M340، في كل منهما شاشة HMI لمسية مقاس 12 بوصة، ومربوطتان عبر مبدّلات شبكة Modicon مُدارة بمنافذ ألياف ضوئية أحادية النمط. إجمالي 376 نقطة إدخال وإخراج مركّبة (256 DI، و64 DO، و40 AI، و16 AO). اعتمدت الهيئة قائمة نقاط الإدخال والإخراج والعرض الفني لمنظومة التحكم في سبتمبر 2024.</li>
+  </ol>
+  <p>اختبرت إدارة الاختبارات والرقابة على الصناعة بالهيئة القومية لمياه الشرب والصرف الصحي اللوحتين في 10 مايو 2025 بنسبة 100% من الكمية الموردة، وثبتت مطابقتهما للعرض الفني المعتمد.</p>

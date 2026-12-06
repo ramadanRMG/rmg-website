@@ -1,0 +1,46 @@
+title_en: Bahnay WWTP – 10,000 m³/day, El-Bagour, Menoufia
+title_ar: محطة معالجة الصرف الصحي ببهناي – 10 آلاف م³/يوم، الباجور، المنوفية
+section: automation
+type: wwtp
+order: 92
+featured: false
+cover: /assets/uploads/projects/92.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Elsewedy Electric T&amp;D</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>10,000 m³/day</strong><br>Location: <strong>Bahnay village, El-Bagour, Menoufia Governorate, Egypt</strong><br>Year: <strong>2024–2026</strong> – Haya Karima initiative</p>
+  <p><strong>Scope of work:</strong><br>Design, workshop drawings, manufacturing, supply, PLC and HMI programming, supervision of installation, testing, commissioning and start-up of the plant automation system and instrumentation.</p>
+  <ol>
+  <li><strong>Automation System:</strong><ul>
+  <li>Control Panel Qty: 3 – main PLC, zone 1 and zone 2 (PLC Schneider M340, HMI Harmony 12.1-inch)</li>
+  <li>Fibre-optic Ethernet network with Modicon managed switches</li>
+  <li>I/O points: 428 installed, with 25% spare</li>
+  </ul>
+  </li>
+  <li><strong>Instrumentation (40 devices):</strong><ul>
+  <li>Level Meters and Switches Qty: 15</li>
+  <li>Pressure Switches, Transmitters and Gauges Qty: 16</li>
+  <li>DO, pH and Turbidity Meters Qty: 6</li>
+  <li>Flow Meter Qty: 3 (electromagnetic, ultrasonic and open channel)</li>
+  </ul>
+  </li>
+  </ol>
+  <p>The control panels passed the factory acceptance test at RMG in 2026.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>السويدي إلكتريك للتجارة والتوزيع (T&amp;D)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>10,000 م³/يوم</strong><br>الموقع: <strong>قرية بهناي، مركز الباجور، محافظة المنوفية، مصر</strong><br>السنة: <strong>2024–2026</strong> – مبادرة حياة كريمة</p>
+  <p><strong>نطاق العمل:</strong><br>تصميم ورسومات تنفيذية وتصنيع وتوريد وبرمجة PLC وشاشات التشغيل لنظام التحكم الآلي وأجهزة القياس، مع الإشراف على التركيب والاختبار والتشغيل وبدء التشغيل.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong><ul>
+  <li>لوحات تحكم: 3 – لوحة PLC الرئيسية ولوحتا المنطقة الأولى والثانية (PLC شنايدر M340، وشاشة Harmony مقاس 12.1 بوصة)</li>
+  <li>شبكة إيثرنت بالألياف الضوئية بسويتشات Modicon مُدارة</li>
+  <li>نقاط الدخل والخرج: 428 نقطة، باحتياطي 25%</li>
+  </ul>
+  </li>
+  <li><strong>أجهزة القياس (40 جهازًا):</strong><ul>
+  <li>أجهزة ومفاتيح منسوب: 15</li>
+  <li>مفاتيح ومحولات وعدادات ضغط: 16</li>
+  <li>أجهزة الأكسجين المذاب والأس الهيدروجيني والعكارة: 6</li>
+  <li>عدادات تدفق: 3 (كهرومغناطيسي وبالموجات فوق الصوتية وللقنوات المفتوحة)</li>
+  </ul>
+  </li>
+  </ol>
+  <p>اجتازت لوحات التحكم اختبار القبول في المصنع (FAT) بمقر RMG في 2026.</p>

@@ -1,0 +1,56 @@
+title_en: 6th of October WTP (Phase 2) – 400,000 m³/day, Giza
+title_ar: محطة تنقية مياه الشرب بمدينة السادس من أكتوبر (المرحلة الثانية) – 400 ألف م³/يوم، الجيزة
+section: automation
+type: wtp
+order: 40
+featured: false
+cover: /assets/uploads/projects/40.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>Badr Construction</strong><br>End user: <strong>6th of October City Development Authority</strong><br>Capacity: <strong>400,000 m³/day</strong><br>Location: <strong>6th of October City, Giza Governorate, Egypt</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, manufacturing, supply, programming, supervision of installation and commissioning of the automation, SCADA and filter control system and the instrumentation for all plant buildings.</p>
+  <ol>
+  <li><strong>Automation System:</strong><ul>
+  <li>Main Control Panel Qty: 5 (PLC Schneider M340, HMI Harmony 12.1-inch) – filter house, treated water pumping station, substation, chlorination and chemical buildings</li>
+  <li>Filter Control Desk Qty: 26 (PLC Schneider M221)</li>
+  <li>Pulsator Control Panel Qty: 8</li>
+  <li>I/O points: more than 1,300 in the main panels, with 25% spare</li>
+  </ul>
+  </li>
+  <li><strong>Monitoring System:</strong><ul>
+  <li>AVEVA Plant SCADA Server and Client (unlimited tags)</li>
+  <li>Fibre-optic Ethernet network with Modicon managed switches</li>
+  </ul>
+  </li>
+  <li><strong>Instrumentation (89 devices):</strong><ul>
+  <li>Ultrasonic Level Meter Qty: 44</li>
+  <li>Flow Meter Qty: 31 (insertion and ultrasonic)</li>
+  <li>Turbidity, Residual Chlorine and pH Meters Qty: 6</li>
+  <li>Pressure Transmitter Qty: 3, Level Electrode Qty: 5</li>
+  </ul>
+  </li>
+  </ol>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>بدر للإنشاءات</strong><br>المستخدم النهائي: <strong>جهاز تنمية مدينة السادس من أكتوبر</strong><br>الطاقة: <strong>400,000 م³/يوم</strong><br>الموقع: <strong>مدينة السادس من أكتوبر، محافظة الجيزة، مصر</strong><br>السنة: <strong>2025–2026</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم وتصنيع وتوريد وبرمجة نظام التحكم الآلي والسكادا وترابيزات تشغيل المرشحات وأجهزة القياس لجميع مباني المحطة، مع الإشراف على التركيب والتشغيل.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong><ul>
+  <li>لوحات تحكم رئيسية: 5 (PLC شنايدر M340، وشاشة Harmony مقاس 12.1 بوصة) لمبنى المرشحات ومحطة رفع المياه المرشحة والمحطة الكهربائية ومبنى الكلور ومبنى الكيماويات</li>
+  <li>ترابيزات تشغيل المرشحات: 26 (PLC شنايدر M221)</li>
+  <li>لوحات تحكم المروّقات (Pulsator): 8</li>
+  <li>نقاط الدخل والخرج: أكثر من 1,300 نقطة في اللوحات الرئيسية، باحتياطي 25%</li>
+  </ul>
+  </li>
+  <li><strong>نظام المراقبة:</strong><ul>
+  <li>سيرفر وعميل AVEVA Plant SCADA بعدد Tags غير محدود</li>
+  <li>شبكة إيثرنت بالألياف الضوئية بسويتشات Modicon مُدارة</li>
+  </ul>
+  </li>
+  <li><strong>أجهزة القياس (89 جهازًا):</strong><ul>
+  <li>مقاييس منسوب بالموجات فوق الصوتية: 44</li>
+  <li>عدادات تدفق: 31 (بالإدخال وبالموجات فوق الصوتية)</li>
+  <li>أجهزة العكارة والكلور المتبقي والأس الهيدروجيني: 6</li>
+  <li>محولات ضغط: 3، وأقطاب منسوب: 5</li>
+  </ul>
+  </li>
+  </ol>

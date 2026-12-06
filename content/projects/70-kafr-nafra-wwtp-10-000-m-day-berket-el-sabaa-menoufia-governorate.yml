@@ -1,0 +1,24 @@
+title_en: Kafr Nafra WWTP – 10,000 m³/day, Berket El-Sabaa, Menoufia Governorate
+title_ar: محطة معالجة الصرف الصحي بكفر نفرة – 10,000 م³/يوم، بركة السبع، محافظة المنوفية
+section: automation
+type: wwtp
+order: 70
+featured: false
+cover: /assets/uploads/projects/70.jpg
+gallery: []
+body_en: |
+  <p>Main contractor: <strong>IETOS</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>10,000 m³/day</strong><br>Location: <strong>Kafr Nafra, Berket El-Sabaa, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2021</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming and commissioning of the plant control system and instrumentation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 3 zone control panels (head works, biological treatment and chlorination), each with a Schneider Electric Modicon M580 PLC with X80 I/O, a 5.7-inch Magelis HMI, an Ethernet switch and a 30-minute UPS; the panels are linked over fibre optic.</li>
+  <li><strong>Instrumentation (19 devices):</strong> 3 flow meters (1 open-channel and 2 electromagnetic), 7 ultrasonic level meters and 9 analysers (dissolved oxygen, pH, conductivity, turbidity and TDS).</li>
+  </ol>
+  <p>The order included the NOPWASD test certificate for the supplied equipment.</p>
+body_ar: |
+  <p>المقاول الرئيسي: <strong>IETOS</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>10,000 م³/يوم</strong><br>الموقع: <strong>كفر نفرة، مركز بركة السبع، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2021</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم وأجهزة القياس للمحطة وتوريدهما وبرمجتهما وتشغيلهما.</p>
+  <ol>
+  <li><strong>نظام التحكم الآلي:</strong> 3 لوحات تحكم للمناطق (أعمال المدخل، والمعالجة البيولوجية، والكلورة)، في كل منها وحدة تحكم Schneider Electric Modicon M580 بوحدات دخل وخرج X80، وشاشة تشغيل Magelis مقاس 5.7 بوصة، ومحوّل شبكة Ethernet، ومصدر طاقة غير منقطعة يكفي 30 دقيقة؛ وترتبط اللوحات بشبكة ألياف ضوئية.</li>
+  <li><strong>أجهزة القياس (19 جهازًا):</strong> 3 أجهزة لقياس التدفق (جهاز للقنوات المفتوحة وجهازان كهرومغناطيسيان)، و7 أجهزة لقياس المنسوب بالموجات فوق الصوتية، و9 محللات (الأكسجين الذائب، والأس الهيدروجيني، والتوصيلية، والعكارة، والأملاح الذائبة الكلية).</li>
+  </ol>
+  <p>شمل أمر التوريد شهادة اختبار الهيئة القومية لمياه الشرب والصرف الصحي للمعدات الموردة.</p>
