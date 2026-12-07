@@ -22,6 +22,8 @@ jobs:
           python-version: '3.12'
       - run: pip install -r requirements.txt
       - run: python build.py
+        env:
+          PREVIEW: '1'   # trial copy: hidden from Google. Remove these 2 lines when the domain moves here.
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

@@ -11,6 +11,8 @@ except ImportError:
 
 ROOT = Path(__file__).parent
 OUT = ROOT / 'site'
+# PREVIEW=1 (trial copy on GitHub Pages): hide from search engines so it doesn't compete with the live site
+PREVIEW = os.environ.get('PREVIEW') == '1'
 ST = yaml.safe_load(open(ROOT / 'content/settings.yml', encoding='utf-8'))
 YEARS = datetime.date.today().year - int(ST['founded_year'])
 CLIENTS = ST['clients_count']
@@ -151,7 +153,7 @@ def page(lang, path, title, desc, body, active, alt_path, depth, og_img='assets/
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{e(title)}</title>
-<meta name="description" content="{e(desc)}">
+<meta name="description" content="{e(desc)}">{'<meta name="robots" content="noindex,nofollow">' if PREVIEW else ''}
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="en" href="{hl['en']}"><link rel="alternate" hreflang="ar" href="{hl['ar']}"><link rel="alternate" hreflang="x-default" href="{hl['en']}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
@@ -354,7 +356,7 @@ def main():
             sm.append(f'<url><loc>https://rmg-eg.com/{lang}/{u}</loc><xhtml:link rel="alternate" hreflang="en" href="https://rmg-eg.com/en/{u}"/><xhtml:link rel="alternate" hreflang="ar" href="https://rmg-eg.com/ar/{u}"/></url>')
     sm.append('</urlset>')
     (OUT / 'sitemap.xml').write_text('\n'.join(sm), encoding='utf-8')
-    (OUT / 'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: https://rmg-eg.com/sitemap.xml\n')
+    (OUT / 'robots.txt').write_text('User-agent: *\nDisallow: /\n' if PREVIEW else 'User-agent: *\nAllow: /\nSitemap: https://rmg-eg.com/sitemap.xml\n')
     print('built', sum(1 for _ in OUT.rglob('*.html')), 'pages')
 
 if __name__ == '__main__':
