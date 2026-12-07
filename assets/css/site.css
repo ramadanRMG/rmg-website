@@ -99,6 +99,14 @@ section{padding:100px 0}
 .card .im{position:relative;aspect-ratio:5/4;background:var(--pale);overflow:hidden}
 .card .im img{width:100%;height:100%;object-fit:cover;transition:.5s}
 .card:hover .im img{transform:scale(1.05)}
+.card .im.ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:26px 24px;text-align:center;color:#fff;
+ background:repeating-linear-gradient(-45deg,rgba(255,255,255,.045) 0 1px,transparent 1px 22px),linear-gradient(135deg,#0B58CC 0%,#0047BA 45%,#043A93 100%)}
+.card .im.ph .ph-logo{width:36%;height:auto;object-fit:contain;margin-bottom:10px;transition:.5s}
+.card:hover .im.ph .ph-logo{transform:scale(1.05)}
+.ph-type{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#9FD3FF;display:flex;align-items:center;gap:10px}
+.ph-type::before,.ph-type::after{content:"";width:18px;height:1px;background:currentColor;opacity:.7}
+[dir=rtl] .ph-type{letter-spacing:0;font-size:13px}
+.ph-name{font-size:17px;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:92%}
 .tag{position:absolute;top:14px;inset-inline-start:14px;background:rgba(10,27,63,.82);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;backdrop-filter:blur(4px)}
 .tag.em{background:var(--bright)}
 .card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}

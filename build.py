@@ -38,6 +38,7 @@ for o in P:
     o['gallery'] = [g for g in o['gallery'] if not is_placeholder(g)]
     if o['gallery'] and (not o['cover'] or is_placeholder(o['cover'])):
         o['cover'] = o['gallery'].pop(0)
+    o['ph'] = not o['cover'] or is_placeholder(o['cover'])   # no real photo yet
     o['img'] = f"assets/p/{o['slug']}.jpg"
     o['gal'] = [f"assets/p/{o['slug']}-{k+1}.jpg" for k in range(len(o['gallery']))]
 
@@ -212,12 +213,23 @@ def footer(lang, up):
 <div class="copy"><span>© 2026 {t['brand']}. {t['rights']}</span><span>rmg-eg.com</span></div>
 </div></footer>'''
 
+def ph_cover(o, lang, up, title):
+    """Card cover for a project with no photo yet: logo, small type label, project name."""
+    t = T[lang]
+    name = title.split(' – ')[0]   # name only; capacity and governorate stay in the card text below
+    if len(name) < 25: name = title  # too generic alone (e.g. "Pumping Stations"): keep the governorate
+    return (f'<div class="im ph"><img class="ph-logo" src="{up}assets/img/rmg-logo-white-t.png" alt="" width="480" height="230">'
+            f'<span class="ph-type">{t["typ_short"][o["type"]]}</span><span class="ph-name">{e(name)}</span></div>')
+
 def card(o, lang, up, lazy=True):
     t = T[lang]
     title = o['te'] if lang == 'en' else o['ta']
     em = ' em' if o['sec'] == 'electromechanical' else ''
+    lz = 'loading="lazy"' if lazy else ''
+    im = ph_cover(o, lang, up, title) if o['ph'] else \
+        f'''<div class="im"><img src="{up}{o['img']}" alt="{e(title)}" {lz} width="720" height="576"><span class="tag{em}">{t['typ_short'][o['type']]}</span></div>'''
     return f'''<a class="card" href="{up}{lang}/projects/{o['slug']}.html" data-s="{o['sec']}" data-t="{o['type']}" data-q="{e((o['te']+' '+o['ta']).lower())}">
-<div class="im"><img src="{up}{o['img']}" alt="{e(title)}" {'loading="lazy"' if lazy else ''} width="720" height="576"><span class="tag{em}">{t['typ_short'][o['type']]}</span></div>
+{im}
 <div class="body"><h3>{e(title)}</h3><span class="more">{t['read']} {ARROW}</span></div></a>'''
 
 def home(lang):
