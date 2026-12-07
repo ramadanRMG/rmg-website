@@ -25,7 +25,19 @@ for f in sorted((ROOT / 'content/projects').glob('*.yml')):
                   featured=bool(d.get('featured')), cover=d.get('cover') or '', gallery=d.get('gallery') or [],
                   xe=d.get('body_en') or '', xa=d.get('body_ar') or d.get('body_en') or ''))
 P.sort(key=lambda o: -o['order'])
+# The 4 generic "RMG logo" placeholder covers (by content). A project whose cover is
+# still a placeholder uses its first real gallery photo instead; placeholders are
+# never shown in the gallery.
+import hashlib
+PLACEHOLDERS = {'4f6b86e80bb2fa7e4c500979d7c92370', 'feb1ec77e339e3ceec0e6a7568c713ab',
+                'e4bd9e80b7d7666829772d5a18fa6cfb', 'b3758f6ca6ce33f3c3556cabb6751562'}
+def is_placeholder(src):
+    f = ROOT / src.lstrip('/')
+    return f.is_file() and hashlib.md5(f.read_bytes()).hexdigest() in PLACEHOLDERS
 for o in P:
+    o['gallery'] = [g for g in o['gallery'] if not is_placeholder(g)]
+    if o['gallery'] and (not o['cover'] or is_placeholder(o['cover'])):
+        o['cover'] = o['gallery'].pop(0)
     o['img'] = f"assets/p/{o['slug']}.jpg"
     o['gal'] = [f"assets/p/{o['slug']}-{k+1}.jpg" for k in range(len(o['gallery']))]
 

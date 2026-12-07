@@ -69,7 +69,7 @@ content:
         default: false
       - name: cover
         label: صورة الغلاف
-        description: صورة أفقية واضحة. الموقع يصغّرها تلقائيًا.
+        description: صورة أفقية واضحة، والموقع يصغّرها تلقائيًا. لو سبت صورة لوجو RMG وأضفت صورًا للمشروع، أول صورة منها تبقى الغلاف تلقائيًا.
         type: image
       - name: gallery
         label: صور إضافية للمشروع
