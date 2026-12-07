@@ -213,13 +213,22 @@ def footer(lang, up):
 <div class="copy"><span>© 2026 {t['brand']}. {t['rights']}</span><span>rmg-eg.com</span></div>
 </div></footer>'''
 
+CAPACITY = re.compile(r'm³|م³|l/s|ل/ث|/day|/يوم', re.I)
+def ph_name(title):
+    """Station name and place, without capacity: 'El-Hamouly WWTP – 10,000 m³/day, Fayoum' -> 'El-Hamouly WWTP – Fayoum'."""
+    name, sep, rest = title.partition(' – ')
+    if not sep: return title
+    parts = [x.strip() for x in re.split(r'،\s*|,\s+', rest) if x.strip() and not CAPACITY.search(x)]
+    return name + ('\u00a0– ' + '، '.join(parts) if parts else '') if re.search('[\u0600-\u06FF]', title) else \
+           name + ('\u00a0– ' + ', '.join(parts) if parts else '')
+
 def ph_cover(o, lang, up, title):
     """Card cover for a project with no photo yet: logo, small type label, project name."""
     t = T[lang]
-    name = title.split(' – ')[0]   # name only; capacity and governorate stay in the card text below
-    if len(name) < 25: name = title  # too generic alone (e.g. "Pumping Stations"): keep the governorate
+    em = ' em' if o['sec'] == 'electromechanical' else ''
+    name = ph_name(title)
     return (f'<div class="im ph"><img class="ph-logo" src="{up}assets/img/rmg-logo-white-t.png" alt="" width="480" height="230">'
-            f'<span class="ph-type">{t["typ_short"][o["type"]]}</span><span class="ph-name">{e(name)}</span></div>')
+            f'<span class="tag{em}">{t["typ_short"][o["type"]]}</span><span class="ph-name">{e(name)}</span></div>')
 
 def card(o, lang, up, lazy=True):
     t = T[lang]
