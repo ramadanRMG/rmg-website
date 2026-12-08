@@ -14,6 +14,8 @@ OUT = ROOT / 'site'
 # PREVIEW=1 (trial copy on GitHub Pages): hide from search engines so it doesn't compete with the live site
 PREVIEW = os.environ.get('PREVIEW') == '1'
 ST = yaml.safe_load(open(ROOT / 'content/settings.yml', encoding='utf-8'))
+import hashlib as _h
+CSSV = _h.md5((ROOT / 'assets/css/site.css').read_bytes()).hexdigest()[:8]  # cache-buster
 YEARS = datetime.date.today().year - int(ST['founded_year'])
 CLIENTS = ST['clients_count']
 P = []
@@ -23,8 +25,9 @@ for f in sorted((ROOT / 'content/projects').glob('*.yml')):
     P.append(dict(slug=f.stem, te=d.get('title_en', ''), ta=d.get('title_ar') or d.get('title_en', ''),
                   sec=d.get('section', 'automation'), type=d.get('type', 'wwtp'), order=d.get('order') or 0,
                   featured=bool(d.get('featured')), cover=d.get('cover') or '', gallery=d.get('gallery') or [],
+                  year=int(d['year']) if str(d.get('year') or '').isdigit() else None, gov=d.get('governorate') or '',
                   xe=d.get('body_en') or '', xa=d.get('body_ar') or d.get('body_en') or ''))
-P.sort(key=lambda o: -o['order'])
+P.sort(key=lambda o: (-(o['year'] or 0), -o['order'], o['te']))  # newest start year first
 # The 4 generic "RMG logo" placeholder covers (by content). A project whose cover is
 # still a placeholder uses its first real gallery photo instead; placeholders are
 # never shown in the gallery.
@@ -43,6 +46,20 @@ for o in P:
     o['gal'] = [f"assets/p/{o['slug']}-{k+1}.jpg" for k in range(len(o['gallery']))]
 
 SECTIONS = ['automation', 'electromechanical']
+GOV = {  # key used in content files: (English, Arabic)
+ 'cairo': ('Cairo', 'القاهرة'), 'giza': ('Giza', 'الجيزة'), 'qalyubia': ('Qalyubia', 'القليوبية'),
+ 'alexandria': ('Alexandria', 'الإسكندرية'), 'new-capital': ('New Administrative Capital', 'العاصمة الإدارية الجديدة'),
+ 'sharqia': ('Sharqia', 'الشرقية'), 'dakahlia': ('Dakahlia', 'الدقهلية'), 'damietta': ('Damietta', 'دمياط'),
+ 'gharbia': ('Gharbia', 'الغربية'), 'menoufia': ('Menoufia', 'المنوفية'), 'kafr-el-sheikh': ('Kafr El-Sheikh', 'كفر الشيخ'),
+ 'beheira': ('Beheira', 'البحيرة'), 'port-said': ('Port Said', 'بورسعيد'), 'ismailia': ('Ismailia', 'الإسماعيلية'),
+ 'suez': ('Suez', 'السويس'), 'north-sinai': ('North Sinai', 'شمال سيناء'), 'south-sinai': ('South Sinai', 'جنوب سيناء'),
+ 'matrouh': ('Matrouh', 'مطروح'), 'red-sea': ('Red Sea', 'البحر الأحمر'), 'fayoum': ('Fayoum', 'الفيوم'),
+ 'beni-suef': ('Beni Suef', 'بني سويف'), 'minya': ('Minya', 'المنيا'), 'assiut': ('Assiut', 'أسيوط'),
+ 'sohag': ('Sohag', 'سوهاج'), 'qena': ('Qena', 'قنا'), 'luxor': ('Luxor', 'الأقصر'), 'aswan': ('Aswan', 'أسوان'),
+ 'new-valley': ('New Valley', 'الوادي الجديد'),
+}
+def gname(k, lang): return GOV[k][0 if lang == 'en' else 1] if k in GOV else ''
+
 SEC_OF = {'Automation': 'automation', 'Electromechanical': 'electromechanical'}
 TYPES = ['wwtp', 'wtp', 'lifting']
 
@@ -83,7 +100,8 @@ T = {
    all_types='All', search='Search projects…', n_proj='projects', empty='No projects match your search.',
    proj_title='Projects', proj_lead='Our track record in water and wastewater, grouped by line of work and plant type.',
    read='View project', back='All projects', related='More in this category', home='Home',
-   d_section='Section', d_type='Type', d_quote='Have a similar project?', d_quote_p='Send us the scope and our engineers will get back to you.',
+   d_section='Section', d_type='Type', d_year='Start year', d_gov='Governorate', all_years='All years', all_govs='All governorates',
+   ch_eye='Our growth', ch_h='New projects every year', ch_p='Projects by the year they started. Each pumping station counts as one project.', ch_since='projects since {y}', ch_growth='{a} projects in {p1} vs {b} in {p0}', d_quote='Have a similar project?', d_quote_p='Send us the scope and our engineers will get back to you.',
    title_home='RMG | Water & Wastewater Automation and SCADA Contractor, Egypt',
    desc_home='RMG designs, builds and commissions control panels, SCADA and electromechanical works for water and wastewater plants and pumping stations in Egypt. Schneider Electric Alliance System Integrator.',
  ),
@@ -123,7 +141,8 @@ T = {
    all_types='الكل', search='ابحث في المشاريع…', n_proj='مشروع', empty='لا توجد مشاريع تطابق البحث.',
    proj_title='المشاريع', proj_lead='سجل أعمالنا في قطاع المياه والصرف الصحي، مقسّمًا حسب مجال العمل ونوع المحطة.',
    read='تفاصيل المشروع', back='كل المشاريع', related='مشاريع أخرى من نفس النوع', home='الرئيسية',
-   d_section='القسم', d_type='النوع', d_quote='عندك مشروع مشابه؟', d_quote_p='أرسل لنا نطاق العمل وسيتواصل معك مهندسونا.',
+   d_section='القسم', d_type='النوع', d_year='سنة البدء', d_gov='المحافظة', all_years='كل السنوات', all_govs='كل المحافظات',
+   ch_eye='نموّ أعمالنا', ch_h='مشروعات جديدة كل عام', ch_p='عدد المشروعات حسب سنة البدء، وكل محطة رفع محسوبة مشروعًا مستقلًا.', ch_since='مشروعًا منذ {y}', ch_growth='{a} مشروعًا في {p1} مقابل {b} في {p0}', d_quote='عندك مشروع مشابه؟', d_quote_p='أرسل لنا نطاق العمل وسيتواصل معك مهندسونا.',
    title_home='RMG | مقاول أتمتة وأنظمة SCADA لمحطات المياه والصرف الصحي في مصر',
    desc_home='تصمم RMG لوحات التحكم وأنظمة SCADA والأعمال الكهروميكانيكية لمحطات المياه والصرف الصحي ومحطات الرفع في مصر وتنفذها وتشغّلها. شريك Schneider Electric المعتمد.',
  ),
@@ -174,7 +193,7 @@ def page(lang, path, title, desc, body, active, alt_path, depth, og_img='assets/
 <link rel="icon" href="{up}assets/img/rmg-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family={t['font']}&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{up}assets/css/site.css">
+<link rel="stylesheet" href="{up}assets/css/site.css?v={CSSV}">
 </head>
 <body>
 <div class="top"><div class="wrap"><span><a href="mailto:{ST['email']}">{ST['email']}</a><a href="tel:{tel(ST['phone_1'])}" dir="ltr">{ST['phone_1']}</a></span><span>{t['hours']}</span></div></div>
@@ -237,9 +256,30 @@ def card(o, lang, up, lazy=True):
     lz = 'loading="lazy"' if lazy else ''
     im = ph_cover(o, lang, up, title) if o['ph'] else \
         f'''<div class="im"><img src="{up}{o['img']}" alt="{e(title)}" {lz} width="720" height="576"><span class="tag{em}">{t['typ_short'][o['type']]}</span></div>'''
-    return f'''<a class="card" href="{up}{lang}/projects/{o['slug']}.html" data-s="{o['sec']}" data-t="{o['type']}" data-q="{e((o['te']+' '+o['ta']).lower())}">
+    return f'''<a class="card" href="{up}{lang}/projects/{o['slug']}.html" data-s="{o['sec']}" data-t="{o['type']}" data-y="{o['year'] or ''}" data-g="{o['gov']}" data-q="{e((o['te']+' '+o['ta']).lower())}">
 {im}
 <div class="body"><h3>{e(title)}</h3><span class="more">{t['read']} {ARROW}</span></div></a>'''
+
+def chart(lang):
+    """Bar chart: number of projects by start year (HTML/CSS, no library)."""
+    t = T[lang]
+    by = {}
+    for o in P:
+        if o['year']: by[o['year']] = by.get(o['year'], 0) + 1
+    if not by: return ''
+    ys = list(range(min(by), max(by) + 1)); top = max(by.values())
+    bars = ''.join(f'<div class="bar{" last" if y == ys[-1] else ""}" style="--h:{max(by.get(y, 0) / top, .015):.3f}"><b>{by.get(y, 0)}</b><i></i><span>{y}</span></div>' for y in ys)
+    y1 = ys[-1]  # last 5 years vs the 5 before: steadier than comparing two single years
+    a = sum(by.get(y, 0) for y in range(y1 - 4, y1 + 1)); b = sum(by.get(y, 0) for y in range(y1 - 9, y1 - 4))
+    growth = t['ch_growth'].format(a=a, b=b, p1=f'{y1-4}–{y1}', p0=f'{y1-9}–{y1-5}')
+    total = sum(by.values())
+    return f"""<section class="growth"><div class="wrap">
+<div class="head-row"><div><span class="eyebrow">{t['ch_eye']}</span><h2 class="title">{t['ch_h']}</h2><p class="lead" style="margin-top:10px">{t['ch_p']}</p></div>
+<div class="g-kpi"><b>{total}</b><span>{t['ch_since'].format(y=ys[0])}</span><small>{growth}</small></div></div>
+<div class="chart" dir="ltr" role="img" aria-label="{t['ch_h']}: {', '.join(f'{y}: {by.get(y, 0)}' for y in ys)}">{bars}</div>
+</div></section>
+<script>(function(){{var c=document.querySelector('.chart');if(!('IntersectionObserver' in window)){{c.classList.add('in');return}}
+new IntersectionObserver(function(e,o){{if(e[0].isIntersecting){{c.classList.add('in');o.disconnect()}}}},{{threshold:.3}}).observe(c)}})();</script>"""
 
 def home(lang):
     t = T[lang]; up = '../'
@@ -270,6 +310,7 @@ def home(lang):
 <section><div class="wrap">
 <div class="head-row"><div><span class="eyebrow">{t['proj_eye']}</span><h2 class="title">{t['proj_h']}</h2></div><a class="btn btn-outline" href="{up}{lang}/projects/">{t['all_proj']} {ARROW}</a></div>
 <div class="grid" style="margin-top:36px">{cards}</div></div></section>
+{chart(lang)}
 
 <section class="band"><img src="{up}assets/img/workshop.jpg" alt="" loading="lazy"><div class="wrap band-grid">
 <div><span class="eyebrow" style="color:#7CC4FF">{t['band_eye']}</span><h2 class="title">{t['band_h']}</h2><p class="lead" style="color:#DCE8FF">{t['band_p']}</p></div>
@@ -296,39 +337,49 @@ def projects(lang):
             groups += f'''<div class="group" data-s="{s}" data-t="{ty}" id="{s}-{ty}"><div class="subhead"><h2>{t['typ'][ty]}</h2><span class="cnt">{count(len(items), lang)}</span></div>
 <div class="grid">{''.join(card(o, lang, up) for o in items)}</div></div>'''
     chips = f'<button class="chip on" data-t="*">{t["all_types"]}</button>' + ''.join(f'<button class="chip" data-t="{ty}">{t["typ"][ty]} <i></i></button>' for ty in TYPES)
-    body = f'''
+    yrs = sorted({o['year'] for o in P if o['year']}, reverse=True)
+    govs = sorted({o['gov'] for o in P if o['gov'] in GOV}, key=lambda k: gname(k, lang))
+    ysel = f'<select class="fsel" data-f="y" aria-label="{t["d_year"]}"><option value="">{t["all_years"]}</option>' + ''.join(f'<option value="{y}">{y}</option>' for y in yrs) + '</select>'
+    gsel = f'<select class="fsel" data-f="g" aria-label="{t["d_gov"]}"><option value="">{t["all_govs"]}</option>' + ''.join(f'<option value="{k}">{gname(k, lang)}</option>' for k in govs) + '</select>'
+    body = f"""
 <div class="phero"><img src="{up}assets/img/engineer-plant.jpg" alt=""><div class="wrap" style="padding-bottom:40px">
 <div class="crumb"><a href="{up}{lang}/">{t['home']}</a> / {t['proj_title']}</div><h1>{t['proj_title']}</h1><p class="lead" style="color:#C9D4EA;margin-top:10px">{t['proj_lead']}</p></div></div>
 <section style="padding-top:0"><div class="wrap">
 <div class="sections">{secbtn}</div>
-<div class="subs">{chips}<div class="search"><input type="search" placeholder="{t['search']}" aria-label="{t['search']}"></div></div>
+<div class="subs">{chips}</div>
+<div class="filters">{gsel}{ysel}<div class="search"><input type="search" placeholder="{t['search']}" aria-label="{t['search']}"></div></div>
 <div id="groups">{groups}</div><div class="empty">{t['empty']}</div>
 </div></section>
 <script>
 (function(){{
- var S='automation',Ty='*',q='',L=document.documentElement.lang;
+ var S='automation',Ty='*',Y='',G='',q='',L=document.documentElement.lang;
  function cnt(n){{if(L==='en')return n+' project'+(n===1?'':'s');if(n===1)return 'مشروع واحد';if(n===2)return 'مشروعان';var m=n%100;return n+(m>=3&&m<=10?' مشاريع':' مشروعًا')}}
- var secs=[].slice.call(document.querySelectorAll('.sec-btn')),chips=[].slice.call(document.querySelectorAll('.chip')),groups=[].slice.call(document.querySelectorAll('.group')),inp=document.querySelector('.search input');
+ var secs=[].slice.call(document.querySelectorAll('.sec-btn')),chips=[].slice.call(document.querySelectorAll('.chip')),groups=[].slice.call(document.querySelectorAll('.group')),inp=document.querySelector('.search input'),
+     ys=document.querySelector('.fsel[data-f=y]'),gs=document.querySelector('.fsel[data-f=g]');
+ function hit(c){{return (!q||c.dataset.q.indexOf(q)>-1)&&(!Y||c.dataset.y===Y)&&(!G||c.dataset.g===G)}}
  function apply(push){{
   secs.forEach(function(b){{b.classList.toggle('on',b.dataset.s===S)}});
+  ys.value=Y;gs.value=G;
   chips.forEach(function(c){{c.classList.toggle('on',c.dataset.t===Ty);
-    if(c.dataset.t!=='*'){{var n=document.querySelectorAll('.group[data-s="'+S+'"][data-t="'+c.dataset.t+'"] .card').length;c.style.display=n?'':'none';c.querySelector('i').textContent=n}}}});
+    if(c.dataset.t!=='*'){{var n=[].filter.call(document.querySelectorAll('.group[data-s="'+S+'"][data-t="'+c.dataset.t+'"] .card'),hit).length;c.style.display=n?'':'none';c.querySelector('i').textContent=n}}}});
   var shown=0;
   groups.forEach(function(g){{
     var ok=g.dataset.s===S&&(Ty==='*'||g.dataset.t===Ty),n=0;
-    g.querySelectorAll('.card').forEach(function(c){{var m=!q||c.dataset.q.indexOf(q)>-1;c.style.display=m?'':'none';if(m)n++}});
+    g.querySelectorAll('.card').forEach(function(c){{var m=hit(c);c.style.display=m?'':'none';if(m)n++}});
     g.querySelector('.cnt').textContent=cnt(n);g.style.display=ok&&n?'':'none';if(ok)shown+=n;
   }});
   document.querySelector('.empty').style.display=shown?'none':'block';
-  if(push)history.replaceState(null,'','#'+S+(Ty!=='*'?'/'+Ty:''));
+  if(push)history.replaceState(null,'','#'+S+'/'+(Ty==='*'?'all':Ty)+(Y?'/'+Y:'')+(G?'/'+G:''));
  }}
- function fromHash(){{var h=location.hash.slice(1).split('/');if(h[0]==='automation'||h[0]==='electromechanical')S=h[0];Ty=['wwtp','wtp','lifting'].indexOf(h[1])>-1?h[1]:'*';apply(false)}}
+ function fromHash(){{var h=location.hash.slice(1).split('/');if(h[0]==='automation'||h[0]==='electromechanical')S=h[0];Ty=['wwtp','wtp','lifting'].indexOf(h[1])>-1?h[1]:'*';Y='';G='';
+   h.slice(2).forEach(function(x){{if(/^\d{{4}}$/.test(x))Y=x;else if(gs.querySelector('option[value="'+x+'"]'))G=x}});apply(false)}}
  secs.forEach(function(b){{b.onclick=function(){{S=b.dataset.s;Ty='*';apply(true)}}}});
  chips.forEach(function(c){{c.onclick=function(){{Ty=c.dataset.t;apply(true)}}}});
+ ys.onchange=function(){{Y=ys.value;apply(true)}};gs.onchange=function(){{G=gs.value;apply(true)}};
  inp.oninput=function(){{q=inp.value.trim().toLowerCase();apply(false)}};
  window.addEventListener('hashchange',fromHash);fromHash();
 }})();
-</script>'''
+</script>"""
     return page(lang, 'projects/', f"{t['proj_title']} | RMG", t['proj_lead'], body, 'projects', 'projects/', 2)
 
 def detail(o, lang):
@@ -344,7 +395,7 @@ def detail(o, lang):
 <section style="padding-top:60px"><div class="wrap detail">
 <div><img class="cover" src="{up}{o['img']}" alt="{e(title)}" width="720" height="576"><div class="rich" style="margin-top:36px">{rich}</div>{gallery(o, up, title)}</div>
 <aside class="side">
-<div class="box"><ul class="facts"><li>{t['d_section']}: <b>{t['sec'][o['sec']][0]}</b></li><li>{t['d_type']}: <b>{t['typ'][o['type']]}</b></li></ul></div>
+<div class="box"><ul class="facts"><li>{t['d_section']}: <b>{t['sec'][o['sec']][0]}</b></li><li>{t['d_type']}: <b>{t['typ'][o['type']]}</b></li>{f"<li>{t['d_gov']}: <b>{gname(o['gov'], lang)}</b></li>" if o['gov'] in GOV else ''}{f"<li>{t['d_year']}: <b>{o['year']}</b></li>" if o['year'] else ''}</ul></div>
 <div class="box" style="background:var(--blue);color:#fff"><h4 style="color:#fff;font-size:20px">{t['d_quote']}</h4><p style="color:#DCE8FF;font-size:15px;margin-bottom:18px">{t['d_quote_p']}</p><a class="btn" style="background:#fff;color:var(--blue)" href="mailto:{ST['email']}">{t['cta_b']} {ARROW}</a></div>
 <a class="btn btn-outline" href="{up}{lang}/projects/#{o['sec']}/{o['type']}">{t['back']}</a>
 </aside></div></section>

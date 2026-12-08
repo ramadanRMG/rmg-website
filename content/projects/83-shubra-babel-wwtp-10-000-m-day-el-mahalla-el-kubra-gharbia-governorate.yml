@@ -1,18 +1,13 @@
-title_en: Shubra Babel WWTP – 10,000 m³/day, El-Mahalla El-Kubra, Gharbia Governorate
 title_ar: محطة معالجة الصرف الصحي بشبرا بابل – 10,000 م³/يوم، المحلة الكبرى، محافظة الغربية
+title_en: Shubra Babel WWTP – 10,000 m³/day, El-Mahalla El-Kubra, Gharbia Governorate
 section: automation
 type: wwtp
 order: 83
 featured: false
+year: 2021
+governorate: gharbia
 cover: /assets/uploads/projects/83.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Gharbia Water and Wastewater Company</strong><br>Capacity: <strong>10,000 m³/day</strong><br>Location: <strong>Shubra Babel, El-Mahalla El-Kubra, Gharbia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (SBR)</strong><br>Year: <strong>2021–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming and commissioning of the plant control system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC and an RTU panel with an X80 remote I/O drop, each with a 12-inch coated Harmony touch-screen HMI, controlling the inlet works and screens, the SBR aeration tanks with their blowers and decanters, the supernatant pumping station and the sludge thickener. The panels provide 384 installed I/O points (272 DI, 80 DO, 24 AI, 8 AO).</li>
-  </ol>
-  <p>A works-completion record signed on site on 28 May 2025 confirms that the inlet, SBR, thickener and supernatant systems and the link between the main panel and the RTU were tested and operating to the control philosophy.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالغربية</strong><br>الطاقة: <strong>10,000 م³/يوم</strong><br>الموقع: <strong>شبرا بابل، المحلة الكبرى، محافظة الغربية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي بنظام SBR</strong><br>السنة: <strong>2021–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم في المحطة وتوريده وبرمجته وتشغيله.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بوحدة تحكم Schneider Electric Modicon M340، ولوحة RTU بوحدة دخل وخرج بعيدة X80، ولكل منهما شاشة تشغيل لمسية Harmony مطلية مقاس 12 بوصة، للتحكم في أعمال المدخل والمصافي، وأحواض التهوية SBR ونوافخها والديكانترات، ومحطة رفع السائل الطافي، وحوض تركيز الحمأة. ويبلغ إجمالي نقاط الدخل والخرج المركبة 384 نقطة (272 دخلًا رقميًا، و80 خرجًا رقميًا، و24 دخلًا تناظريًا، و8 مخارج تناظرية).</li>
   </ol>
   <p>يثبت محضر إنهاء أعمال وُقّع في الموقع في 28 مايو 2025 اختبار منظومات المدخل وأحواض SBR وتركيز الحمأة والسائل الطافي، والربط بين اللوحة الرئيسية ولوحة RTU، وعملها وفق فلسفة التشغيل.</p>
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Gharbia Water and Wastewater Company</strong><br>Capacity: <strong>10,000 m³/day</strong><br>Location: <strong>Shubra Babel, El-Mahalla El-Kubra, Gharbia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (SBR)</strong><br>Year: <strong>2021–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming and commissioning of the plant control system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC and an RTU panel with an X80 remote I/O drop, each with a 12-inch coated Harmony touch-screen HMI, controlling the inlet works and screens, the SBR aeration tanks with their blowers and decanters, the supernatant pumping station and the sludge thickener. The panels provide 384 installed I/O points (272 DI, 80 DO, 24 AI, 8 AO).</li>
+  </ol>
+  <p>A works-completion record signed on site on 28 May 2025 confirms that the inlet, SBR, thickener and supernatant systems and the link between the main panel and the RTU were tested and operating to the control philosophy.</p>

@@ -1,18 +1,13 @@
-title_en: Beit Allam WTP – 6,480 m³/day, Sohag
 title_ar: محطة مياه الشرب المطورة ببيت علام – 6,480 م³/يوم، سوهاج
+title_en: Beit Allam WTP – 6,480 m³/day, Sohag
 section: automation
 type: wtp
 order: 38
 featured: false
+year: 2021
+governorate: sohag
 cover: /assets/uploads/projects/38.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Architecture House for Contracting (El-Bait El-Meamary)</strong><br>End user: <strong>Sohag Water and Wastewater Company</strong><br>Capacity: <strong>75 l/s (6,480 m³/day)</strong><br>Location: <strong>Beit Allam, Sohag Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (developed compact plant)</strong><br>Year: <strong>2021–2024</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, programming, testing, commissioning supervision and operator training for the plant control system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC and a Magelis HMI, with 296 installed I/O points (192 DI, 64 DO, 32 AI, 8 AO), plus 3 filter control desks with Schneider Electric Modicon M221 PLCs. The system controls the raw and treated water pumps (including VFD speed control), mixers, bridges, air blowers, dosing pumps, filter valves and automatic backwash, chlorination, belt press and water hammer protection.</li>
-  </ol>
-  <p>The automatic operation of the treated water pumps, filtration and backwash was tested on site between 27 November and 1 December 2022, when the contractor's team was trained on the HMI and the as-built drawings and PLC and HMI programs were handed over.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>البيت المعماري للمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بسوهاج</strong><br>الطاقة: <strong>75 لتر/ث (6,480 م³/يوم)</strong><br>الموقع: <strong>بيت علام، محافظة سوهاج، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب مطورة</strong><br>السنة: <strong>2021–2024</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد نظام التحكم الآلي بالمحطة وبرمجته واختباره والإشراف على تشغيله وتدريب فريق التشغيل.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بوحدة Schneider Electric Modicon M340 وشاشة تشغيل Magelis، تضم 296 نقطة إدخال وإخراج مركّبة (192 دخلًا رقميًا و64 خرجًا رقميًا و32 دخلًا تناظريًا و8 مخارج تناظرية)، إضافة إلى 3 ترابيزات تشغيل للمرشحات بوحدات Schneider Electric Modicon M221. وتتحكم المنظومة في طلمبات المياه العكرة والمرشحة (مع التحكم في السرعة عبر مغيرات السرعة)، والخلاطات، والكباري، ونافخات الهواء، وطلمبات الحقن، ومحابس المرشحات والغسيل العكسي الآلي، والكلور، والمكبس الحزامي، ومنظومة الحماية من الطرق المائي.</li>
   </ol>
   <p>اختُبر التشغيل الآلي لطلمبات المياه المرشحة والترشيح والغسيل العكسي بالموقع في الفترة من 27 نوفمبر إلى 1 ديسمبر 2022، ودُرّب فريق المقاول على التشغيل من شاشة HMI، وسُلّمت الرسومات النهائية وبرامج PLC وHMI.</p>
+body_en: |
+  <p>Main contractor: <strong>Architecture House for Contracting (El-Bait El-Meamary)</strong><br>End user: <strong>Sohag Water and Wastewater Company</strong><br>Capacity: <strong>75 l/s (6,480 m³/day)</strong><br>Location: <strong>Beit Allam, Sohag Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (developed compact plant)</strong><br>Year: <strong>2021–2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming, testing, commissioning supervision and operator training for the plant control system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC and a Magelis HMI, with 296 installed I/O points (192 DI, 64 DO, 32 AI, 8 AO), plus 3 filter control desks with Schneider Electric Modicon M221 PLCs. The system controls the raw and treated water pumps (including VFD speed control), mixers, bridges, air blowers, dosing pumps, filter valves and automatic backwash, chlorination, belt press and water hammer protection.</li>
+  </ol>
+  <p>The automatic operation of the treated water pumps, filtration and backwash was tested on site between 27 November and 1 December 2022, when the contractor's team was trained on the HMI and the as-built drawings and PLC and HMI programs were handed over.</p>

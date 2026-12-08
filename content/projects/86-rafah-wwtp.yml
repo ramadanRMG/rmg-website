@@ -1,12 +1,14 @@
-title_en: Rafah WWTP
 title_ar: محطة معالجة الصرف الصحي رفح
+title_en: Rafah WWTP
 section: automation
 type: wwtp
 order: 86
 featured: false
+year: 2022
+governorate: north-sinai
 cover: /assets/uploads/projects/86.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Cairomatic</strong><br>End user: <strong>Armed Forces Engineering Authority – Military Works Department</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Location: <strong>Egypt</strong></p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة كايروماتيك</strong><br>المستخدم النهائي: <strong>الهيئة الهندسية للقوات المسلحة - إدارة الأشغال العسكرية</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>الموقع: <strong>مصر</strong></p>
+body_en: |
+  <p>Main contractor: <strong>Cairomatic</strong><br>End user: <strong>Armed Forces Engineering Authority – Military Works Department</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Location: <strong>Egypt</strong></p>

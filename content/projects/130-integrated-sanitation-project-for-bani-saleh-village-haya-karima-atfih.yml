@@ -1,18 +1,13 @@
-title_en: Integrated Sanitation Project for Bani Saleh Village (Haya Karima), Atfih, Giza
 title_ar: مشروع الصرف الصحي المتكامل لقرية بني صالح (حياة كريمة)، أطفيح، الجيزة
+title_en: Integrated Sanitation Project for Bani Saleh Village (Haya Karima), Atfih, Giza
 section: electromechanical
 type: lifting
 order: 130
 featured: false
+year: 2021
+governorate: giza
 cover: /assets/uploads/projects/130.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Military Production Co. for Projects, Engineering Consultancy &amp; General Supplies</strong><br>End user: <strong>Giza Water and Wastewater Company</strong><br>Location: <strong>Bani Saleh, Atfih, Giza Governorate, Egypt</strong><br>Project type: <strong>Wastewater lifting stations (Haya Karima programme)</strong><br>Year: <strong>2021–2024</strong></p>
-  <p><strong>Scope of work:</strong><br>Turnkey design and execution of the civil and electromechanical works of the main lifting station and the sub lifting stations, including testing, commissioning, client training and handover.</p>
-  <ol>
-  <li><strong>Automation system:</strong> One control panel per station with a Schneider Electric Modicon M221 PLC, controlling 3 pumps at the main station and 2 pumps at each sub station, with a level meter and a flow meter per station. RMG also designed the low-voltage switchboards and external lighting panels.</li>
-  </ol>
-  <p>The main station and Sub-station 1 were taken over under preliminary acceptance on 5 May 2024, with the end user and the Executive Agency for Drinking Water and Wastewater present.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة الإنتاج الحربي للمشروعات والاستشارات الهندسية والتوريدات العامة</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالجيزة</strong><br>الموقع: <strong>بني صالح، مركز أطفيح، محافظة الجيزة، مصر</strong><br>نوع المشروع: <strong>محطات رفع صرف صحي (المبادرة الرئاسية حياة كريمة)</strong><br>السنة: <strong>2021–2024</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتنفيذ الأعمال المدنية والكهروميكانيكية المتكاملة لمحطة الرفع الرئيسية ومحطات الرفع الفرعية بنظام تسليم المفتاح، شاملة الاختبار والتشغيل وتدريب العميل والتسليم.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم لكل محطة بوحدة PLC من طراز Modicon M221 من شنايدر إلكتريك، تتحكم في 3 طلمبات بالمحطة الرئيسية وطلمبتين بكل محطة فرعية، مع جهاز لقياس المنسوب وآخر لقياس التصرف بكل محطة. كما صممت RMG لوحات الجهد المنخفض ولوحات الإنارة الخارجية.</li>
   </ol>
   <p>جرى الاستلام الابتدائي للمحطة الرئيسية ومحطة الرفع الفرعية 1 في 5 مايو 2024 بحضور ممثلي المستخدم النهائي والجهاز التنفيذي لمياه الشرب والصرف الصحي.</p>
+body_en: |
+  <p>Main contractor: <strong>Military Production Co. for Projects, Engineering Consultancy &amp; General Supplies</strong><br>End user: <strong>Giza Water and Wastewater Company</strong><br>Location: <strong>Bani Saleh, Atfih, Giza Governorate, Egypt</strong><br>Project type: <strong>Wastewater lifting stations (Haya Karima programme)</strong><br>Year: <strong>2021–2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Turnkey design and execution of the civil and electromechanical works of the main lifting station and the sub lifting stations, including testing, commissioning, client training and handover.</p>
+  <ol>
+  <li><strong>Automation system:</strong> One control panel per station with a Schneider Electric Modicon M221 PLC, controlling 3 pumps at the main station and 2 pumps at each sub station, with a level meter and a flow meter per station. RMG also designed the low-voltage switchboards and external lighting panels.</li>
+  </ol>
+  <p>The main station and Sub-station 1 were taken over under preliminary acceptance on 5 May 2024, with the end user and the Executive Agency for Drinking Water and Wastewater present.</p>

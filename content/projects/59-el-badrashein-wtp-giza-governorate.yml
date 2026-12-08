@@ -1,20 +1,22 @@
-title_en: El-Badrashein WTP – Giza Governorate
 title_ar: محطة مياه البدرشين – محافظة الجيزة
+title_en: El-Badrashein WTP – Giza Governorate
 section: automation
 type: wtp
 order: 59
 featured: false
+year: 2015
+governorate: giza
 cover: /assets/uploads/projects/59.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Giza Water and Wastewater Company</strong><br>Location: <strong>El-Badrashein, Giza Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (filter control rehabilitation)</strong><br>Year: <strong>2015–2017</strong></p>
-  <p><strong>Scope of work:</strong><br>Maintenance, repair and rehabilitation of the electrical panels and the control and monitoring desks of four filters, awarded by the water company through a public tender in 2015.</p>
-  <ol>
-  <li><strong>Automation system:</strong> four filter control desks (filters 7 to 10) reworked and reprogrammed on Schneider Electric Twido PLCs, handling the filter valves, backwash pumps and air blowers for automatic filtration and backwash sequences.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالجيزة</strong><br>الموقع: <strong>البدرشين، محافظة الجيزة، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (تأهيل منظومة التحكم في المرشحات)</strong><br>السنة: <strong>2015–2017</strong></p>
   <p><strong>نطاق العمل:</strong><br>صيانة وإصلاح وإعادة تأهيل اللوحات الكهربائية وترابيزات التحكم والمراقبة لأربعة مرشحات، وقد أسندتها شركة المياه عبر مناقصة عامة عام 2015.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> إعادة تأهيل وبرمجة أربع ترابيزات تحكم للمرشحات (من 7 إلى 10) بحاكمات Schneider Electric Twido، تتحكم في محابس المرشح وطلمبات الغسيل العكسي ونوافخ الهواء لتنفيذ دورات الترشيح والغسيل آليًا.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Giza Water and Wastewater Company</strong><br>Location: <strong>El-Badrashein, Giza Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (filter control rehabilitation)</strong><br>Year: <strong>2015–2017</strong></p>
+  <p><strong>Scope of work:</strong><br>Maintenance, repair and rehabilitation of the electrical panels and the control and monitoring desks of four filters, awarded by the water company through a public tender in 2015.</p>
+  <ol>
+  <li><strong>Automation system:</strong> four filter control desks (filters 7 to 10) reworked and reprogrammed on Schneider Electric Twido PLCs, handling the filter valves, backwash pumps and air blowers for automatic filtration and backwash sequences.</li>
   </ol>

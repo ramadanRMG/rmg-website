@@ -1,18 +1,13 @@
-title_en: El-Hamouly WWTP – 10,000–15,000 m³/day, Fayoum Governorate
 title_ar: محطة معالجة الصرف الصحي بالحامولي – 10,000–15,000 م³/يوم، محافظة الفيوم
+title_en: El-Hamouly WWTP – 10,000–15,000 m³/day, Fayoum Governorate
 section: automation
 type: wwtp
 order: 124
 featured: false
+year: 2023
+governorate: fayoum
 cover: /assets/uploads/projects/124.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>10,000–15,000 m³/day</strong><br>Location: <strong>El-Hamouly, Youssef El-Seddik, Fayoum Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2023–2024</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply and PLC/HMI programming of the plant control system with spare parts, plus supervision of installation and commissioning.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 IP54 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 440 installed I/O points (320 DI, 64 DO, 40 AI, 16 AO).</li>
-  </ol>
-  <p>NOPWASD's Testing and Industrial Control Department inspected both panels on 14 August 2024 against the approved technical offer.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>فاباج (VA TECH WABAG)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>10,000–15,000 م³/يوم</strong><br>الموقع: <strong>الحامولي، مركز يوسف الصديق، محافظة الفيوم، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2023–2024</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المحطة وبرمجة وحدات PLC وشاشات HMI مع قطع الغيار، إلى جانب الإشراف على التركيب والتشغيل.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم بدرجة حماية IP54 بوحدات Schneider Electric Modicon M340، في كل منهما شاشة HMI لمسية مقاس 12 بوصة، ومربوطتان عبر مبدّلات شبكة Modicon مُدارة بمنافذ ألياف ضوئية أحادية النمط. إجمالي 440 نقطة إدخال وإخراج مركّبة (320 DI، و64 DO، و40 AI، و16 AO).</li>
   </ol>
   <p>فحصت إدارة الاختبارات والرقابة على الصناعة بالهيئة القومية لمياه الشرب والصرف الصحي اللوحتين في 14 أغسطس 2024 وفقًا للعرض الفني المعتمد.</p>
+body_en: |
+  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>10,000–15,000 m³/day</strong><br>Location: <strong>El-Hamouly, Youssef El-Seddik, Fayoum Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2023–2024</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and PLC/HMI programming of the plant control system with spare parts, plus supervision of installation and commissioning.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 IP54 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 440 installed I/O points (320 DI, 64 DO, 40 AI, 16 AO).</li>
+  </ol>
+  <p>NOPWASD's Testing and Industrial Control Department inspected both panels on 14 August 2024 against the approved technical offer.</p>

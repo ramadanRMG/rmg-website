@@ -1,20 +1,13 @@
-title_en: Dashasha WWTP – Beni Suef Governorate
 title_ar: محطة معالجة الصرف الصحي بدشاشة – محافظة بني سويف
+title_en: Dashasha WWTP – Beni Suef Governorate
 section: automation
 type: wwtp
 order: 103
 featured: false
+year: 2024
+governorate: beni-suef
 cover: /assets/uploads/projects/103.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Dashasha, Somosta, Beni Suef Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, installation supervision and testing of the plant instrumentation, control and SCADA system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 6 control panels, each with a Schneider Electric Modicon M340 PLC and a 12-inch HMI: a master panel and 5 zone panels (inlet and grit removal, aeration, return and excess sludge, treated water, sludge thickening). 980 installed I/O points (704 DI, 192 DO, 72 AI, 12 AO).</li>
-  <li><strong>SCADA system:</strong> Server and client stations with 2,500-tag licences, 55-inch display screen and printers.</li>
-  <li><strong>Instrumentation (53 devices):</strong> 4 flow meters, 7 ultrasonic and differential level transmitters, 1 float switch, 19 pressure gauges and 22 analysers (pH, conductivity, turbidity, dissolved oxygen and MLSS).</li>
-  </ol>
-  <p>The technical offer was approved by NOPWASD on 9 February 2025.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>دشاشة، مركز سمسطا، محافظة بني سويف، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (حياة كريمة)</strong><br>السنة: <strong>2024–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد منظومة أجهزة القياس والتحكم ونظام SCADA للمحطة، والإشراف على تركيبها واختبارها.</p>
@@ -24,3 +17,12 @@ body_ar: |
   <li><strong>أجهزة القياس (53 جهازًا):</strong> 4 أجهزة قياس تصرف، و7 أجهزة قياس منسوب بالموجات فوق الصوتية والفرق، ومفتاح عوامة واحد، و19 مقياس ضغط، و22 جهاز تحليل (الأس الهيدروجيني، والتوصيلية، والعكارة، والأكسجين الذائب، وMLSS).</li>
   </ol>
   <p>اعتمدت الهيئة القومية لمياه الشرب والصرف الصحي العرض الفني في 9 فبراير 2025.</p>
+body_en: |
+  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Dashasha, Somosta, Beni Suef Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation supervision and testing of the plant instrumentation, control and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 6 control panels, each with a Schneider Electric Modicon M340 PLC and a 12-inch HMI: a master panel and 5 zone panels (inlet and grit removal, aeration, return and excess sludge, treated water, sludge thickening). 980 installed I/O points (704 DI, 192 DO, 72 AI, 12 AO).</li>
+  <li><strong>SCADA system:</strong> Server and client stations with 2,500-tag licences, 55-inch display screen and printers.</li>
+  <li><strong>Instrumentation (53 devices):</strong> 4 flow meters, 7 ultrasonic and differential level transmitters, 1 float switch, 19 pressure gauges and 22 analysers (pH, conductivity, turbidity, dissolved oxygen and MLSS).</li>
+  </ol>
+  <p>The technical offer was approved by NOPWASD on 9 February 2025.</p>

@@ -1,22 +1,24 @@
-title_en: Qantir WWTP – Sharqia Governorate
 title_ar: محطة معالجة الصرف الصحي بقنطير – محافظة الشرقية
+title_en: Qantir WWTP – Sharqia Governorate
 section: automation
 type: wwtp
 order: 87
 featured: false
+year: 2019
+governorate: sharqia
 cover: /assets/uploads/projects/87.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>ProService (The Engineering Company for Projects Services)</strong><br>End user: <strong>Sharqia Water and Wastewater Company</strong><br>Location: <strong>Qantir, Faqous cluster, Sharqia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant – Integrated Sanitation and Sewage Infrastructure Project (ISSIP 2)</strong><br>Year: <strong>2019–2022</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming, testing and commissioning of the plant control and SCADA system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 3 control zones: a main control panel with a Schneider Electric Modicon M340 PLC and 2 RIO panels (Modicon X80 remote racks) covering the inlet works, primary and final sedimentation, aeration, sludge thickening and chlorination. 406 I/O points (280 DI, 80 DO, 40 AI, 6 AO) per the technical offer.</li>
-  <li><strong>SCADA system:</strong> Schneider Electric Vijeo Citect (now AVEVA Plant SCADA) server and client, operator station and 55-inch overview screen, linked to the PLC and RIO panels over a fibre-optic Ethernet network.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>بروسيرفيس (الشركة الهندسية لخدمات المشاريع)</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالشرقية</strong><br>الموقع: <strong>قنطير، تجمع فاقوس، محافظة الشرقية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي – مشروع البنية الأساسية المتكاملة للصرف الصحي (ISSIP 2)</strong><br>السنة: <strong>2019–2022</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم والمراقبة SCADA للمحطة وتوريده وتركيبه وبرمجته واختباره وتشغيله.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> ثلاث مناطق تحكم: لوحة تحكم رئيسية بوحدة تحكم منطقي Schneider Electric Modicon M340 ولوحتا RIO (وحدات Modicon X80 عن بُعد) تغطي أعمال المدخل والترسيب الابتدائي والنهائي والتهوية وتكثيف الحمأة والكلورة، بإجمالي 406 نقاط إدخال وإخراج (280 DI و80 DO و40 AI و6 AO) وفق العرض الفني.</li>
   <li><strong>نظام المراقبة SCADA:</strong> خادم وعميل Schneider Electric Vijeo Citect (حاليًا AVEVA Plant SCADA)، ومحطة تشغيل وشاشة عرض عامة مقاس 55 بوصة، مرتبطة بلوحات PLC وRIO عبر شبكة إيثرنت من الألياف الضوئية.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>ProService (The Engineering Company for Projects Services)</strong><br>End user: <strong>Sharqia Water and Wastewater Company</strong><br>Location: <strong>Qantir, Faqous cluster, Sharqia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant – Integrated Sanitation and Sewage Infrastructure Project (ISSIP 2)</strong><br>Year: <strong>2019–2022</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming, testing and commissioning of the plant control and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 3 control zones: a main control panel with a Schneider Electric Modicon M340 PLC and 2 RIO panels (Modicon X80 remote racks) covering the inlet works, primary and final sedimentation, aeration, sludge thickening and chlorination. 406 I/O points (280 DI, 80 DO, 40 AI, 6 AO) per the technical offer.</li>
+  <li><strong>SCADA system:</strong> Schneider Electric Vijeo Citect (now AVEVA Plant SCADA) server and client, operator station and 55-inch overview screen, linked to the PLC and RIO panels over a fibre-optic Ethernet network.</li>
   </ol>

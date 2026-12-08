@@ -1,18 +1,13 @@
-title_en: El-Kalabat WWTP – 20,000–40,000 m³/day, Assiut Governorate
 title_ar: محطة معالجة الصرف الصحي بالكلابات – 20,000–40,000 م³/يوم، محافظة أسيوط
+title_en: El-Kalabat WWTP – 20,000–40,000 m³/day, Assiut Governorate
 section: automation
 type: wwtp
 order: 120
 featured: false
+year: 2026
+governorate: assiut
 cover: /assets/uploads/projects/120.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>20,000–40,000 m³/day</strong><br>Location: <strong>El-Kalabat, El-Fath District, Assiut Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, installation and commissioning of the plant control system, including PLC and HMI software and programming, with spare parts.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 504 installed I/O points (320 DI, 128 DO, 40 AI, 16 AO).</li>
-  </ol>
-  <p>NOPWASD's Testing and Industrial Control Department inspected both panels on 3 May 2026 and found them compliant with the approved technical offer.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>فاباج (VA TECH WABAG)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>20,000–40,000 م³/يوم</strong><br>الموقع: <strong>الكلابات، مركز الفتح، محافظة أسيوط، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المحطة وتركيبها وتشغيلها، شاملة برمجيات وبرمجة وحدات PLC وشاشات HMI، مع قطع الغيار.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم بوحدات Schneider Electric Modicon M340، في كل منهما شاشة HMI لمسية مقاس 12 بوصة، ومربوطتان عبر مبدّلات شبكة Modicon مُدارة بمنافذ ألياف ضوئية أحادية النمط. إجمالي 504 نقطة إدخال وإخراج مركّبة (320 DI، و128 DO، و40 AI، و16 AO).</li>
   </ol>
   <p>فحصت إدارة الاختبارات والرقابة على الصناعة بالهيئة القومية لمياه الشرب والصرف الصحي اللوحتين في 3 مايو 2026، وثبتت مطابقتهما للعرض الفني المعتمد.</p>
+body_en: |
+  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>20,000–40,000 m³/day</strong><br>Location: <strong>El-Kalabat, El-Fath District, Assiut Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation and commissioning of the plant control system, including PLC and HMI software and programming, with spare parts.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 504 installed I/O points (320 DI, 128 DO, 40 AI, 16 AO).</li>
+  </ol>
+  <p>NOPWASD's Testing and Industrial Control Department inspected both panels on 3 May 2026 and found them compliant with the approved technical offer.</p>

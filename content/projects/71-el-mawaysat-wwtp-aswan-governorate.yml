@@ -1,20 +1,13 @@
-title_en: El-Mawaysat WWTP – Aswan Governorate
 title_ar: محطة معالجة الصرف الصحي بالمويسات – محافظة أسوان
+title_en: El-Mawaysat WWTP – Aswan Governorate
 section: automation
 type: wwtp
 order: 71
 featured: false
+year: 2019
+governorate: aswan
 cover: /assets/uploads/projects/71.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Devash Control Systems (DCS)</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>El-Mawaysat, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2019–2020</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming and commissioning of the control panels, instrumentation and SCADA system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC, linked to zone control panels with Modicon M221 controllers for the inlet and screens, grit removal, aeration tanks, thickeners, return and excess sludge, supernatant, chlorination and treated-water pumping areas.</li>
-  <li><strong>SCADA system:</strong> Vijeo Citect (now AVEVA Plant SCADA) on an operator workstation with a 55-inch display.</li>
-  <li><strong>Instrumentation (22 devices):</strong> 6 flow meters (1 open-channel and 5 ultrasonic), 4 ultrasonic level transmitters and 12 analysers (6 dissolved oxygen, 3 turbidity, 2 pH and 1 conductivity).</li>
-  </ol>
-  <p>The technical offer for the control panels and instrumentation was approved by NOPWASD's Central Design Department in September 2019.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>ديفاش لنظم التحكم (DCS)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>المويسات، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2019–2020</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم لوحات التحكم وأجهزة القياس ونظام المراقبة SCADA وتوريدها وتركيبها وبرمجتها وتشغيلها.</p>
@@ -24,3 +17,12 @@ body_ar: |
   <li><strong>أجهزة القياس (22 جهازًا):</strong> 6 أجهزة لقياس التدفق (جهاز للقنوات المفتوحة و5 أجهزة بالموجات فوق الصوتية)، و4 أجهزة لقياس المنسوب بالموجات فوق الصوتية، و12 محللًا (6 للأكسجين الذائب، و3 للعكارة، و2 للأس الهيدروجيني، وجهاز للتوصيلية).</li>
   </ol>
   <p>اعتمدت الإدارة المركزية للتصميمات بالهيئة القومية لمياه الشرب والصرف الصحي العرض الفني للوحات التحكم وأجهزة القياس في سبتمبر 2019.</p>
+body_en: |
+  <p>Main contractor: <strong>Devash Control Systems (DCS)</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>El-Mawaysat, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2019–2020</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming and commissioning of the control panels, instrumentation and SCADA system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with a Schneider Electric Modicon M340 PLC, linked to zone control panels with Modicon M221 controllers for the inlet and screens, grit removal, aeration tanks, thickeners, return and excess sludge, supernatant, chlorination and treated-water pumping areas.</li>
+  <li><strong>SCADA system:</strong> Vijeo Citect (now AVEVA Plant SCADA) on an operator workstation with a 55-inch display.</li>
+  <li><strong>Instrumentation (22 devices):</strong> 6 flow meters (1 open-channel and 5 ultrasonic), 4 ultrasonic level transmitters and 12 analysers (6 dissolved oxygen, 3 turbidity, 2 pH and 1 conductivity).</li>
+  </ol>
+  <p>The technical offer for the control panels and instrumentation was approved by NOPWASD's Central Design Department in September 2019.</p>

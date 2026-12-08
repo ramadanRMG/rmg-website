@@ -5,72 +5,30 @@ type: wtp
 order: 57
 featured: false
 draft: false
+year: 2017
+governorate: cairo
 cover: /assets/uploads/projects/57.jpg
 gallery:
-  - /assets/uploads/projects/img-6244.jpg
-  - /assets/uploads/projects/img-6901.jpg
-  - /assets/uploads/projects/img-6898.jpg
-  - /assets/uploads/projects/1970-01-01-4679.jpg
-  - /assets/uploads/projects/8.jpg
-body_ar: >
-  <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم
-  النهائي: <strong>شركة مياه الشرب بالقاهرة الكبرى</strong><br>الموقع:
-  <strong>روض الفرج، محافظة القاهرة، مصر</strong><br>نوع المشروع: <strong>محطة
-  مياه شرب (تأهيل منظومة التحكم في المرشحات)</strong><br>السنة:
-  <strong>2017–2020</strong></p>
-
-  <p><strong>نطاق العمل:</strong><br>تصميم وتوريد وتركيب وبرمجة واختبار منظومة
-  تحكم جديدة بالحاكمات المنطقية القابلة للبرمجة (PLC) لغسيل المرشحات في وحدة
-  المرشحات التشيكية، مع تدريب العاملين، بموجب عقد عام 2017 وأمر إضافي عام
-  2018.</p>
-
+- /assets/uploads/projects/img-6244.jpg
+- /assets/uploads/projects/img-6901.jpg
+- /assets/uploads/projects/img-6898.jpg
+- /assets/uploads/projects/1970-01-01-4679.jpg
+- /assets/uploads/projects/8.jpg
+body_ar: |
+  <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب بالقاهرة الكبرى</strong><br>الموقع: <strong>روض الفرج، محافظة القاهرة، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (تأهيل منظومة التحكم في المرشحات)</strong><br>السنة: <strong>2017–2020</strong></p>
+  <p><strong>نطاق العمل:</strong><br>تصميم وتوريد وتركيب وبرمجة واختبار منظومة تحكم جديدة بالحاكمات المنطقية القابلة للبرمجة (PLC) لغسيل المرشحات في وحدة المرشحات التشيكية، مع تدريب العاملين، بموجب عقد عام 2017 وأمر إضافي عام 2018.</p>
   <ol>
-
-  <li><strong>نظام التحكم الآلي:</strong> إعادة تنفيذ دوائر 12 ترابيزة تشغيل
-  للمرشحات، في كل منها حاكم Schneider Electric Modicon M241 ومبيّن رقمي للمنسوب،
-  ولوحة تحكم رئيسية جديدة بحاكم Modicon M340 تتحكم في طلمبات ونوافخ الغسيل. في
-  كل ترابيزة وفي اللوحة الرئيسية 32 دخلًا رقميًا و16 خرجًا رقميًا و4 دخول
-  تناظرية وخرجان تناظريان، باحتياطي لا يقل عن 20%.</li>
-
-  <li><strong>شاشة التشغيل والشبكة:</strong> شاشة HMI مقاس 15 بوصة على اللوحة
-  الرئيسية، مرتبطة بجميع ترابيزات المرشحات عبر شبكة Ethernet نجمية بثلاثة
-  محوّلات ذات 8 منافذ وكابلات CAT5 جديدة.</li>
-
-  <li><strong>أجهزة القياس (13 جهازًا):</strong> 13 جهاز قياس منسوب بالموجات فوق
-  الصوتية للمرشحات.</li>
-
+  <li><strong>نظام التحكم الآلي:</strong> إعادة تنفيذ دوائر 12 ترابيزة تشغيل للمرشحات، في كل منها حاكم Schneider Electric Modicon M241 ومبيّن رقمي للمنسوب، ولوحة تحكم رئيسية جديدة بحاكم Modicon M340 تتحكم في طلمبات ونوافخ الغسيل. في كل ترابيزة وفي اللوحة الرئيسية 32 دخلًا رقميًا و16 خرجًا رقميًا و4 دخول تناظرية وخرجان تناظريان، باحتياطي لا يقل عن 20%.</li>
+  <li><strong>شاشة التشغيل والشبكة:</strong> شاشة HMI مقاس 15 بوصة على اللوحة الرئيسية، مرتبطة بجميع ترابيزات المرشحات عبر شبكة Ethernet نجمية بثلاثة محوّلات ذات 8 منافذ وكابلات CAT5 جديدة.</li>
+  <li><strong>أجهزة القياس (13 جهازًا):</strong> 13 جهاز قياس منسوب بالموجات فوق الصوتية للمرشحات.</li>
   </ol>
-
-  <p>سُجّل الاستلام الابتدائي في 29 أكتوبر 2018، ومنحت شركة المياه الاستلام
-  النهائي في 3 فبراير 2020.</p>
-body_en: >
-  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End
-  user: <strong>Greater Cairo Water Company</strong><br>Location: <strong>Rod
-  El-Farag, Cairo Governorate, Egypt</strong><br>Project type: <strong>Water
-  treatment plant (filter control rehabilitation)</strong><br>Year:
-  <strong>2017–2020</strong></p>
-
-  <p><strong>Scope of work:</strong><br>Design, supply, installation,
-  programming, testing and training for a new PLC-based control system for
-  filter washing in the Czech filter unit, under a 2017 contract with an
-  additional order in 2018.</p>
-
+  <p>سُجّل الاستلام الابتدائي في 29 أكتوبر 2018، ومنحت شركة المياه الاستلام النهائي في 3 فبراير 2020.</p>
+body_en: |
+  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Greater Cairo Water Company</strong><br>Location: <strong>Rod El-Farag, Cairo Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (filter control rehabilitation)</strong><br>Year: <strong>2017–2020</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming, testing and training for a new PLC-based control system for filter washing in the Czech filter unit, under a 2017 contract with an additional order in 2018.</p>
   <ol>
-
-  <li><strong>Automation system:</strong> 12 rewired filter control desks, each
-  with a Schneider Electric Modicon M241 PLC and a digital level indicator, and
-  a new main control panel with a Modicon M340 PLC controlling the wash pumps
-  and blowers. Each desk and the main panel have 32 DI, 16 DO, 4 AI and 2 AO
-  installed, with at least 20% spare.</li>
-
-  <li><strong>HMI and network:</strong> a 15-inch HMI on the main panel, linked
-  to all filter desks over an Ethernet star network with three 8-port switches
-  and new CAT5 cabling.</li>
-
-  <li><strong>Instrumentation (13 devices):</strong> 13 ultrasonic level
-  transmitters for the filters.</li>
-
+  <li><strong>Automation system:</strong> 12 rewired filter control desks, each with a Schneider Electric Modicon M241 PLC and a digital level indicator, and a new main control panel with a Modicon M340 PLC controlling the wash pumps and blowers. Each desk and the main panel have 32 DI, 16 DO, 4 AI and 2 AO installed, with at least 20% spare.</li>
+  <li><strong>HMI and network:</strong> a 15-inch HMI on the main panel, linked to all filter desks over an Ethernet star network with three 8-port switches and new CAT5 cabling.</li>
+  <li><strong>Instrumentation (13 devices):</strong> 13 ultrasonic level transmitters for the filters.</li>
   </ol>
-
-  <p>Initial acceptance was recorded on 29 October 2018, and the water company
-  granted final acceptance on 3 February 2020.</p>
+  <p>Initial acceptance was recorded on 29 October 2018, and the water company granted final acceptance on 3 February 2020.</p>

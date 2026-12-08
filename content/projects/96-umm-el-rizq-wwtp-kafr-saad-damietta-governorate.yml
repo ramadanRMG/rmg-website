@@ -1,19 +1,13 @@
-title_en: Umm El-Rizq WWTP – Kafr Saad, Damietta Governorate
 title_ar: محطة معالجة الصرف الصحي بأم الرزق – كفر سعد، محافظة دمياط
+title_en: Umm El-Rizq WWTP – Kafr Saad, Damietta Governorate
 section: automation
 type: wwtp
 order: 96
 featured: false
+year: 2025
+governorate: damietta
 cover: /assets/uploads/projects/96.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Nasr City Company for Trade and Contracting</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Umm El-Rizq, Kafr Saad, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant – Haya Karima initiative</strong><br>Year: <strong>2025–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision, testing and commissioning of the plant PLC and HMI control system, plus the control panel and instruments of the chlorine and alum dosing system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 zone control panels, each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, with 436 installed I/O points (256 DI, 128 DO, 40 AI, 12 AO), and an IP66 control panel for the chlorine and alum dosing system built with Schneider Electric components.</li>
-  <li><strong>Instrumentation (10 devices):</strong> 1 ultrasonic level transmitter, 2 pressure switches and 7 float level switches.</li>
-  </ol>
-  <p>The dosing system panel passed its factory acceptance test at RMG on 5 November 2025, and the two PLC panels passed the FAT and visual inspection witnessed by Nasr City on 30 March 2026.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة مدينة نصر للتجارة والمقاولات</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>أم الرزق، مركز كفر سعد، محافظة دمياط، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي – مبادرة حياة كريمة</strong><br>السنة: <strong>2025–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم بوحدات PLC وشاشات HMI للمحطة وتوريده وبرمجته والإشراف على تركيبه واختباره وتشغيله، إضافةً إلى لوحة التحكم وأجهزة القياس لمنظومة حقن الكلور والشبة.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>أجهزة القياس (10 أجهزة):</strong> جهاز لقياس المنسوب بالموجات فوق الصوتية، ومفتاحا ضغط، و7 مفاتيح منسوب عوامة.</li>
   </ol>
   <p>اجتازت لوحة منظومة الحقن اختبار القبول بالمصنع في RMG يوم 5 نوفمبر 2025، واجتازت لوحتا PLC اختبار القبول والفحص الظاهري بحضور شركة مدينة نصر يوم 30 مارس 2026.</p>
+body_en: |
+  <p>Main contractor: <strong>Nasr City Company for Trade and Contracting</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Umm El-Rizq, Kafr Saad, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant – Haya Karima initiative</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision, testing and commissioning of the plant PLC and HMI control system, plus the control panel and instruments of the chlorine and alum dosing system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 zone control panels, each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, with 436 installed I/O points (256 DI, 128 DO, 40 AI, 12 AO), and an IP66 control panel for the chlorine and alum dosing system built with Schneider Electric components.</li>
+  <li><strong>Instrumentation (10 devices):</strong> 1 ultrasonic level transmitter, 2 pressure switches and 7 float level switches.</li>
+  </ol>
+  <p>The dosing system panel passed its factory acceptance test at RMG on 5 November 2025, and the two PLC panels passed the FAT and visual inspection witnessed by Nasr City on 30 March 2026.</p>

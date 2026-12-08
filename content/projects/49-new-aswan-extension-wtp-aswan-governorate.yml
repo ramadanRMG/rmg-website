@@ -1,19 +1,13 @@
-title_en: New Aswan Extension WTP – Aswan Governorate
 title_ar: توسعات محطة مياه أسوان الجديدة – محافظة أسوان
+title_en: New Aswan Extension WTP – Aswan Governorate
 section: automation
 type: wtp
 order: 49
 featured: false
+year: 2025
+governorate: aswan
 cover: /assets/uploads/projects/49.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>New Aswan City Development Authority</strong><br>Location: <strong>New Aswan City, Aswan Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension)</strong><br>Year: <strong>2025–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, testing, commissioning and installation supervision of the filter control system, SCADA and plant instrumentation.</p>
-  <ol>
-  <li><strong>Automation system:</strong> One main control panel in the filter building with a Schneider Electric Modicon M340 PLC, X80 I/O and a 5.7-inch Harmony HMI, controlling the backwash pumps and air blowers, plus 6 filter control desks with Modicon M221 PLCs and mimic diagrams. Offered I/O capacity: 408 points in the main panel (320 DI, 64 DO, 24 AI) and 46 points per filter desk.</li>
-  <li><strong>SCADA system:</strong> Schneider Electric Citect SCADA (now AVEVA Plant SCADA) server and control client, 1,500 tags each, with an operator workstation and a 65-inch display.</li>
-  <li><strong>Instrumentation (29 devices):</strong> 12 ultrasonic level transmitters, 6 electrode level switches, 6 pressure transmitters, 3 flow meters and 2 turbidity analysers.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>جهاز تنمية مدينة أسوان الجديدة</strong><br>الموقع: <strong>مدينة أسوان الجديدة، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (توسعات)</strong><br>السنة: <strong>2025–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد واختبار وتشغيل منظومة التحكم في المرشحات ونظام SCADA وأجهزة القياس بالمحطة، والإشراف على تركيبها.</p>
@@ -21,4 +15,12 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم رئيسية بمبنى المرشحات بوحدة تحكم Schneider Electric Modicon M340 ووحدات X80 وشاشة Harmony مقاس 5.7 بوصة، للتحكم في طلمبات الغسيل العكسي ونافخات الهواء، إضافة إلى 6 ترابيزات تحكم للمرشحات بوحدات Modicon M221 ولوحات MIMIC. سعة نقاط الإدخال والإخراج المعروضة: 408 نقاط في اللوحة الرئيسية (320 DI و64 DO و24 AI)، و46 نقطة لكل ترابيزة مرشح.</li>
   <li><strong>نظام المراقبة SCADA:</strong> خادم Schneider Electric Citect SCADA (المعروف حاليًا باسم AVEVA Plant SCADA) وعميل تحكم بسعة 1,500 نقطة لكل منهما، مع محطة تشغيل وشاشة عرض مقاس 65 بوصة.</li>
   <li><strong>أجهزة القياس (29 جهازًا):</strong> 12 جهاز قياس منسوب بالموجات فوق الصوتية، و6 مفاتيح منسوب بالأقطاب، و6 أجهزة قياس ضغط، و3 أجهزة قياس تصرف، وجهازان لقياس العكارة.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>New Aswan City Development Authority</strong><br>Location: <strong>New Aswan City, Aswan Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension)</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, testing, commissioning and installation supervision of the filter control system, SCADA and plant instrumentation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> One main control panel in the filter building with a Schneider Electric Modicon M340 PLC, X80 I/O and a 5.7-inch Harmony HMI, controlling the backwash pumps and air blowers, plus 6 filter control desks with Modicon M221 PLCs and mimic diagrams. Offered I/O capacity: 408 points in the main panel (320 DI, 64 DO, 24 AI) and 46 points per filter desk.</li>
+  <li><strong>SCADA system:</strong> Schneider Electric Citect SCADA (now AVEVA Plant SCADA) server and control client, 1,500 tags each, with an operator workstation and a 65-inch display.</li>
+  <li><strong>Instrumentation (29 devices):</strong> 12 ultrasonic level transmitters, 6 electrode level switches, 6 pressure transmitters, 3 flow meters and 2 turbidity analysers.</li>
   </ol>

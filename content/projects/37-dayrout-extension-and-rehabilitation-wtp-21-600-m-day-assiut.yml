@@ -1,19 +1,13 @@
-title_en: Dayrout Extension and Rehabilitation WTP – 21,600 m³/day, Assiut
 title_ar: توسعات وإحلال وتجديد محطة مياه ديروط – 21,600 م³/يوم، أسيوط
+title_en: Dayrout Extension and Rehabilitation WTP – 21,600 m³/day, Assiut
 section: automation
 type: wtp
 order: 37
 featured: false
+year: 2022
+governorate: assiut
 cover: /assets/uploads/projects/37.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Electromeca Engineering Projects</strong><br>End user: <strong>Assiut and New Valley Water and Wastewater Company</strong><br>Capacity: <strong>21,600 m³/day</strong><br>Location: <strong>Dayrout, Assiut Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension and rehabilitation)</strong><br>Year: <strong>2022–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, installation supervision, programming and commissioning of the filter control system and instrumentation for the new filter hall, and renewal of the control desks of the existing filters.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A main control panel for the filter halls with a Schneider Electric Modicon M340 PLC and a touch HMI, 8 new filter control desks for the new hall and 12 renewed desks for the existing hall, all with Schneider Electric Modicon M221 PLCs, controlling the filter valves, backwash pumps and air blowers.</li>
-  <li><strong>Instrumentation (28 devices):</strong> 20 ultrasonic level transmitters and 8 insertion flow meters.</li>
-  </ol>
-  <p>The process automation proposal was approved by the consultant in January 2022. Final site tests in March 2025 checked the pumps, blowers and valves from the desks and the HMI and proved the automatic and semi-automatic sequences, closing the preliminary handover remarks.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>إلكتروميكا للمشروعات الهندسية</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بأسيوط والوادي الجديد</strong><br>الطاقة: <strong>21,600 م³/يوم</strong><br>الموقع: <strong>ديروط، محافظة أسيوط، مصر</strong><br>نوع المشروع: <strong>محطة تنقية مياه شرب (توسعات وإحلال وتجديد)</strong><br>السنة: <strong>2022–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد أجهزة القياس ونظام التحكم في المرشحات والإشراف على تركيبها وبرمجتها وتشغيلها بصالة المرشحات الجديدة، مع إحلال وتجديد ترابيزات تشغيل المرشحات القائمة.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>أجهزة القياس (28 جهازًا):</strong> 20 جهاز قياس منسوب بالموجات فوق الصوتية و8 أجهزة قياس تصرف من النوع المُدخَل.</li>
   </ol>
   <p>اعتمد الاستشاري العرض الفني لنظام التحكم الآلي في يناير 2022. وفي مارس 2025 أُجريت الاختبارات النهائية بالموقع للطلمبات والنافخات والمحابس من الترابيزات وشاشة التشغيل، وثبت عمل التتابعات الآلية ونصف الآلية، وأُغلقت ملاحظات التسليم الابتدائي.</p>
+body_en: |
+  <p>Main contractor: <strong>Electromeca Engineering Projects</strong><br>End user: <strong>Assiut and New Valley Water and Wastewater Company</strong><br>Capacity: <strong>21,600 m³/day</strong><br>Location: <strong>Dayrout, Assiut Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension and rehabilitation)</strong><br>Year: <strong>2022–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation supervision, programming and commissioning of the filter control system and instrumentation for the new filter hall, and renewal of the control desks of the existing filters.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel for the filter halls with a Schneider Electric Modicon M340 PLC and a touch HMI, 8 new filter control desks for the new hall and 12 renewed desks for the existing hall, all with Schneider Electric Modicon M221 PLCs, controlling the filter valves, backwash pumps and air blowers.</li>
+  <li><strong>Instrumentation (28 devices):</strong> 20 ultrasonic level transmitters and 8 insertion flow meters.</li>
+  </ol>
+  <p>The process automation proposal was approved by the consultant in January 2022. Final site tests in March 2025 checked the pumps, blowers and valves from the desks and the HMI and proved the automatic and semi-automatic sequences, closing the preliminary handover remarks.</p>

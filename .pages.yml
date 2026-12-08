@@ -19,11 +19,11 @@ content:
       label: إضافة مشروع جديد
     view:
       primary: title_ar
-      fields: [title_ar, section, type, featured]
+      fields: [title_ar, type, year, governorate]
       search: [title_ar, title_en]
-      sort: [order, title_ar]
+      sort: [year, order, title_ar]
       default:
-        sort: order
+        sort: year
         order: desc
     fields:
       - name: title_ar
@@ -53,9 +53,46 @@ content:
             - { value: wwtp, label: محطات المعالجة (Wastewater treatment) }
             - { value: wtp, label: محطات التنقية (Water treatment) }
             - { value: lifting, label: محطات الرفع / الروافع (Pumping stations) }
+      - name: year
+        label: سنة البدء
+        description: سنة بدء المشروع أو التعاقد (مثال 2024). تُستخدم في فلتر السنة وفي الرسم البياني بالصفحة الرئيسية.
+        type: number
+      - name: governorate
+        label: المحافظة
+        type: select
+        options:
+          values:
+            - { value: aswan, label: أسوان (Aswan) }
+            - { value: assiut, label: أسيوط (Assiut) }
+            - { value: luxor, label: الأقصر (Luxor) }
+            - { value: alexandria, label: الإسكندرية (Alexandria) }
+            - { value: ismailia, label: الإسماعيلية (Ismailia) }
+            - { value: red-sea, label: البحر الأحمر (Red Sea) }
+            - { value: beheira, label: البحيرة (Beheira) }
+            - { value: giza, label: الجيزة (Giza) }
+            - { value: dakahlia, label: الدقهلية (Dakahlia) }
+            - { value: suez, label: السويس (Suez) }
+            - { value: sharqia, label: الشرقية (Sharqia) }
+            - { value: new-capital, label: العاصمة الإدارية الجديدة (New Administrative Capital) }
+            - { value: gharbia, label: الغربية (Gharbia) }
+            - { value: fayoum, label: الفيوم (Fayoum) }
+            - { value: cairo, label: القاهرة (Cairo) }
+            - { value: qalyubia, label: القليوبية (Qalyubia) }
+            - { value: menoufia, label: المنوفية (Menoufia) }
+            - { value: minya, label: المنيا (Minya) }
+            - { value: new-valley, label: الوادي الجديد (New Valley) }
+            - { value: beni-suef, label: بني سويف (Beni Suef) }
+            - { value: port-said, label: بورسعيد (Port Said) }
+            - { value: south-sinai, label: جنوب سيناء (South Sinai) }
+            - { value: damietta, label: دمياط (Damietta) }
+            - { value: sohag, label: سوهاج (Sohag) }
+            - { value: north-sinai, label: شمال سيناء (North Sinai) }
+            - { value: qena, label: قنا (Qena) }
+            - { value: kafr-el-sheikh, label: كفر الشيخ (Kafr El-Sheikh) }
+            - { value: matrouh, label: مطروح (Matrouh) }
       - name: order
         label: ترتيب الظهور
-        description: الرقم الأكبر يظهر أولًا. المشاريع الحالية من 8 إلى 133؛ اكتب رقمًا أكبر من 133 ليظهر المشروع الجديد في الأول.
+        description: المشاريع بتترتب بسنة البدء (الأحدث أولًا)، وجوه نفس السنة الرقم الأكبر يظهر أولًا.
         type: number
         default: 200
       - name: featured

@@ -1,14 +1,16 @@
-title_en: Sherbin WTP – Dakahlia Governorate
 title_ar: محطة مياه شربين – محافظة الدقهلية
+title_en: Sherbin WTP – Dakahlia Governorate
 section: automation
 type: wtp
 order: 58
 featured: false
+year: 2016
+governorate: dakahlia
 cover: /assets/uploads/projects/58.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Dakahlia Water and Wastewater Company</strong><br>Location: <strong>Sherbin, Dakahlia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (electrical rehabilitation)</strong><br>Year: <strong>2016</strong></p>
-  <p><strong>Scope of work:</strong><br>Replacement and renewal of the low-voltage panel of the pump hall at the Sherbin water facility, including preparation of the as-built drawings, awarded by the water company after a tender in February 2016 with a three-month execution period.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالدقهلية</strong><br>الموقع: <strong>شربين، محافظة الدقهلية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (تأهيل كهربائي)</strong><br>السنة: <strong>2016</strong></p>
   <p><strong>نطاق العمل:</strong><br>إحلال وتجديد لوحة الجهد المنخفض بعنبر الطلمبات بمرفق مياه شربين، مع إعداد الرسومات التنفيذية، وقد أسندتها شركة المياه بعد مناقصة في فبراير 2016 بمدة تنفيذ ثلاثة أشهر.</p>
+body_en: |
+  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Dakahlia Water and Wastewater Company</strong><br>Location: <strong>Sherbin, Dakahlia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (electrical rehabilitation)</strong><br>Year: <strong>2016</strong></p>
+  <p><strong>Scope of work:</strong><br>Replacement and renewal of the low-voltage panel of the pump hall at the Sherbin water facility, including preparation of the as-built drawings, awarded by the water company after a tender in February 2016 with a three-month execution period.</p>

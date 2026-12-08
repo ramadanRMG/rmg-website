@@ -1,20 +1,22 @@
-title_en: Sadat City Surface WTP – Menoufia Governorate
 title_ar: محطة مياه الشرب السطحية بمدينة السادات – محافظة المنوفية
+title_en: Sadat City Surface WTP – Menoufia Governorate
 section: automation
 type: wtp
 order: 69
 featured: false
+year: 2014
+governorate: menoufia
 cover: /assets/uploads/projects/69.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Location: <strong>Sadat City, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (filter control rehabilitation)</strong><br>Year: <strong>2014–2015</strong></p>
-  <p><strong>Scope of work:</strong><br>Maintenance, repair and rehabilitation of the filter control system under a December 2014 contract with the water company, followed by a 2015 supply contract for the spare parts of the filter operating desks.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 16 filter operating desks overhauled: PID controllers reprogrammed to open and close the filter valves automatically, level and flow displays calibrated, valve solenoids, limit switches and backwash signals (air blowers and wash pumps) tested and adjusted, and the desks rewired with new spare parts, including 16 level displays and 16 power supplies.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالمنوفية</strong><br>الموقع: <strong>مدينة السادات، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (تأهيل منظومة التحكم في المرشحات)</strong><br>السنة: <strong>2014–2015</strong></p>
   <p><strong>نطاق العمل:</strong><br>صيانة وإصلاح منظومة التحكم في المرشحات وإعادة تأهيلها بموجب عقد مع شركة المياه في ديسمبر 2014، تلاه عقد توريد عام 2015 لقطع غيار ترابيزات تشغيل المرشحات.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> صيانة 16 ترابيزة تشغيل للمرشحات: إعادة برمجة وحدات PID لفتح محابس المرشحات وغلقها آليًا، ومعايرة شاشات عرض المنسوب والتصرف، واختبار وضبط ملفات المحابس ومفاتيح نهاية المشوار وإشارات منظومة الغسيل (نوافخ الهواء وطلمبات الغسيل)، وإعادة توصيل الترابيزات بقطع غيار جديدة، منها 16 شاشة عرض للمنسوب و16 وحدة تغذية كهربائية.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Location: <strong>Sadat City, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (filter control rehabilitation)</strong><br>Year: <strong>2014–2015</strong></p>
+  <p><strong>Scope of work:</strong><br>Maintenance, repair and rehabilitation of the filter control system under a December 2014 contract with the water company, followed by a 2015 supply contract for the spare parts of the filter operating desks.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 16 filter operating desks overhauled: PID controllers reprogrammed to open and close the filter valves automatically, level and flow displays calibrated, valve solenoids, limit switches and backwash signals (air blowers and wash pumps) tested and adjusted, and the desks rewired with new spare parts, including 16 level displays and 16 power supplies.</li>
   </ol>

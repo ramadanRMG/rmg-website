@@ -1,19 +1,13 @@
-title_en: El-Faqai WTP – 8,600 m³/day, Beba, Beni Suef
 title_ar: محطة تنقية مياه الشرب بالفقاعي – 8,600 م³/يوم، ببا، بني سويف
+title_en: El-Faqai WTP – 8,600 m³/day, Beba, Beni Suef
 section: automation
 type: wtp
 order: 35
 featured: false
+year: 2024
+governorate: beni-suef
 cover: /assets/uploads/projects/35.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Engineering Group for Contracting and Trading (EGCT)</strong><br>End user: <strong>Beni Suef Water and Wastewater Company</strong><br>Capacity: <strong>8,600 m³/day</strong><br>Location: <strong>El-Faqai village, Beba, Beni Suef Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (Haya Karima programme)</strong><br>Year: <strong>2024–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control and SCADA system, including the fibre-optic link between the intake and the treatment plant.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 control panels with Schneider Electric Modicon M340 PLCs: the main control panel with a 10.4-inch Harmony touch HMI and a remote panel at the intake. 328 installed I/O points (192 DI, 128 DO, 8 AI) covering the intake and treated water pumps, chemical dosing, mixers, chlorine booster pumps, blowers, compressors, control valves, transformers and the generator.</li>
-  <li><strong>SCADA system:</strong> SCADA server and operator workstation with a 1,500-tag licence.</li>
-  </ol>
-  <p>The panels passed a visual inspection with the consultant on 1 September 2024 and the factory acceptance test at RMG on 3 September 2024; site signal tests and start-up of both PLCs and the intake fibre link followed on 28–30 September 2025.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المجموعة الهندسية للمقاولات والتجارة (إجكت)</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي ببني سويف</strong><br>الطاقة: <strong>8,600 م³/يوم</strong><br>الموقع: <strong>قرية الفقاعي، مركز ببا، محافظة بني سويف، مصر</strong><br>نوع المشروع: <strong>محطة تنقية مياه شرب (مبادرة حياة كريمة)</strong><br>السنة: <strong>2024–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتوريد وبرمجة واختبار وتشغيل نظام التحكم الآلي والمراقبة SCADA بالمحطة، بما في ذلك وصلة الألياف الضوئية بين المأخذ والمحطة.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>نظام المراقبة SCADA:</strong> خادم SCADA ومحطة تشغيل بترخيص 1,500 متغير.</li>
   </ol>
   <p>اجتازت اللوحات الفحص الظاهري بحضور الاستشاري في 1 سبتمبر 2024، واختبار القبول في مصنع RMG في 3 سبتمبر 2024، ثم أُجريت اختبارات الإشارات بالموقع وتشغيل وحدتي التحكم ووصلة الألياف الضوئية للمأخذ في الفترة من 28 إلى 30 سبتمبر 2025.</p>
+body_en: |
+  <p>Main contractor: <strong>Engineering Group for Contracting and Trading (EGCT)</strong><br>End user: <strong>Beni Suef Water and Wastewater Company</strong><br>Capacity: <strong>8,600 m³/day</strong><br>Location: <strong>El-Faqai village, Beba, Beni Suef Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (Haya Karima programme)</strong><br>Year: <strong>2024–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control and SCADA system, including the fibre-optic link between the intake and the treatment plant.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 control panels with Schneider Electric Modicon M340 PLCs: the main control panel with a 10.4-inch Harmony touch HMI and a remote panel at the intake. 328 installed I/O points (192 DI, 128 DO, 8 AI) covering the intake and treated water pumps, chemical dosing, mixers, chlorine booster pumps, blowers, compressors, control valves, transformers and the generator.</li>
+  <li><strong>SCADA system:</strong> SCADA server and operator workstation with a 1,500-tag licence.</li>
+  </ol>
+  <p>The panels passed a visual inspection with the consultant on 1 September 2024 and the factory acceptance test at RMG on 3 September 2024; site signal tests and start-up of both PLCs and the intake fibre link followed on 28–30 September 2025.</p>

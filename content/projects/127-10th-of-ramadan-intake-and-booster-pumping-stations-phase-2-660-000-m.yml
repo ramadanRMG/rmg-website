@@ -1,20 +1,13 @@
-title_en: 10th of Ramadan Intake and Booster Pumping Stations (Phase 2) – 660,000 m³/day, Sharqia
 title_ar: مأخذ ورافع محطة مياه العاشر من رمضان (المرحلة الثانية) – 660,000 م³/يوم، الشرقية
+title_en: 10th of Ramadan Intake and Booster Pumping Stations (Phase 2) – 660,000 m³/day, Sharqia
 section: automation
 type: lifting
 order: 127
 featured: true
+year: 2019
+governorate: sharqia
 cover: /assets/uploads/projects/127.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Arab Contractors</strong><br>Electromechanical contractor: <strong>Badr Constructions</strong><br>End user: <strong>10th of Ramadan City Development Authority</strong><br>Capacity: <strong>660,000 m³/day</strong><br>Location: <strong>10th of Ramadan City, Sharqia Governorate, Egypt</strong><br>Project type: <strong>Raw water intake and booster pumping stations</strong><br>Year: <strong>2019</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming, testing and commissioning of the control, SCADA and instrumentation system for the intake and the booster station, including the links between the two stations and between the existing and new phases.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 24 control panels with Schneider Electric PLCs: in each station one main panel (Modicon M340), one services panel and 10 pump control panels (Modicon M221), connected over Ethernet.</li>
-  <li><strong>SCADA system:</strong> AVEVA SCADA with 2 servers and 2 clients (1,500 tags).</li>
-  <li><strong>Instrumentation (20 devices):</strong> 4 ultrasonic level transmitters, 2 ultrasonic flow meters (DN 2400), 2 pressure transmitters, 8 level switches and 4 float switches.</li>
-  </ol>
-  <p>The scope included the National Organization for Potable Water and Sanitary Drainage (NOPWASD) test of the supplied system.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>مقاول الأعمال الكهروميكانيكية: <strong>شركة بدر للإنشاءات</strong><br>المستخدم النهائي: <strong>جهاز تنمية مدينة العاشر من رمضان</strong><br>الطاقة: <strong>660,000 م³/يوم</strong><br>الموقع: <strong>مدينة العاشر من رمضان، محافظة الشرقية، مصر</strong><br>نوع المشروع: <strong>مأخذ مياه عكرة ومحطة رفع</strong><br>السنة: <strong>2019</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتوريد وتركيب وبرمجة واختبار وتشغيل منظومة التحكم والمراقبة SCADA وأجهزة القياس للمأخذ والرافع، بما في ذلك أعمال الربط بين المحطتين وبين المرحلة القائمة والمرحلة الجديدة.</p>
@@ -24,3 +17,12 @@ body_ar: |
   <li><strong>أجهزة القياس (20 جهازًا):</strong> 4 أجهزة قياس منسوب بالموجات فوق الصوتية، وجهازا قياس تصرف بالموجات فوق الصوتية (قطر 2400 مم)، وجهازا قياس ضغط، و8 مفاتيح منسوب، و4 عوامات.</li>
   </ol>
   <p>شمل نطاق العمل اختبار الهيئة القومية لمياه الشرب والصرف الصحي للمنظومة الموردة.</p>
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>Electromechanical contractor: <strong>Badr Constructions</strong><br>End user: <strong>10th of Ramadan City Development Authority</strong><br>Capacity: <strong>660,000 m³/day</strong><br>Location: <strong>10th of Ramadan City, Sharqia Governorate, Egypt</strong><br>Project type: <strong>Raw water intake and booster pumping stations</strong><br>Year: <strong>2019</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation, programming, testing and commissioning of the control, SCADA and instrumentation system for the intake and the booster station, including the links between the two stations and between the existing and new phases.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 24 control panels with Schneider Electric PLCs: in each station one main panel (Modicon M340), one services panel and 10 pump control panels (Modicon M221), connected over Ethernet.</li>
+  <li><strong>SCADA system:</strong> AVEVA SCADA with 2 servers and 2 clients (1,500 tags).</li>
+  <li><strong>Instrumentation (20 devices):</strong> 4 ultrasonic level transmitters, 2 ultrasonic flow meters (DN 2400), 2 pressure transmitters, 8 level switches and 4 float switches.</li>
+  </ol>
+  <p>The scope included the National Organization for Potable Water and Sanitary Drainage (NOPWASD) test of the supplied system.</p>

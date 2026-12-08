@@ -1,19 +1,13 @@
-title_en: Integrated Sanitation Project for New Ismailia City – 20,000 m³/day, Ismailia
 title_ar: مشروع الصرف الصحي المتكامل لمدينة الإسماعيلية الجديدة – 20,000 م³/يوم، الإسماعيلية
+title_en: Integrated Sanitation Project for New Ismailia City – 20,000 m³/day, Ismailia
 section: electromechanical
 type: wwtp
 order: 132
 featured: true
+year: 2017
+governorate: ismailia
 cover: /assets/uploads/projects/132.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Aircraft Factory (Arab Organization for Industrialization)</strong><br>Process contractor: <strong>Veolia Water Technologies Egypt</strong><br>End user: <strong>Canal Governorates Company for Drinking Water and Sanitation</strong><br>Capacity: <strong>20,000 m³/day (MBBR)</strong><br>Location: <strong>New Ismailia City, Ismailia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant and lifting stations</strong><br>Year: <strong>2017–2020</strong></p>
-  <p><strong>Scope of work:</strong><br>Electromechanical installation for the wastewater treatment plant, the treated water (irrigation) pumping station and lifting stations No. 3 and 4, followed by operation and preventive maintenance of the plant and the main and sub lifting stations.</p>
-  <ol>
-  <li><strong>Electromechanical works:</strong> Installation of pumps, pipework, valves, gates, cranes, disc filters, cables, power panels, generators and instruments, with supply of all installation materials to NOPWASD requirements and testing of the mechanical and electrical works.</li>
-  <li><strong>Automation system:</strong> A local control panel for the oil pumps, designed and supplied by RMG with the NOPWASD test certificate.</li>
-  <li><strong>Operation and maintenance:</strong> Preventive maintenance, operation and maintenance of the treatment plant and the main and sub lifting stations under a contract signed in August 2020.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>مصنع الطائرات (الهيئة العربية للتصنيع)</strong><br>مقاول أعمال المعالجة: <strong>فيوليا ووتر تكنولوجيز إيجيبت</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بمحافظات القناة</strong><br>الطاقة: <strong>20,000 م³/يوم (تقنية MBBR)</strong><br>الموقع: <strong>مدينة الإسماعيلية الجديدة، محافظة الإسماعيلية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي ومحطات رفع</strong><br>السنة: <strong>2017–2020</strong></p>
   <p><strong>نطاق العمل:</strong><br>أعمال التركيبات الكهروميكانيكية لمحطة المعالجة ومحطة رفع المياه المنقاة (الري) ومحطتي الرفع 3 و4، ثم أعمال التشغيل والصيانة الوقائية للمحطة ومحطتي الرفع الرئيسية والفرعية.</p>
@@ -21,4 +15,12 @@ body_ar: |
   <li><strong>الأعمال الكهروميكانيكية:</strong> تركيب الطلمبات والمواسير والمحابس والبوابات والأوناش والمرشحات القرصية والكابلات ولوحات الكهرباء والمولدات وأجهزة القياس، مع توريد جميع مستلزمات التركيب وفق اشتراطات الهيئة القومية لمياه الشرب والصرف الصحي، وإجراء اختبارات الأعمال الميكانيكية والكهربائية.</li>
   <li><strong>نظام التحكم الآلي:</strong> لوحة تحكم محلية لطلمبات الزيت من تصميم RMG وتوريدها، شاملة شهادة اختبار الهيئة القومية لمياه الشرب والصرف الصحي.</li>
   <li><strong>التشغيل والصيانة:</strong> أعمال الصيانة الوقائية والتشغيل والصيانة لمحطة المعالجة ومحطتي الرفع الرئيسية والفرعية بموجب عقد موقع في أغسطس 2020.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Aircraft Factory (Arab Organization for Industrialization)</strong><br>Process contractor: <strong>Veolia Water Technologies Egypt</strong><br>End user: <strong>Canal Governorates Company for Drinking Water and Sanitation</strong><br>Capacity: <strong>20,000 m³/day (MBBR)</strong><br>Location: <strong>New Ismailia City, Ismailia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant and lifting stations</strong><br>Year: <strong>2017–2020</strong></p>
+  <p><strong>Scope of work:</strong><br>Electromechanical installation for the wastewater treatment plant, the treated water (irrigation) pumping station and lifting stations No. 3 and 4, followed by operation and preventive maintenance of the plant and the main and sub lifting stations.</p>
+  <ol>
+  <li><strong>Electromechanical works:</strong> Installation of pumps, pipework, valves, gates, cranes, disc filters, cables, power panels, generators and instruments, with supply of all installation materials to NOPWASD requirements and testing of the mechanical and electrical works.</li>
+  <li><strong>Automation system:</strong> A local control panel for the oil pumps, designed and supplied by RMG with the NOPWASD test certificate.</li>
+  <li><strong>Operation and maintenance:</strong> Preventive maintenance, operation and maintenance of the treatment plant and the main and sub lifting stations under a contract signed in August 2020.</li>
   </ol>

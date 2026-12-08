@@ -1,16 +1,18 @@
-title_en: Fayed El-Kobra WTP (800 l/s stage) – Ismailia Governorate
 title_ar: محطة مياه فايد الكبرى (مرحلة 800 ل/ث) – محافظة الإسماعيلية
+title_en: Fayed El-Kobra WTP (800 l/s stage) – Ismailia Governorate
 section: electromechanical
 type: wtp
 order: 55
 featured: false
+year: 2026
+governorate: ismailia
 cover: /assets/uploads/projects/55.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Canal Governorates Water and Wastewater Company</strong><br>Capacity: <strong>800 l/s stage (about 69,120 m³/day)</strong><br>Location: <strong>Fayed, Ismailia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (rehabilitation)</strong><br>Year: <strong>2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Replacement and renovation of the 800 l/s stage of Fayed El-Kobra water treatment plant, awarded to RMG directly by the water company through a public tender in June 2026, with a five-month execution period.</p>
-  <p>The site was handed over to RMG on 6 August 2026, and the water company has requested testing of the main valves and pipe fittings by the National Organization for Potable Water and Sanitary Drainage (NOPWASD).</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>RMG للتوريدات والمقاولات</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بمحافظات القناة</strong><br>الطاقة: <strong>مرحلة 800 ل/ث (نحو 69,120 م³/يوم)</strong><br>الموقع: <strong>فايد، محافظة الإسماعيلية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (إحلال وتجديد)</strong><br>السنة: <strong>2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>إحلال وتجديد المرحلة 800 ل/ث بمحطة مياه فايد الكبرى، وقد أسندتها شركة المياه إلى RMG مباشرةً عبر مناقصة عامة في يونيو 2026، بمدة تنفيذ خمسة أشهر.</p>
   <p>تسلّمت RMG الموقع في 6 أغسطس 2026، وطلبت شركة المياه اختبار المحابس والقطع الرئيسية لدى الهيئة القومية لمياه الشرب والصرف الصحي.</p>
+body_en: |
+  <p>Main contractor: <strong>RMG for Supplying and Contracting</strong><br>End user: <strong>Canal Governorates Water and Wastewater Company</strong><br>Capacity: <strong>800 l/s stage (about 69,120 m³/day)</strong><br>Location: <strong>Fayed, Ismailia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (rehabilitation)</strong><br>Year: <strong>2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Replacement and renovation of the 800 l/s stage of Fayed El-Kobra water treatment plant, awarded to RMG directly by the water company through a public tender in June 2026, with a five-month execution period.</p>
+  <p>The site was handed over to RMG on 6 August 2026, and the water company has requested testing of the main valves and pipe fittings by the National Organization for Potable Water and Sanitary Drainage (NOPWASD).</p>

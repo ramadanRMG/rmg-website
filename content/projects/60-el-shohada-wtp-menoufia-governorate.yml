@@ -1,22 +1,24 @@
-title_en: El-Shohada WTP – Menoufia Governorate
 title_ar: محطة مياه الشهداء – محافظة المنوفية
+title_en: El-Shohada WTP – Menoufia Governorate
 section: automation
 type: wtp
 order: 60
 featured: false
+year: 2017
+governorate: menoufia
 cover: /assets/uploads/projects/60.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>BAMAG Middle East and North Africa</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Location: <strong>El-Shohada, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2017–2018</strong></p>
-  <p><strong>Scope of work:</strong><br>Programming, testing and commissioning support of the plant control and SCADA system for BAMAG, including closing the water company's final handover remarks.</p>
-  <ol>
-  <li><strong>Automation system:</strong> PLC and HMI programming for the raw water pumping station, 12 filters with their filter control desks and master filter controller, the sludge system and the treated water pumping station, with local operator panels at the raw and treated water pumping stations.</li>
-  <li><strong>SCADA system:</strong> one SCADA server and two operator stations covering the four process areas, with about 850 PLC tags mapped to the central control room.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>باماج الشرق الأوسط وشمال أفريقيا (BAMAG)</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالمنوفية</strong><br>الموقع: <strong>الشهداء، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب</strong><br>السنة: <strong>2017–2018</strong></p>
   <p><strong>نطاق العمل:</strong><br>برمجة واختبار منظومة التحكم والمراقبة SCADA بالمحطة والمساندة في تشغيلها لصالح باماج، بما في ذلك استيفاء ملاحظات الاستلام النهائي لشركة المياه.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> برمجة الحاكمات المنطقية وشاشات التشغيل لمحطة رفع المياه العكرة، و12 مرشحًا بترابيزات التحكم الخاصة بها ووحدة التحكم الرئيسية للمرشحات، ومنظومة الحمأة، ومحطة رفع المياه المرشحة، مع لوحات تشغيل محلية بمحطتي الرفع.</li>
   <li><strong>نظام المراقبة SCADA:</strong> خادم SCADA ومحطتا تشغيل تغطي المناطق الأربع، مع ربط نحو 850 نقطة من الحاكمات بغرفة التحكم المركزية.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>BAMAG Middle East and North Africa</strong><br>End user: <strong>Menoufia Water and Wastewater Company</strong><br>Location: <strong>El-Shohada, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2017–2018</strong></p>
+  <p><strong>Scope of work:</strong><br>Programming, testing and commissioning support of the plant control and SCADA system for BAMAG, including closing the water company's final handover remarks.</p>
+  <ol>
+  <li><strong>Automation system:</strong> PLC and HMI programming for the raw water pumping station, 12 filters with their filter control desks and master filter controller, the sludge system and the treated water pumping station, with local operator panels at the raw and treated water pumping stations.</li>
+  <li><strong>SCADA system:</strong> one SCADA server and two operator stations covering the four process areas, with about 850 PLC tags mapped to the central control room.</li>
   </ol>

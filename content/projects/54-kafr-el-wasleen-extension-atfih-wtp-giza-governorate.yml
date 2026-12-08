@@ -1,20 +1,22 @@
-title_en: Kafr El-Wasleen Extension, Atfih WTP – Giza Governorate
 title_ar: توسعات محطة مياه كفر الواصلين، أطفيح – محافظة الجيزة
+title_en: Kafr El-Wasleen Extension, Atfih WTP – Giza Governorate
 section: automation
 type: wtp
 order: 54
 featured: false
+year: null
+governorate: giza
 cover: /assets/uploads/projects/54.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Arab Contractors (Helwan Branch)</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>Kafr El-Wasleen, Atfih, Giza Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension)</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, wiring and supply of the level and valve control panels for the plant.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 4 control panels for tank level control, each reading an ultrasonic level meter and conductive level switches (low-low, low, high and high-high), driving the main motorised valve with open/close limit-switch feedback, and giving alarm horn, flashing beacon and manual/auto selection through interposing relays.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب (فرع حلوان)</strong><br>المستخدم النهائي: <strong>الجهاز التنفيذي لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>كفر الواصلين، أطفيح، محافظة الجيزة، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب (توسعات)</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتوصيل وتوريد لوحات التحكم في المناسيب والمحابس بالمحطة.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> 4 لوحات تحكم في منسوب الخزانات، تقرأ كل منها جهاز قياس منسوب بالموجات فوق الصوتية ومفاتيح منسوب بالأقطاب (منخفض جدًا، منخفض، مرتفع، مرتفع جدًا)، وتتحكم في المحبس الكهربائي الرئيسي مع إشارات مفاتيح نهاية الفتح والغلق، وتوفر إنذارًا صوتيًا وضوئيًا واختيار التشغيل اليدوي أو الآلي عبر مرحلات وسيطة.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors (Helwan Branch)</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>Kafr El-Wasleen, Atfih, Giza Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant (extension)</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, wiring and supply of the level and valve control panels for the plant.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 4 control panels for tank level control, each reading an ultrasonic level meter and conductive level switches (low-low, low, high and high-high), driving the main motorised valve with open/close limit-switch feedback, and giving alarm horn, flashing beacon and manual/auto selection through interposing relays.</li>
   </ol>

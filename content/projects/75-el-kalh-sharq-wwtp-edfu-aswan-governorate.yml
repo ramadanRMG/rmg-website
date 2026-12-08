@@ -1,20 +1,22 @@
-title_en: El-Kalh Sharq WWTP – Edfu, Aswan Governorate
 title_ar: محطة معالجة الصرف الصحي بالكلح شرق – إدفو، محافظة أسوان
+title_en: El-Kalh Sharq WWTP – Edfu, Aswan Governorate
 section: automation
 type: wwtp
 order: 75
 featured: false
+year: 2025
+governorate: aswan
 cover: /assets/uploads/projects/75.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>El-Kalh Sharq, Edfu, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 PLC control panels, one for the intake and inlet works and one for the biological treatment area, each with a conformal-coated Schneider Electric Modicon M340 PLC with X80 I/O and a Harmony touch-screen HMI. The system has 368 installed I/O points (192 DI, 128 DO, 40 AI, 8 AO), covering screens, grit removal, air blowers with VFDs, mixers, modulating valves, final sedimentation and thickener bridges, sludge and supernatant pumps, and the plant's flow, level, pressure and water-quality measurements.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>الكلح شرق، مركز إدفو، محافظة أسوان، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2025–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم في المحطة وتوريده وبرمجته واختباره وتشغيله.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم، إحداهما لأعمال المأخذ والمدخل والأخرى لمنطقة المعالجة البيولوجية، في كل منهما وحدة تحكم Schneider Electric Modicon M340 مطلية بطبقة حماية، بوحدات دخل وخرج X80 وشاشة تشغيل لمسية Harmony. يضم النظام 368 نقطة دخل وخرج مركبة (192 دخلًا رقميًا، و128 خرجًا رقميًا، و40 دخلًا تناظريًا، و8 مخارج تناظرية)، تغطي المصافي، وإزالة الرمال، ونوافخ الهواء بمغيرات السرعة، والخلاطات، والمحابس المنظمة، وكباري أحواض الترسيب النهائي والمكثفات، وطلمبات الحمأة والسائل الطافي، إلى جانب قياسات التدفق والمنسوب والضغط وجودة المياه.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>El-Kalh Sharq, Edfu, Aswan Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 PLC control panels, one for the intake and inlet works and one for the biological treatment area, each with a conformal-coated Schneider Electric Modicon M340 PLC with X80 I/O and a Harmony touch-screen HMI. The system has 368 installed I/O points (192 DI, 128 DO, 40 AI, 8 AO), covering screens, grit removal, air blowers with VFDs, mixers, modulating valves, final sedimentation and thickener bridges, sludge and supernatant pumps, and the plant's flow, level, pressure and water-quality measurements.</li>
   </ol>

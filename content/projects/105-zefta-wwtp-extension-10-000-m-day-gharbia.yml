@@ -1,19 +1,13 @@
-title_en: Zefta WWTP Extension – 10,000 m³/day, Gharbia
 title_ar: توسعات محطة معالجة الصرف الصحي بزفتى – 10,000 م³/يوم، الغربية
+title_en: Zefta WWTP Extension – 10,000 m³/day, Gharbia
 section: automation
 type: wwtp
 order: 105
 featured: false
+year: 2024
+governorate: gharbia
 cover: /assets/uploads/projects/105.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>10,000 m³/day (extension)</strong><br>Location: <strong>Zefta, Gharbia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision and testing of the instrumentation and control system for the plant extension.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 4 control panels with Schneider Electric Modicon M340 PLCs: a main control panel with a 15-inch touch display and 3 RTU panels with 10.4-inch HMIs, linked by managed Ethernet switches over a fibre-optic network. 728 installed I/O points (576 DI, 96 DO, 48 AI, 8 AO).</li>
-  <li><strong>Instrumentation (39 devices):</strong> 5 ultrasonic flow meters, 8 ultrasonic level transmitters, 4 pressure transmitters, 16 pressure switches, 3 electrode level switches, 1 float switch and 2 dissolved oxygen analysers.</li>
-  </ol>
-  <p>The panels and instruments passed the NOPWASD inspection on 30 April 2025. Site acceptance tests of RTU 1 and RTU 2 were completed on 26–27 August 2025.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>10,000 م³/يوم (توسعات)</strong><br>الموقع: <strong>زفتى، محافظة الغربية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (حياة كريمة)</strong><br>السنة: <strong>2024–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم منظومة أجهزة القياس والتحكم لتوسعات المحطة وتوريدها وبرمجتها والإشراف على تركيبها واختبارها.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>أجهزة القياس (39 جهازًا):</strong> 5 أجهزة قياس تصرف بالموجات فوق الصوتية، و8 أجهزة قياس منسوب بالموجات فوق الصوتية، و4 أجهزة قياس ضغط، و16 مفتاح ضغط، و3 مفاتيح منسوب بالأقطاب، ومفتاح عوامة واحد، وجهازا قياس الأكسجين الذائب.</li>
   </ol>
   <p>اجتازت اللوحات وأجهزة القياس فحص الهيئة القومية لمياه الشرب والصرف الصحي في 30 أبريل 2025، وأُجريت اختبارات القبول في الموقع للوحتي RTU 1 وRTU 2 يومي 26 و27 أغسطس 2025.</p>
+body_en: |
+  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>10,000 m³/day (extension)</strong><br>Location: <strong>Zefta, Gharbia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision and testing of the instrumentation and control system for the plant extension.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 4 control panels with Schneider Electric Modicon M340 PLCs: a main control panel with a 15-inch touch display and 3 RTU panels with 10.4-inch HMIs, linked by managed Ethernet switches over a fibre-optic network. 728 installed I/O points (576 DI, 96 DO, 48 AI, 8 AO).</li>
+  <li><strong>Instrumentation (39 devices):</strong> 5 ultrasonic flow meters, 8 ultrasonic level transmitters, 4 pressure transmitters, 16 pressure switches, 3 electrode level switches, 1 float switch and 2 dissolved oxygen analysers.</li>
+  </ol>
+  <p>The panels and instruments passed the NOPWASD inspection on 30 April 2025. Site acceptance tests of RTU 1 and RTU 2 were completed on 26–27 August 2025.</p>

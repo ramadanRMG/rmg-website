@@ -1,19 +1,13 @@
-title_en: El-Barambal WWTP – Atfih, Giza Governorate
 title_ar: محطة معالجة الصرف الصحي بالبرمبل – أطفيح، محافظة الجيزة
+title_en: El-Barambal WWTP – Atfih, Giza Governorate
 section: automation
 type: wwtp
 order: 90
 featured: false
+year: 2024
+governorate: giza
 cover: /assets/uploads/projects/90.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>EPCON Contracting</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>El-Barambal, Atfih, Giza Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2024–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision, testing and commissioning of the plant control system and instrumentation.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 zone control panels, each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, covering the inlet works, aeration and blowers, clarifiers and sludge pumping, decanters and the power distribution status. 900 installed I/O points (704 DI, 128 DO, 56 AI, 12 AO).</li>
-  <li><strong>Instrumentation (74 devices):</strong> 4 flow meters, 15 ultrasonic and differential level transmitters, 10 level electrode switches, 6 pressure transmitters, 10 temperature sensors and 29 analysers (pH, DO, ORP, residual chlorine and turbidity).</li>
-  </ol>
-  <p>The instruments and the two control panels passed visual inspection witnessed by CAPW, the consultant and EPCON on 4 and 16 September 2024.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>إيبكون للمقاولات</strong><br>المستخدم النهائي: <strong>الجهاز التنفيذي لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>البرمبل، مركز أطفيح، محافظة الجيزة، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2024–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم وأجهزة القياس بالمحطة وتوريده وبرمجته والإشراف على تركيبه واختباره وتشغيله.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>أجهزة القياس (74 جهازًا):</strong> 4 أجهزة لقياس التصرف، و15 جهازًا لقياس المنسوب بالموجات فوق الصوتية وفرق المنسوب، و10 مفاتيح منسوب بالإلكترودات، و6 أجهزة لقياس الضغط، و10 أجهزة لقياس الحرارة، و29 جهاز تحليل (pH والأكسجين الذائب وORP والكلور المتبقي والعكارة).</li>
   </ol>
   <p>اجتازت أجهزة القياس ولوحتا التحكم الفحص الظاهري بحضور الجهاز التنفيذي والاستشاري وإيبكون يومي 4 و16 سبتمبر 2024.</p>
+body_en: |
+  <p>Main contractor: <strong>EPCON Contracting</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>El-Barambal, Atfih, Giza Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2024–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision, testing and commissioning of the plant control system and instrumentation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 zone control panels, each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, covering the inlet works, aeration and blowers, clarifiers and sludge pumping, decanters and the power distribution status. 900 installed I/O points (704 DI, 128 DO, 56 AI, 12 AO).</li>
+  <li><strong>Instrumentation (74 devices):</strong> 4 flow meters, 15 ultrasonic and differential level transmitters, 10 level electrode switches, 6 pressure transmitters, 10 temperature sensors and 29 analysers (pH, DO, ORP, residual chlorine and turbidity).</li>
+  </ol>
+  <p>The instruments and the two control panels passed visual inspection witnessed by CAPW, the consultant and EPCON on 4 and 16 September 2024.</p>

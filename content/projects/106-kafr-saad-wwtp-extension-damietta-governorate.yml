@@ -1,19 +1,13 @@
-title_en: Kafr Saad WWTP Extension – Damietta Governorate
 title_ar: توسعات محطة معالجة الصرف الصحي بكفر سعد – محافظة دمياط
+title_en: Kafr Saad WWTP Extension – Damietta Governorate
 section: automation
 type: wwtp
 order: 106
 featured: false
+year: 2024
+governorate: damietta
 cover: /assets/uploads/projects/106.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Kafr Saad, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, programming, installation supervision and testing of the instrumentation and control system for the plant extension.</p>
-  <ol>
-  <li><strong>Automation system:</strong> One master control panel with a Schneider Electric Modicon M340 PLC, a 10.4-inch HMI and a 30-minute UPS. 348 installed I/O points (256 DI, 64 DO, 24 AI, 4 AO).</li>
-  <li><strong>Instrumentation (38 devices):</strong> 4 flow meters (3 electromagnetic and 1 open-channel), 3 ultrasonic level transmitters, 13 float switches, 12 pressure switches, 2 pressure gauges, 1 temperature transmitter and 3 analysers (2 dissolved oxygen, 1 pH).</li>
-  </ol>
-  <p>The control panel and instruments passed NOPWASD visual inspection in January 2025. Manual and automatic operation trials were carried out on site on 7–11 December 2025.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>كفر سعد، محافظة دمياط، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (حياة كريمة)</strong><br>السنة: <strong>2024–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد منظومة أجهزة القياس والتحكم لتوسعات المحطة وبرمجتها والإشراف على تركيبها واختبارها.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>أجهزة القياس (38 جهازًا):</strong> 4 أجهزة قياس تصرف (3 كهرومغناطيسية وجهاز للقنوات المفتوحة)، و3 أجهزة قياس منسوب بالموجات فوق الصوتية، و13 مفتاح عوامة، و12 مفتاح ضغط، ومقياسا ضغط، وجهاز قياس حرارة، و3 أجهزة تحليل (جهازان للأكسجين الذائب وجهاز للأس الهيدروجيني).</li>
   </ol>
   <p>اجتازت لوحة التحكم وأجهزة القياس الفحص الظاهري للهيئة القومية لمياه الشرب والصرف الصحي في يناير 2025، وأُجريت تجارب التشغيل اليدوي والآلي في الموقع خلال الفترة من 7 إلى 11 ديسمبر 2025.</p>
+body_en: |
+  <p>Main contractor: <strong>The Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Kafr Saad, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (Haya Karima)</strong><br>Year: <strong>2024–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming, installation supervision and testing of the instrumentation and control system for the plant extension.</p>
+  <ol>
+  <li><strong>Automation system:</strong> One master control panel with a Schneider Electric Modicon M340 PLC, a 10.4-inch HMI and a 30-minute UPS. 348 installed I/O points (256 DI, 64 DO, 24 AI, 4 AO).</li>
+  <li><strong>Instrumentation (38 devices):</strong> 4 flow meters (3 electromagnetic and 1 open-channel), 3 ultrasonic level transmitters, 13 float switches, 12 pressure switches, 2 pressure gauges, 1 temperature transmitter and 3 analysers (2 dissolved oxygen, 1 pH).</li>
+  </ol>
+  <p>The control panel and instruments passed NOPWASD visual inspection in January 2025. Manual and automatic operation trials were carried out on site on 7–11 December 2025.</p>

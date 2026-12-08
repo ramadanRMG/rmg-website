@@ -1,18 +1,13 @@
-title_en: El-Badraman WWTP – 5,000–7,500 m³/day, Minya Governorate
 title_ar: محطة معالجة الصرف الصحي بالبدرمان – 5,000–7,500 م³/يوم، محافظة المنيا
+title_en: El-Badraman WWTP – 5,000–7,500 m³/day, Minya Governorate
 section: automation
 type: wwtp
 order: 118
 featured: false
+year: 2025
+governorate: minya
 cover: /assets/uploads/projects/118.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>5,000–7,500 m³/day</strong><br>Location: <strong>El-Badraman, Deir Mawas, Minya Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, installation and commissioning of the plant control system, including PLC and HMI software and programming, with spare parts.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 440 installed I/O points (256 DI, 128 DO, 40 AI, 16 AO).</li>
-  </ol>
-  <p>Both panels went through the factory acceptance test (FAT) at RMG on 28 April 2026, covering visual inspection, power supply, components, cold and hot I/O tests and documentation.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>فاباج (VA TECH WABAG)</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>5,000–7,500 م³/يوم</strong><br>الموقع: <strong>البدرمان، مركز ديرمواس، محافظة المنيا، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2025–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المحطة وتركيبها وتشغيلها، شاملة برمجيات وبرمجة وحدات PLC وشاشات HMI، مع قطع الغيار.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم بوحدات Schneider Electric Modicon M340، في كل منهما شاشة HMI لمسية مقاس 12 بوصة، ومربوطتان عبر مبدّلات شبكة Modicon مُدارة بمنافذ ألياف ضوئية أحادية النمط. إجمالي 440 نقطة إدخال وإخراج مركّبة (256 DI، و128 DO، و40 AI، و16 AO).</li>
   </ol>
   <p>خضعت اللوحتان لاختبار القبول في المصنع (FAT) لدى RMG في 28 أبريل 2026، وشمل الفحص الظاهري ومصادر التغذية والمكونات واختبارات الإدخال والإخراج على البارد والساخن والمستندات.</p>
+body_en: |
+  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>5,000–7,500 m³/day</strong><br>Location: <strong>El-Badraman, Deir Mawas, Minya Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation and commissioning of the plant control system, including PLC and HMI software and programming, with spare parts.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 PLC control panels with Schneider Electric Modicon M340 PLCs, each with a 12-inch touch HMI, linked through Modicon managed switches with single-mode fibre ports. 440 installed I/O points (256 DI, 128 DO, 40 AI, 16 AO).</li>
+  </ol>
+  <p>Both panels went through the factory acceptance test (FAT) at RMG on 28 April 2026, covering visual inspection, power supply, components, cold and hot I/O tests and documentation.</p>

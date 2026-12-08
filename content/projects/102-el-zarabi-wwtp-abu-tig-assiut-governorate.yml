@@ -1,29 +1,13 @@
-title_en: El-Zarabi WWTP – Abu Tig, Assiut Governorate
 title_ar: محطة معالجة الصرف الصحي بالزرابي – أبوتيج، محافظة أسيوط
+title_en: El-Zarabi WWTP – Abu Tig, Assiut Governorate
 section: automation
 type: wwtp
 order: 102
 featured: false
+year: 2025
+governorate: assiut
 cover: /assets/uploads/projects/102.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>30,000–45,000 m³/day (plant expansion)</strong><br>Location: <strong>Abu Tig, Assiut Governorate, Egypt</strong><br>Year: <strong>2025–2026</strong> – Haya Karima initiative</p>
-  <p><strong>Scope of work:</strong><br>Design, manufacturing, supply, programming, supervision of installation and commissioning of the plant automation system and instrumentation.</p>
-  <ol>
-  <li><strong>Automation System:</strong><ul>
-  <li>Control Panel Qty: 2 (PLC Schneider M340, HMI Harmony 15-inch)</li>
-  <li>I/O points: 840 installed, with more than 25% spare</li>
-  </ul>
-  </li>
-  <li><strong>Instrumentation (48 devices):</strong><ul>
-  <li>Electromagnetic Flow Meter Qty: 3 (up to DN1200)</li>
-  <li>Level Meters and Switches Qty: 21</li>
-  <li>Pressure Switch Qty: 18</li>
-  <li>DO, pH and Temperature Meters Qty: 6</li>
-  </ul>
-  </li>
-  </ol>
-  <p>Panels and instruments were tested and approved by NOPWASD before delivery.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>المقاولون العرب</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الطاقة: <strong>30,000–45,000 م³/يوم (توسعات المحطة)</strong><br>الموقع: <strong>أبوتيج، محافظة أسيوط، مصر</strong><br>السنة: <strong>2025–2026</strong> – مبادرة حياة كريمة</p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتصنيع وتوريد وبرمجة نظام التحكم الآلي وأجهزة القياس للمحطة، مع الإشراف على التركيب والتشغيل.</p>
@@ -42,3 +26,21 @@ body_ar: |
   </li>
   </ol>
   <p>اختبرت الهيئة القومية لمياه الشرب والصرف الصحي اللوحات والأجهزة واعتمدتها قبل التوريد.</p>
+body_en: |
+  <p>Main contractor: <strong>Arab Contractors</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Capacity: <strong>30,000–45,000 m³/day (plant expansion)</strong><br>Location: <strong>Abu Tig, Assiut Governorate, Egypt</strong><br>Year: <strong>2025–2026</strong> – Haya Karima initiative</p>
+  <p><strong>Scope of work:</strong><br>Design, manufacturing, supply, programming, supervision of installation and commissioning of the plant automation system and instrumentation.</p>
+  <ol>
+  <li><strong>Automation System:</strong><ul>
+  <li>Control Panel Qty: 2 (PLC Schneider M340, HMI Harmony 15-inch)</li>
+  <li>I/O points: 840 installed, with more than 25% spare</li>
+  </ul>
+  </li>
+  <li><strong>Instrumentation (48 devices):</strong><ul>
+  <li>Electromagnetic Flow Meter Qty: 3 (up to DN1200)</li>
+  <li>Level Meters and Switches Qty: 21</li>
+  <li>Pressure Switch Qty: 18</li>
+  <li>DO, pH and Temperature Meters Qty: 6</li>
+  </ul>
+  </li>
+  </ol>
+  <p>Panels and instruments were tested and approved by NOPWASD before delivery.</p>

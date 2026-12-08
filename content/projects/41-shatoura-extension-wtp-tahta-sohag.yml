@@ -1,19 +1,13 @@
-title_en: Shatoura Extension WTP – Tahta, Sohag
 title_ar: توسعات محطة مياه شطورة – طهطا، سوهاج
+title_en: Shatoura Extension WTP – Tahta, Sohag
 section: automation
 type: wtp
 order: 41
 featured: false
+year: 2024
+governorate: sohag
 cover: /assets/uploads/projects/41.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Badr Construction</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Shatoura, Tahta, Sohag Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant extension (Haya Karima programme)</strong><br>Year: <strong>2024–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control panels, filter control desks and instrumentation.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 4 local control panels with Schneider Electric Modicon M340 PLCs for the raw water pumping station, the filter house and clarifiers, the treated water pumping station and the sludge thickening area, linked over an Ethernet network with fibre-optic switches, plus 6 filter control desks with Schneider Electric Modicon M221 PLCs, mimic diagrams and digital level displays.</li>
-  <li><strong>Instrumentation (21 devices):</strong> 8 ultrasonic level transmitters, 10 level switches and 3 pressure switches.</li>
-  </ol>
-  <p>The 10 panels and desks and 14 level devices were inspected and tested by the NOPWASD Testing and Quality Control Department in February 2025.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>بدر للإنشاءات</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>شطورة، مركز طهطا، محافظة سوهاج، مصر</strong><br>نوع المشروع: <strong>توسعات محطة تنقية مياه شرب (مبادرة حياة كريمة)</strong><br>السنة: <strong>2024–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتوريد وبرمجة واختبار وتشغيل لوحات التحكم وترابيزات تشغيل المرشحات وأجهزة القياس بالمحطة.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>أجهزة القياس (21 جهازًا):</strong> 8 أجهزة قياس منسوب بالموجات فوق الصوتية، و10 مفاتيح منسوب، و3 مفاتيح ضغط.</li>
   </ol>
   <p>فحصت إدارة الاختبارات والرقابة على الصناعة بالهيئة القومية لمياه الشرب والصرف الصحي اللوحات والترابيزات العشر و14 جهاز قياس منسوب واختبرتها في فبراير 2025.</p>
+body_en: |
+  <p>Main contractor: <strong>Badr Construction</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Shatoura, Tahta, Sohag Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant extension (Haya Karima programme)</strong><br>Year: <strong>2024–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, testing and commissioning of the plant control panels, filter control desks and instrumentation.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 4 local control panels with Schneider Electric Modicon M340 PLCs for the raw water pumping station, the filter house and clarifiers, the treated water pumping station and the sludge thickening area, linked over an Ethernet network with fibre-optic switches, plus 6 filter control desks with Schneider Electric Modicon M221 PLCs, mimic diagrams and digital level displays.</li>
+  <li><strong>Instrumentation (21 devices):</strong> 8 ultrasonic level transmitters, 10 level switches and 3 pressure switches.</li>
+  </ol>
+  <p>The 10 panels and desks and 14 level devices were inspected and tested by the NOPWASD Testing and Quality Control Department in February 2025.</p>

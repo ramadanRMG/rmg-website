@@ -1,22 +1,24 @@
-title_en: Old Kohafa WWTP – Fayoum Governorate
 title_ar: محطة معالجة الصرف الصحي بقحافة القديمة – محافظة الفيوم
+title_en: Old Kohafa WWTP – Fayoum Governorate
 section: automation
 type: wwtp
 order: 116
 featured: false
+year: 2025
+governorate: fayoum
 cover: /assets/uploads/projects/116.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>Fayoum Water and Wastewater Company</strong><br>Location: <strong>Kohafa, Fayoum Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (upgrade and expansion)</strong><br>Year: <strong>2025–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply and PLC/HMI programming of the plant control system, with spare parts and technical support.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 3 control panels with Schneider Electric Modicon M580 PLCs: a main PLC panel with redundant (hot-standby) CPUs and 2 remote I/O panels, each panel with a 15-inch HMI. 720 installed I/O points (448 DI, 192 DO, 64 AI, 16 AO) plus 24 counter channels, linked over a single-mode fibre-optic ring, with Modbus links to the MV switchgear.</li>
-  <li><strong>SCADA system:</strong> AVEVA InTouch 2023 R2 workstation with 2,500 tags and a web server for 5 clients.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>فاباج (VA TECH WABAG)</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب والصرف الصحي بالفيوم</strong><br>الموقع: <strong>قحافة، محافظة الفيوم، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي (رفع كفاءة وتوسعة)</strong><br>السنة: <strong>2025–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد منظومة التحكم في المحطة وبرمجة وحدات PLC وشاشات HMI، مع قطع الغيار والدعم الفني.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> 3 لوحات تحكم بوحدات Schneider Electric Modicon M580: لوحة PLC رئيسية بوحدتي معالجة احتياطيتين (Hot Standby) ولوحتا إدخال وإخراج عن بُعد (RIO)، وفي كل لوحة شاشة HMI مقاس 15 بوصة. إجمالي 720 نقطة إدخال وإخراج مركّبة (448 DI، و192 DO، و64 AI، و16 AO) إلى جانب 24 قناة عدّ، مربوطة بحلقة ألياف ضوئية أحادية النمط، مع ربط Modbus بلوحات الجهد المتوسط.</li>
   <li><strong>نظام المراقبة SCADA:</strong> محطة عمل AVEVA InTouch 2023 R2 بسعة 2,500 وسم (Tag)، وخادم ويب يخدم 5 مستخدمين.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>VA TECH WABAG</strong><br>End user: <strong>Fayoum Water and Wastewater Company</strong><br>Location: <strong>Kohafa, Fayoum Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant (upgrade and expansion)</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply and PLC/HMI programming of the plant control system, with spare parts and technical support.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 3 control panels with Schneider Electric Modicon M580 PLCs: a main PLC panel with redundant (hot-standby) CPUs and 2 remote I/O panels, each panel with a 15-inch HMI. 720 installed I/O points (448 DI, 192 DO, 64 AI, 16 AO) plus 24 counter channels, linked over a single-mode fibre-optic ring, with Modbus links to the MV switchgear.</li>
+  <li><strong>SCADA system:</strong> AVEVA InTouch 2023 R2 workstation with 2,500 tags and a web server for 5 clients.</li>
   </ol>

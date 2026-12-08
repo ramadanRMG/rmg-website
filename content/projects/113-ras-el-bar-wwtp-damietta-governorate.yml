@@ -1,22 +1,24 @@
-title_en: Ras El-Bar WWTP – Damietta Governorate
 title_ar: محطة معالجة الصرف الصحي برأس البر – محافظة دمياط
+title_en: Ras El-Bar WWTP – Damietta Governorate
 section: automation
 type: wwtp
 order: 113
 featured: false
+year: 2018
+governorate: damietta
 cover: /assets/uploads/projects/113.jpg
 gallery: []
-body_en: |
-  <p>Electromechanical contractor: <strong>Fine Peak Electrical &amp; Industrial Constructions</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Ras El-Bar, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2018–2020</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, installation, programming and testing of the plant control and monitoring system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 5 control panels linked by Ethernet over fibre optics: 2 zone panels with Schneider Electric Modicon M340 PLCs and HMIs (inlet works and primary settling; final settling, sludge and chlorination) and 3 sub-panels with Modicon M221 PLCs (grit removal, aeration, sludge thickening). 478 installed I/O points (386 DI, 62 DO, 30 AI).</li>
-  <li><strong>SCADA system:</strong> Central SCADA station (Citect, now AVEVA Plant SCADA) for monitoring and control of the whole plant.</li>
-  </ol>
 body_ar: |
   <p>مقاول الأعمال الكهروميكانيكية: <strong>فاين بيك للتركيبات الكهربائية والصناعية</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>رأس البر، محافظة دمياط، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2018–2020</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد نظام التحكم والمراقبة بالمحطة وتركيبه وبرمجته واختباره.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> 5 لوحات تحكم مترابطة عبر شبكة إيثرنت بالألياف الضوئية: لوحتان للمناطق مزودتان بوحدات تحكم منطقي Schneider Electric Modicon M340 وشاشات HMI (أعمال المدخل والترسيب الابتدائي؛ والترسيب النهائي والحمأة والكلورة)، و3 لوحات فرعية مزودة بوحدات Modicon M221 (إزالة الرمال، والتهوية، وتكثيف الحمأة). إجمالي نقاط الإدخال والإخراج المركبة 478 نقطة (386 DI و62 DO و30 AI).</li>
   <li><strong>نظام المراقبة SCADA:</strong> محطة SCADA مركزية (Citect، المعروف حاليًا باسم AVEVA Plant SCADA) لمراقبة المحطة بالكامل والتحكم فيها.</li>
+  </ol>
+body_en: |
+  <p>Electromechanical contractor: <strong>Fine Peak Electrical &amp; Industrial Constructions</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Ras El-Bar, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2018–2020</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, installation, programming and testing of the plant control and monitoring system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 5 control panels linked by Ethernet over fibre optics: 2 zone panels with Schneider Electric Modicon M340 PLCs and HMIs (inlet works and primary settling; final settling, sludge and chlorination) and 3 sub-panels with Modicon M221 PLCs (grit removal, aeration, sludge thickening). 478 installed I/O points (386 DI, 62 DO, 30 AI).</li>
+  <li><strong>SCADA system:</strong> Central SCADA station (Citect, now AVEVA Plant SCADA) for monitoring and control of the whole plant.</li>
   </ol>

@@ -1,20 +1,22 @@
-title_en: Berket El-Sabaa WTP – Menoufia Governorate
 title_ar: محطة مياه بركة السبع – محافظة المنوفية
+title_en: Berket El-Sabaa WTP – Menoufia Governorate
 section: automation
 type: wtp
 order: 48
 featured: false
+year: 2018
+governorate: menoufia
 cover: /assets/uploads/projects/48.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>BAMAG Middle East and North Africa</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Berket El-Sabaa, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2018</strong></p>
-  <p><strong>Scope of work:</strong><br>Commissioning and start-up of the plant SCADA and control system, including supply of replacement PLC components and power supply, rewiring of the control system and maintenance of the operator HMI.</p>
-  <ol>
-  <li><strong>Automation system:</strong> RMG reworked the existing plant control panel, replaced the PLC and its power supply, rewired the control circuits and restored the 8-inch touch HMI application covering the filters and the plant levels.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>باماج الشرق الأوسط وشمال أفريقيا</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>بركة السبع، محافظة المنوفية، مصر</strong><br>نوع المشروع: <strong>محطة مياه شرب</strong><br>السنة: <strong>2018</strong></p>
   <p><strong>نطاق العمل:</strong><br>تشغيل نظام SCADA ومنظومة التحكم بالمحطة وبدء عملها، بما في ذلك توريد مكونات وحدة التحكم المنطقي ومصدر التغذية البديلة، وإعادة توصيل دوائر التحكم، وصيانة شاشة التشغيل.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> أعادت RMG تأهيل لوحة التحكم القائمة بالمحطة، فاستبدلت وحدة التحكم ومصدر تغذيتها، وأعادت توصيل دوائر التحكم، واستعادت برنامج شاشة اللمس مقاس 8 بوصات الخاص بالمرشحات ومناسيب المحطة.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>BAMAG Middle East and North Africa</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Berket El-Sabaa, Menoufia Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2018</strong></p>
+  <p><strong>Scope of work:</strong><br>Commissioning and start-up of the plant SCADA and control system, including supply of replacement PLC components and power supply, rewiring of the control system and maintenance of the operator HMI.</p>
+  <ol>
+  <li><strong>Automation system:</strong> RMG reworked the existing plant control panel, replaced the PLC and its power supply, rewired the control circuits and restored the 8-inch touch HMI application covering the filters and the plant levels.</li>
   </ol>

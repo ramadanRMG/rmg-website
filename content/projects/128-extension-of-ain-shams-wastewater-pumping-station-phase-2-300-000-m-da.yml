@@ -1,20 +1,13 @@
-title_en: Extension of Ain Shams Wastewater Pumping Station (Phase 2) – 300,000 m³/day, Cairo
 title_ar: توسعات محطة رفع الصرف الصحي بعين شمس (المرحلة الثانية) – 300,000 م³/يوم، القاهرة
+title_en: Extension of Ain Shams Wastewater Pumping Station (Phase 2) – 300,000 m³/day, Cairo
 section: automation
 type: lifting
 order: 128
 featured: true
+year: 2022
+governorate: cairo
 cover: /assets/uploads/projects/128.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Nasr City for Trading and Contracting</strong><br>End user: <strong>Greater Cairo Sanitary Drainage Company</strong><br>Capacity: <strong>300,000 m³/day</strong><br>Location: <strong>Ain Shams, Cairo Governorate, Egypt</strong><br>Project type: <strong>Wastewater pumping station</strong><br>Year: <strong>2022–2023</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, installation supervision, testing, commissioning and training for the PLC, HMI and SCADA system of the new pump hall.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A main control panel with redundant (hot standby) Schneider Electric Modicon M580 PLCs, linked by fibre optic to a Modicon X80 remote I/O panel with a 12-inch HMI, plus 6 local control panels for the 6 main pumps, each with 9 digital indicators and a running-hour meter. 708 installed I/O points (448 DI, 128 DO, 32 AI, 100 AO), with Modbus links to the soft starters and switchboards.</li>
-  <li><strong>SCADA system:</strong> AVEVA Plant SCADA server and client, 1,500 points, with two 65-inch display screens.</li>
-  <li><strong>Instrumentation (4 devices):</strong> 2 radar level transmitters and 2 pressure transmitters.</li>
-  </ol>
-  <p>The control panels passed visual inspection on 11 May 2023, witnessed by the end user, the consultant and Nasr City for Trading and Contracting.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة مدينة نصر للتجارة والمقاولات</strong><br>المستخدم النهائي: <strong>شركة الصرف الصحي بالقاهرة الكبرى</strong><br>الطاقة: <strong>300,000 م³/يوم</strong><br>الموقع: <strong>عين شمس، محافظة القاهرة، مصر</strong><br>نوع المشروع: <strong>محطة رفع صرف صحي</strong><br>السنة: <strong>2022–2023</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم وتوريد منظومة التحكم PLC وHMI والمراقبة SCADA للعنبر الجديد، والإشراف على تركيبها واختبارها وتشغيلها، وتدريب العاملين.</p>
@@ -24,3 +17,12 @@ body_ar: |
   <li><strong>أجهزة القياس (4 أجهزة):</strong> جهازا قياس منسوب بالرادار وجهازا قياس ضغط.</li>
   </ol>
   <p>اجتازت لوحات التحكم الفحص الظاهري في 11 مايو 2023 بحضور ممثلي المستخدم النهائي والاستشاري وشركة مدينة نصر للتجارة والمقاولات.</p>
+body_en: |
+  <p>Main contractor: <strong>Nasr City for Trading and Contracting</strong><br>End user: <strong>Greater Cairo Sanitary Drainage Company</strong><br>Capacity: <strong>300,000 m³/day</strong><br>Location: <strong>Ain Shams, Cairo Governorate, Egypt</strong><br>Project type: <strong>Wastewater pumping station</strong><br>Year: <strong>2022–2023</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, installation supervision, testing, commissioning and training for the PLC, HMI and SCADA system of the new pump hall.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with redundant (hot standby) Schneider Electric Modicon M580 PLCs, linked by fibre optic to a Modicon X80 remote I/O panel with a 12-inch HMI, plus 6 local control panels for the 6 main pumps, each with 9 digital indicators and a running-hour meter. 708 installed I/O points (448 DI, 128 DO, 32 AI, 100 AO), with Modbus links to the soft starters and switchboards.</li>
+  <li><strong>SCADA system:</strong> AVEVA Plant SCADA server and client, 1,500 points, with two 65-inch display screens.</li>
+  <li><strong>Instrumentation (4 devices):</strong> 2 radar level transmitters and 2 pressure transmitters.</li>
+  </ol>
+  <p>The control panels passed visual inspection on 11 May 2023, witnessed by the end user, the consultant and Nasr City for Trading and Contracting.</p>

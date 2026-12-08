@@ -1,18 +1,13 @@
-title_en: Kafour El-Ghab WWTP – Kafr Saad, Damietta Governorate
 title_ar: محطة معالجة الصرف الصحي بكفور الغاب – كفر سعد، محافظة دمياط
+title_en: Kafour El-Ghab WWTP – Kafr Saad, Damietta Governorate
 section: automation
 type: wwtp
 order: 95
 featured: false
+year: 2025
+governorate: damietta
 cover: /assets/uploads/projects/95.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Nasr City Company for Trade and Contracting</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Kafour El-Ghab, Kafr Saad, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant – Haya Karima initiative</strong><br>Year: <strong>2025–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision, testing and commissioning of the plant PLC and HMI control system, with the I/O lists, logic and loop diagrams, workshop and termination drawings.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 2 zone control panels, each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, covering the inlet works, aeration, final sedimentation, return and excess sludge pumping, sludge thickening and chlorination. 580 installed I/O points (384 DI, 128 DO, 48 AI, 20 AO).</li>
-  </ol>
-  <p>The two control panels passed the factory acceptance test and visual inspection at RMG on 30 March 2026, witnessed by Nasr City.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة مدينة نصر للتجارة والمقاولات</strong><br>المستخدم النهائي: <strong>الهيئة القومية لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>كفور الغاب، مركز كفر سعد، محافظة دمياط، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي – مبادرة حياة كريمة</strong><br>السنة: <strong>2025–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم بوحدات PLC وشاشات HMI للمحطة وتوريده وبرمجته والإشراف على تركيبه واختباره وتشغيله، مع إعداد قوائم الإدخال والإخراج والمخططات المنطقية ومخططات الحلقات ورسومات الورشة والتوصيل.</p>
@@ -20,3 +15,10 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> لوحتا تحكم للمنطقتين، في كل منهما وحدة تحكم منطقي Schneider Electric Modicon M340 مقوّاة وشاشة HMI لمسية مقاس 12.1 بوصة، تغطيان أعمال المدخل والتهوية والترسيب النهائي وطلمبات الحمأة المعادة والزائدة وتكثيف الحمأة والكلورة، بإجمالي 580 نقطة إدخال وإخراج مركّبة (384 DI و128 DO و48 AI و20 AO).</li>
   </ol>
   <p>اجتازت لوحتا التحكم اختبار القبول بالمصنع (FAT) والفحص الظاهري في RMG يوم 30 مارس 2026 بحضور شركة مدينة نصر.</p>
+body_en: |
+  <p>Main contractor: <strong>Nasr City Company for Trade and Contracting</strong><br>End user: <strong>National Organization for Potable Water and Sanitary Drainage (NOPWASD)</strong><br>Location: <strong>Kafour El-Ghab, Kafr Saad, Damietta Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant – Haya Karima initiative</strong><br>Year: <strong>2025–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply, programming, installation supervision, testing and commissioning of the plant PLC and HMI control system, with the I/O lists, logic and loop diagrams, workshop and termination drawings.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 2 zone control panels, each with a hardened Schneider Electric Modicon M340 PLC and a 12.1-inch touch HMI, covering the inlet works, aeration, final sedimentation, return and excess sludge pumping, sludge thickening and chlorination. 580 installed I/O points (384 DI, 128 DO, 48 AI, 20 AO).</li>
+  </ol>
+  <p>The two control panels passed the factory acceptance test and visual inspection at RMG on 30 March 2026, witnessed by Nasr City.</p>

@@ -1,19 +1,13 @@
-title_en: Takdees Tanks Pumping Station Extension, New Administrative Capital
 title_ar: توسعات رافع مياه خزانات التكديس، العاصمة الإدارية الجديدة
+title_en: Takdees Tanks Pumping Station Extension, New Administrative Capital
 section: automation
 type: lifting
 order: 133
 featured: true
+year: 2023
+governorate: new-capital
 cover: /assets/uploads/projects/133.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Military Production Co. for Projects, Engineering Consultancy &amp; General Supplies</strong><br>Electromechanical contractor: <strong>Misr Engineering Company</strong><br>Owner: <strong>Executive Agency for Drinking Water and Wastewater</strong><br>Location: <strong>New Administrative Capital, Egypt</strong><br>Project type: <strong>Water pumping station</strong><br>Year: <strong>2023–2025</strong></p>
-  <p><strong>Scope of work:</strong><br>Installation of the main pumps, suction and delivery lines, valves, variable speed drives, cables and LV/MV panels, plus supply, installation and commissioning of the station control system.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A main control panel with redundant (hot standby) Schneider Electric Modicon M580 PLCs, X80 I/O and a 12-inch Magelis HMI, controlling 6 VFD-driven main pumps, 12 motorised valves, the inlet penstock, drainage pumps, the surge (water hammer) system and the RMU, transformer and generator signals. 448 installed I/O points (320 DI, 64 DO, 40 AI, 24 AO), with Modbus links to the drives and main switchboards.</li>
-  <li><strong>SCADA system:</strong> AVEVA Plant SCADA application for the station.</li>
-  </ol>
-  <p>The main control panel passed visual inspection on 29 May 2024 with the consultant and Military Production present, and the complete system was tested in automatic mode on 18 June 2025.</p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة الإنتاج الحربي للمشروعات والاستشارات الهندسية والتوريدات العامة</strong><br>مقاول الأعمال الكهروميكانيكية: <strong>شركة مصر للأعمال الهندسية</strong><br>المالك: <strong>الجهاز التنفيذي لمياه الشرب والصرف الصحي</strong><br>الموقع: <strong>العاصمة الإدارية الجديدة، مصر</strong><br>نوع المشروع: <strong>محطة رفع مياه شرب</strong><br>السنة: <strong>2023–2025</strong></p>
   <p><strong>نطاق العمل:</strong><br>تركيب الطلمبات الرئيسية وخطوط السحب والطرد والمحابس ومغيرات السرعة والكابلات ولوحات الجهد المنخفض والمتوسط، إلى جانب توريد منظومة التحكم في المحطة وتركيبها وتشغيلها.</p>
@@ -22,3 +16,11 @@ body_ar: |
   <li><strong>نظام المراقبة SCADA:</strong> تطبيق AVEVA Plant SCADA للمحطة.</li>
   </ol>
   <p>اجتازت لوحة التحكم الرئيسية الفحص الظاهري في 29 مايو 2024 بحضور الاستشاري وشركة الإنتاج الحربي، وجرى اختبار تشغيل المنظومة كاملة أوتوماتيكيًا بنجاح في 18 يونيو 2025.</p>
+body_en: |
+  <p>Main contractor: <strong>Military Production Co. for Projects, Engineering Consultancy &amp; General Supplies</strong><br>Electromechanical contractor: <strong>Misr Engineering Company</strong><br>Owner: <strong>Executive Agency for Drinking Water and Wastewater</strong><br>Location: <strong>New Administrative Capital, Egypt</strong><br>Project type: <strong>Water pumping station</strong><br>Year: <strong>2023–2025</strong></p>
+  <p><strong>Scope of work:</strong><br>Installation of the main pumps, suction and delivery lines, valves, variable speed drives, cables and LV/MV panels, plus supply, installation and commissioning of the station control system.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A main control panel with redundant (hot standby) Schneider Electric Modicon M580 PLCs, X80 I/O and a 12-inch Magelis HMI, controlling 6 VFD-driven main pumps, 12 motorised valves, the inlet penstock, drainage pumps, the surge (water hammer) system and the RMU, transformer and generator signals. 448 installed I/O points (320 DI, 64 DO, 40 AI, 24 AO), with Modbus links to the drives and main switchboards.</li>
+  <li><strong>SCADA system:</strong> AVEVA Plant SCADA application for the station.</li>
+  </ol>
+  <p>The main control panel passed visual inspection on 29 May 2024 with the consultant and Military Production present, and the complete system was tested in automatic mode on 18 June 2025.</p>

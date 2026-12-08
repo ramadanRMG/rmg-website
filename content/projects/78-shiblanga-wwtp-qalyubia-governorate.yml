@@ -1,20 +1,22 @@
-title_en: Shiblanga WWTP – Qalyubia Governorate
 title_ar: محطة معالجة الصرف الصحي بشبلنجة – محافظة القليوبية
+title_en: Shiblanga WWTP – Qalyubia Governorate
 section: automation
 type: wwtp
 order: 78
 featured: false
+year: 2021
+governorate: qalyubia
 cover: /assets/uploads/projects/78.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>Shiblanga, Qalyubia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2021</strong></p>
-  <p><strong>Scope of work:</strong><br>Design, supply and installation supervision of the plant control system, including 10 local control boxes.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 4 zone control panels, each with a Schneider Electric Modicon M340 PLC with X80 remote I/O drops, a 12-inch Harmony touch-screen HMI and a managed Ethernet switch with fibre-optic ports. The design covers 660 I/O signals before spares (489 DI, 138 DO, 30 AI, 3 AO), including the plant's flow, level, pressure, DO, MLSS, pH, conductivity and residual-chlorine measurements.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>كنانة أوتوميشن</strong><br>المستخدم النهائي: <strong>الجهاز التنفيذي لمشروعات مياه الشرب والصرف الصحي</strong><br>الموقع: <strong>شبلنجة، محافظة القليوبية، مصر</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>السنة: <strong>2021</strong></p>
   <p><strong>نطاق العمل:</strong><br>تصميم نظام التحكم في المحطة وتوريده والإشراف على تركيبه، بما في ذلك 10 صناديق تحكم محلية.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> 4 لوحات تحكم للمناطق، في كل منها وحدة تحكم Schneider Electric Modicon M340 بوحدات دخل وخرج بعيدة X80، وشاشة تشغيل لمسية Harmony مقاس 12 بوصة، ومحوّل Ethernet مُدار بمنافذ ألياف ضوئية. ويغطي التصميم 660 إشارة دخل وخرج قبل الاحتياطي (489 دخلًا رقميًا، و138 خرجًا رقميًا، و30 دخلًا تناظريًا، و3 مخارج تناظرية)، تشمل قياسات التدفق والمنسوب والضغط والأكسجين الذائب وتركيز المواد الصلبة المعلقة (MLSS) والأس الهيدروجيني والتوصيلية والكلور المتبقي.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Kenana Automation</strong><br>End user: <strong>Construction Authority for Potable Water and Wastewater (CAPW)</strong><br>Location: <strong>Shiblanga, Qalyubia Governorate, Egypt</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Year: <strong>2021</strong></p>
+  <p><strong>Scope of work:</strong><br>Design, supply and installation supervision of the plant control system, including 10 local control boxes.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 4 zone control panels, each with a Schneider Electric Modicon M340 PLC with X80 remote I/O drops, a 12-inch Harmony touch-screen HMI and a managed Ethernet switch with fibre-optic ports. The design covers 660 I/O signals before spares (489 DI, 138 DO, 30 AI, 3 AO), including the plant's flow, level, pressure, DO, MLSS, pH, conductivity and residual-chlorine measurements.</li>
   </ol>

@@ -1,22 +1,24 @@
-title_en: Halaib Desalination Plant – Red Sea Governorate
 title_ar: محطة تحلية مياه البحر بحلايب – محافظة البحر الأحمر
+title_en: Halaib Desalination Plant – Red Sea Governorate
 section: automation
 type: wtp
 order: 32
 featured: false
+year: 2018
+governorate: red-sea
 cover: /assets/uploads/projects/32.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Veolia</strong><br>Location: <strong>Halaib, Red Sea Governorate, Egypt</strong><br>Project type: <strong>Seawater reverse osmosis (SWRO) desalination plant</strong><br>Year: <strong>2018–2019</strong></p>
-  <p><strong>Scope of work:</strong><br>PLC and HMI programming of the plant control system, carried out for Schneider Electric Egypt, the control panel supplier.</p>
-  <ol>
-  <li><strong>Automation system:</strong> A Schneider Electric Modicon Quantum hot-standby PLC with redundant CPUs in the main control panel, linked over a fibre-optic Ethernet ring to three Modicon M340 remote I/O drops in the intake, RO and product-water MCC panels, with a 15-inch panel PC running the Vijeo Designer HMI. The programmed I/O list covers 182 signals (115 DI, 38 DO, 27 AI and 2 AO).</li>
-  <li><strong>Control functions:</strong> Intake and filter feed pumps, shock disinfection and coagulant dosing, multimedia filter backwashing with air blowers, high-pressure and booster pumps with energy recovery, chemical dosing (pH adjustment, antiscalant, dechlorination), CIP, and product and service pumps with post-chlorination.</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>فيوليا</strong><br>الموقع: <strong>حلايب، محافظة البحر الأحمر، مصر</strong><br>نوع المشروع: <strong>محطة تحلية مياه البحر بالتناضح العكسي (SWRO)</strong><br>السنة: <strong>2018–2019</strong></p>
   <p><strong>نطاق العمل:</strong><br>برمجة وحدات التحكم المنطقي (PLC) وواجهة التشغيل (HMI) لنظام التحكم بالمحطة، لصالح شنايدر إلكتريك مصر مورّد لوحات التحكم.</p>
   <ol>
   <li><strong>نظام التحكم الآلي:</strong> وحدة تحكم Schneider Electric Modicon Quantum بنظام الاحتياطي الساخن (Hot Standby) بوحدتي معالجة مزدوجتين في لوحة التحكم الرئيسية، متصلة عبر حلقة إيثرنت من الألياف الضوئية بثلاث وحدات إدخال وإخراج بعيدة Modicon M340 في لوحات المآخذ ووحدات التناضح العكسي والمياه المنتجة، مع حاسب لوحي صناعي مقاس 15 بوصة يعمل ببرنامج Vijeo Designer. تضم قائمة الإشارات المبرمجة 182 إشارة (115 دخلًا رقميًا و38 خرجًا رقميًا و27 دخلًا تناظريًا وخرجين تناظريين).</li>
   <li><strong>وظائف التحكم:</strong> طلمبات المأخذ وتغذية المرشحات، وحقن مواد التطهير والترويب، والغسيل العكسي للمرشحات متعددة الوسائط بنافخات الهواء، والطلمبات عالية الضغط وطلمبات الدفع مع وحدات استرجاع الطاقة، وحقن الكيماويات (ضبط الأس الهيدروجيني ومانع الترسيب وإزالة الكلور)، والغسيل الكيميائي (CIP)، وطلمبات المياه المنتجة والخدمة مع الكلور النهائي.</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Veolia</strong><br>Location: <strong>Halaib, Red Sea Governorate, Egypt</strong><br>Project type: <strong>Seawater reverse osmosis (SWRO) desalination plant</strong><br>Year: <strong>2018–2019</strong></p>
+  <p><strong>Scope of work:</strong><br>PLC and HMI programming of the plant control system, carried out for Schneider Electric Egypt, the control panel supplier.</p>
+  <ol>
+  <li><strong>Automation system:</strong> A Schneider Electric Modicon Quantum hot-standby PLC with redundant CPUs in the main control panel, linked over a fibre-optic Ethernet ring to three Modicon M340 remote I/O drops in the intake, RO and product-water MCC panels, with a 15-inch panel PC running the Vijeo Designer HMI. The programmed I/O list covers 182 signals (115 DI, 38 DO, 27 AI and 2 AO).</li>
+  <li><strong>Control functions:</strong> Intake and filter feed pumps, shock disinfection and coagulant dosing, multimedia filter backwashing with air blowers, high-pressure and booster pumps with energy recovery, chemical dosing (pH adjustment, antiscalant, dechlorination), CIP, and product and service pumps with post-chlorination.</li>
   </ol>

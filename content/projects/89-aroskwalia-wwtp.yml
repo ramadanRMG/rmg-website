@@ -1,12 +1,14 @@
-title_en: Aroskwalia WWTP
 title_ar: محطة معالجة الصرف الصحي أروسكواليا
+title_en: Aroskwalia WWTP
 section: automation
 type: wwtp
 order: 89
 featured: false
+year: null
+governorate: ''
 cover: /assets/uploads/projects/89.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>IBCON Contracting</strong><br>End user: <strong>Armed Forces Engineering Authority – Military Works Department</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Location: <strong>Egypt</strong></p>
 body_ar: |
   <p>المقاول الرئيسي: <strong>شركة اي بي كون للمقاولات</strong><br>المستخدم النهائي: <strong>الهيئة الهندسية للقوات المسلحة - إدارة الأشغال العسكرية</strong><br>نوع المشروع: <strong>محطة معالجة صرف صحي</strong><br>الموقع: <strong>مصر</strong></p>
+body_en: |
+  <p>Main contractor: <strong>IBCON Contracting</strong><br>End user: <strong>Armed Forces Engineering Authority – Military Works Department</strong><br>Project type: <strong>Wastewater treatment plant</strong><br>Location: <strong>Egypt</strong></p>

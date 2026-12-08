@@ -1,19 +1,13 @@
-title_en: Kafr El-Alw Water Treatment Plant – 400,000 m³/day, Cairo
 title_ar: محطة تنقية مياه الشرب بكفر العلو – 400,000 م³/يوم، القاهرة
+title_en: Kafr El-Alw Water Treatment Plant – 400,000 m³/day, Cairo
 section: automation
 type: wtp
 order: 131
 featured: true
+year: 2022
+governorate: cairo
 cover: /assets/uploads/projects/131.jpg
 gallery: []
-body_en: |
-  <p>Main contractor: <strong>Egyptian Contracting Company (Mokhtar Ibrahim)</strong><br>Electrical contractor: <strong>Fine Peak Electrical &amp; Industrial Constructions</strong><br>End user: <strong>Greater Cairo Water Company</strong><br>Capacity: <strong>400,000 m³/day</strong><br>Location: <strong>Kafr El-Alw, Cairo Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2022–2026</strong></p>
-  <p><strong>Scope of work:</strong><br>Supply, programming and installation supervision of the control panels, filter control desks, SCADA system, control network and all plant instrumentation, including the links to the low-voltage panels and the NOPWASD test certificate.</p>
-  <ol>
-  <li><strong>Automation system:</strong> 5 control panels with Schneider Electric Modicon M340 PLCs and 10.4-inch Magelis HMIs (raw water pumping station, 2 flash mixing and lamella clarifier units, filter house master panel, treated water pumping station), 4 Modicon M221 panels (thickener, transformer station, chemical house, chlorine house) and 20 filter control desks with Modicon M221 PLCs and 5.7-inch HMIs.</li>
-  <li><strong>SCADA system:</strong> AVEVA Plant SCADA server and client.</li>
-  <li><strong>Instrumentation (86 devices):</strong> 18 flow meters (6 ultrasonic, 11 electromagnetic, 1 orifice), 31 ultrasonic level transmitters, 8 sludge blanket meters, 7 conductive level switches, 4 pressure transmitters and 18 analysers (8 pH, 8 turbidity, 2 residual chlorine).</li>
-  </ol>
 body_ar: |
   <p>المقاول الرئيسي: <strong>الشركة المصرية للمقاولات (مختار إبراهيم)</strong><br>مقاول الأعمال الكهربائية: <strong>شركة فاين بيك للتركيبات الكهربائية والصناعية</strong><br>المستخدم النهائي: <strong>شركة مياه الشرب بالقاهرة الكبرى</strong><br>الطاقة: <strong>400,000 م³/يوم</strong><br>الموقع: <strong>كفر العلو، محافظة القاهرة، مصر</strong><br>نوع المشروع: <strong>محطة تنقية مياه شرب</strong><br>السنة: <strong>2022–2026</strong></p>
   <p><strong>نطاق العمل:</strong><br>توريد وبرمجة لوحات التحكم وترابيزات تشغيل المرشحات ونظام المراقبة SCADA وشبكة التحكم وجميع أجهزة القياس بالمحطة والإشراف على تركيبها، بما في ذلك الربط مع لوحات الجهد المنخفض واستخراج شهادة اختبار الهيئة القومية لمياه الشرب والصرف الصحي.</p>
@@ -21,4 +15,12 @@ body_ar: |
   <li><strong>نظام التحكم الآلي:</strong> 5 لوحات تحكم بوحدات PLC من طراز Modicon M340 من شنايدر إلكتريك وشاشات Magelis مقاس 10.4 بوصة (محطة رفع المياه العكرة، ووحدتا الخلط السريع والترويق بالألواح المائلة، واللوحة الرئيسية لمبنى المرشحات، ومحطة رفع المياه المرشحة)، و4 لوحات بوحدات Modicon M221 (المكثفات، ومبنى المحولات، ومبنى الكيماويات، ومبنى الكلور)، و20 ترابيزة تشغيل مرشحات بوحدات Modicon M221 وشاشات مقاس 5.7 بوصة.</li>
   <li><strong>نظام المراقبة SCADA:</strong> AVEVA Plant SCADA بخادم ومحطة عميل.</li>
   <li><strong>أجهزة القياس (86 جهازًا):</strong> 18 جهاز قياس تصرف (6 بالموجات فوق الصوتية، و11 كهرومغناطيسية، وجهاز بفتحة معايرة)، و31 جهاز قياس منسوب بالموجات فوق الصوتية، و8 أجهزة قياس منسوب الحمأة، و7 مفاتيح منسوب موصلة، و4 أجهزة قياس ضغط، و18 جهاز تحليل (8 للأس الهيدروجيني، و8 للعكارة، و2 للكلور المتبقي).</li>
+  </ol>
+body_en: |
+  <p>Main contractor: <strong>Egyptian Contracting Company (Mokhtar Ibrahim)</strong><br>Electrical contractor: <strong>Fine Peak Electrical &amp; Industrial Constructions</strong><br>End user: <strong>Greater Cairo Water Company</strong><br>Capacity: <strong>400,000 m³/day</strong><br>Location: <strong>Kafr El-Alw, Cairo Governorate, Egypt</strong><br>Project type: <strong>Water treatment plant</strong><br>Year: <strong>2022–2026</strong></p>
+  <p><strong>Scope of work:</strong><br>Supply, programming and installation supervision of the control panels, filter control desks, SCADA system, control network and all plant instrumentation, including the links to the low-voltage panels and the NOPWASD test certificate.</p>
+  <ol>
+  <li><strong>Automation system:</strong> 5 control panels with Schneider Electric Modicon M340 PLCs and 10.4-inch Magelis HMIs (raw water pumping station, 2 flash mixing and lamella clarifier units, filter house master panel, treated water pumping station), 4 Modicon M221 panels (thickener, transformer station, chemical house, chlorine house) and 20 filter control desks with Modicon M221 PLCs and 5.7-inch HMIs.</li>
+  <li><strong>SCADA system:</strong> AVEVA Plant SCADA server and client.</li>
+  <li><strong>Instrumentation (86 devices):</strong> 18 flow meters (6 ultrasonic, 11 electromagnetic, 1 orifice), 31 ultrasonic level transmitters, 8 sludge blanket meters, 7 conductive level switches, 4 pressure transmitters and 18 analysers (8 pH, 8 turbidity, 2 residual chlorine).</li>
   </ol>
