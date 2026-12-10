@@ -235,7 +235,7 @@ def footer(lang, up):
     projs += ''.join(f'<li><a href="{up}{lang}/projects/#automation/{ty}">{t["typ"][ty]}</a></li>' for ty in TYPES)
     return f'''<footer id="contact"><div class="wrap">
 <div class="foot">
-<div><img class="fl" src="{up}assets/img/rmg-logo-white.png" alt="RMG" width="97" height="56"><p>{t['f_about']}</p><p style="margin-top:14px;color:#7CC4FF;font-weight:600" dir="ltr">{t['slogan']}</p></div>
+<div><img class="fl" src="{up}assets/img/rmg-logo-white-t.png" alt="RMG" width="480" height="230"><p>{t['f_about']}</p><p style="margin-top:14px;color:#7CC4FF;font-weight:600" dir="ltr">{t['slogan']}</p></div>
 <div><h4>{t['f_links']}</h4><ul>{links}</ul></div>
 <div><h4>{t['f_proj']}</h4><ul>{projs}</ul></div>
 <div><h4>{t['f_contact']}</h4><ul>

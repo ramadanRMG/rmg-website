@@ -1,6 +1,8 @@
 :root{
   --blue:#0047BA;--bright:#0094FF;--pale:#EEF2FA;--ink:#1F2A44;--muted:#5B6782;--line:#DCE3F0;--white:#fff;
   --navy:#0A1B3F;
+  /* darker accent for small text and white-on-accent labels: #0094FF only reaches 3.1:1 on white (WCAG AA needs 4.5:1) */
+  --accent-text:#0068C9;
   --radius:14px;--max:1200px;
   --font:'Montserrat',system-ui,sans-serif;
 }
@@ -11,15 +13,15 @@ body{font-family:var(--font);color:var(--ink);background:#fff;line-height:1.65;f
 img{max-width:100%;height:auto;display:block}
 a{color:inherit;text-decoration:none}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
-.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--bright)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
 html[lang=ar] .eyebrow{letter-spacing:0;font-size:15px;text-transform:none}
 h1,h2,h3{line-height:1.2;color:var(--ink);text-wrap:balance}
 h2.title{font-size:clamp(28px,3.4vw,42px);font-weight:800;margin:10px 0 16px}
 html[lang=en] h2.title{text-transform:uppercase;letter-spacing:-.01em}
 .lead{font-size:18px;color:var(--muted);max-width:640px}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;transition:background-color .2s,color .2s,border-color .2s;border:2px solid transparent;cursor:pointer}
-.btn-primary{background:var(--bright);color:#fff}
-.btn-primary:hover{background:#007ee0}
+.btn-primary{background:#0072D6;color:#fff}
+.btn-primary:hover{background:var(--accent-text)}
 .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
 .btn-ghost:hover{background:#fff;color:var(--blue)}
 .btn-outline{border-color:var(--blue);color:var(--blue)}
@@ -84,7 +86,7 @@ section{padding:100px 0}
 .svc:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(10,27,63,.1)}
 .svc img{aspect-ratio:16/10;object-fit:cover;width:100%}
 .svc div{padding:26px}
-.svc .num{font-size:13px;font-weight:800;color:var(--bright)}
+.svc .num{font-size:13px;font-weight:800;color:var(--accent-text)}
 .svc h3{font-size:21px;margin:6px 0 10px}
 .svc p{color:var(--muted);font-size:15px}
 .svc ul{margin:14px 0 0;padding-inline-start:18px;color:var(--muted);font-size:14px}
@@ -105,7 +107,7 @@ section{padding:100px 0}
 .card:hover .im.ph .ph-logo{transform:scale(1.05)}
 .ph-name{font-size:17px;font-weight:700;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;max-width:92%}
 .tag{position:absolute;top:14px;inset-inline-start:14px;background:rgba(10,27,63,.82);color:#fff;font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px;backdrop-filter:blur(4px)}
-.tag.em{background:var(--bright)}
+.tag.em{background:var(--accent-text)}
 .card .body{padding:20px 22px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
 .card h3{font-size:17px;font-weight:700;line-height:1.4;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
 .card .more{margin-top:auto;color:var(--blue);font-weight:700;font-size:14px;display:inline-flex;gap:8px;align-items:center}
@@ -215,6 +217,7 @@ html[lang=en] .phero h1{text-transform:uppercase}
   .top{display:none}
   .svc-grid,.grid,.sections{grid-template-columns:1fr}
   .foot{grid-template-columns:1fr}
+  footer ul{gap:2px}footer li a{display:inline-block;padding:9px 0}
   .search{margin-inline-start:0;width:100%}.search input{width:100%}
   .cta{padding:36px 28px}
   .photo-stack .badge{inset-inline-end:10px}
