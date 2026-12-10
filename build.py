@@ -152,6 +152,20 @@ ICON = {
  'automation': '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M7 12l3-3 2 2 4-4"/></svg>',
  'electromechanical': '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>',
 }
+CLIENTS = {
+ 'c4_01':'Greater Cairo Water Company','c4_02':'Giza Water and Wastewater Company','c4_03':'Menoufia Water and Wastewater Company',
+ 'c4_04':'Beheira Water and Wastewater Company','c4_05':'Dakahlia Water and Wastewater Company','c4_06':'Armed Forces Engineering Authority',
+ 'c4_07':'Arab Organization for Industrialization','c4_08':'Factory 999','c4_09':'Military Production Company for Projects',
+ 'c4_10':'EGYCO','c4_11':'Badr Construction','c4_12':'Egyptian Nederland Company','c4_13':'EGCT Engineering Group for Contracting and Trading',
+ 'c4_14':'Electromica for Engineering Projects','c4_15':'El Shorouk','c4_16':'MASA for Urban Development','c4_17':'International Construction',
+ 'c4_18':'The Engineering Institution for Civil Works (EICW)','c4_19':'MIC','c4_20':'El Amana','c4_21':'Alshams for Contracting',
+ 'c5_01':'Arab Contractors','c5_02':'Orascom Construction','c5_03':'Hassan Allam Construction','c5_04':'Kharafi National',
+ 'c5_05':'Elsewedy Electric','c5_06':'Metito','c5_07':'Veolia Water','c5_08':'WABAG','c5_09':'BAMAG','c5_10':'Schneider Electric',
+ 'c5_11':'Misr Engineering Company','c5_12':'Fine Peak','c5_13':'Architecture House','c5_14':'EPCON Contracting',
+ 'c5_15':'Development and Housing Company for Utilities (DHCU)','c5_16':'Summit Contracting','c5_17':'Cairomatic',
+ 'c5_18':'Nasr City Company for Trading and Contracting','c5_19':'Samcrete','c5_20':'IETOS','c5_21':'ProService',
+}
+
 ARROW = '<svg class="arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
 
 def count(n, lang):
@@ -183,7 +197,7 @@ def page(lang, path, title, desc, body, active, alt_path, depth, og_img='assets/
     return f'''<!doctype html>
 <html lang="{lang}" dir="{t['dir']}">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#ffffff">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">{'<meta name="robots" content="noindex,nofollow">' if PREVIEW else ''}
 <link rel="canonical" href="{canon}">
@@ -196,15 +210,16 @@ def page(lang, path, title, desc, body, active, alt_path, depth, og_img='assets/
 <link rel="stylesheet" href="{up}assets/css/site.css?v={CSSV}">
 </head>
 <body>
+<a class="skip" href="#main">{'Skip to content' if lang=='en' else 'انتقل إلى المحتوى'}</a>
 <div class="top"><div class="wrap"><span><a href="mailto:{ST['email']}">{ST['email']}</a><a href="tel:{tel(ST['phone_1'])}" dir="ltr">{ST['phone_1']}</a></span><span>{t['hours']}</span></div></div>
 <header class="nav"><div class="wrap">
 <a class="logo" href="{up}{lang}/"><img src="{up}assets/img/rmg-logo.svg" alt="{e(t['brand'])}" width="110" height="52"></a>
 <nav class="menu" id="menu">{nav}</nav>
 <div class="nav-end"><a class="lang" href="{up}{t['other']}/{alt_path}" hreflang="{t['other']}">{t['other_label']}</a>
 <a class="btn btn-primary" href="{up}{lang}/#contact" style="padding:10px 20px;font-size:14px">{t['cta_nav']}</a>
-<button class="burger" aria-label="Menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button></div>
+<button class="burger" type="button" aria-label="{'Menu' if lang=='en' else 'القائمة'}" aria-controls="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('menu').classList.toggle('open'))"><span></span><span></span><span></span></button></div>
 </div></header>
-<main>
+<main id="main" tabindex="-1">
 {body}
 </main>
 {footer(lang, up)}
@@ -290,15 +305,16 @@ def home(lang):
     feats = ''.join(f'<div><b>{b}</b><span>{s}</span></div>' for b, s in t['feat'])
     cards = ''.join(card(o, lang, up) for o in [x for x in P if x['featured']][:6])
     logos = sorted(os.listdir(ROOT / 'assets/clients'))
-    lrow = ''.join(f'<img src="{up}assets/clients/{f}" alt="" loading="lazy" width="130" height="130">' for f in logos)
+    lrow = ''.join(f'<img src="{up}assets/clients/{f}" alt="{e(CLIENTS.get(f.rsplit(".", 1)[0], ""))}" loading="lazy" width="130" height="130">' for f in logos)
+    lrow2 = ''.join(f'<img src="{up}assets/clients/{f}" alt="" aria-hidden="true" loading="lazy" width="130" height="130">' for f in logos)
     body = f'''
-<section class="hero" style="padding:0"><img src="{up}assets/img/hero.jpg" alt="" fetchpriority="high">
+<section class="hero" style="padding:0"><img src="{up}assets/img/hero.jpg" alt="" fetchpriority="high" width="2200" height="1467">
 <div class="wrap"><span class="eyebrow">{t['hero_eye']}</span><h1>{t['hero_h']}</h1><p>{t['hero_p']}</p>
 <div class="ctas"><a class="btn btn-primary" href="{up}{lang}/projects/">{t['hero_b1']} {ARROW}</a><a class="btn btn-ghost" href="#about">{t['hero_b2']}</a></div></div></section>
 <div class="wrap"><div class="stats">{stats}</div></div>
 
 <section id="about"><div class="wrap split">
-<div class="photo-stack"><img src="{up}assets/img/scada-room.jpg" alt="SCADA control room" loading="lazy" width="1400" height="933"><div class="badge"><b>{t['badge'][0]}</b><span>{t['badge'][1]}</span></div></div>
+<div class="photo-stack"><img src="{up}assets/img/scada-room.jpg" alt="{'SCADA control room' if lang=='en' else 'غرفة تحكم SCADA'}" loading="lazy" width="1400" height="933"><div class="badge"><b>{t['badge'][0]}</b><span>{t['badge'][1]}</span></div></div>
 <div><span class="eyebrow">{t['about_eye']}</span><h2 class="title">{t['about_h']}</h2><p class="lead">{t['about_p']}</p><ul class="checks">{lis}</ul>
 <a class="btn btn-outline" href="#services">{t['more_about']} {ARROW}</a></div>
 </div></section>
@@ -312,14 +328,14 @@ def home(lang):
 <div class="grid" style="margin-top:36px">{cards}</div></div></section>
 {chart(lang)}
 
-<section class="band"><img src="{up}assets/img/workshop.jpg" alt="" loading="lazy"><div class="wrap band-grid">
+<section class="band"><img src="{up}assets/img/workshop.jpg" alt="" loading="lazy" width="1400" height="1050"><div class="wrap band-grid">
 <div><span class="eyebrow" style="color:#7CC4FF">{t['band_eye']}</span><h2 class="title">{t['band_h']}</h2><p class="lead" style="color:#DCE8FF">{t['band_p']}</p></div>
 <div class="feat">{feats}</div></div></section>
 
 <section class="pale"><div class="wrap">
 <div class="partners"><img src="{up}assets/img/schneider-alliance-certified-logo.png" alt="Schneider Electric Alliance Certified Industrial Automation System Integrator" width="163" height="130" loading="lazy"><div><h3>{t['part_h']}</h3><p>{t['part_p']}</p></div></div>
 <div style="margin-top:80px;text-align:center"><span class="eyebrow">{t['cli_eye']}</span><h2 class="title">{t['cli_h']}</h2></div>
-<div class="logos"><div class="row">{lrow}{lrow}</div></div>
+<div class="logos"><div class="row">{lrow}{lrow2}</div></div>
 </div></section>
 
 <section style="padding-bottom:0"><div class="wrap"><div class="cta"><h2>{t['cta_h']}</h2><a class="btn" href="mailto:{ST['email']}">{t['cta_b']} {ARROW}</a></div></div></section>
@@ -328,7 +344,7 @@ def home(lang):
 
 def projects(lang):
     t = T[lang]; up = '../../'
-    secbtn = ''.join(f'''<button class="sec-btn" data-s="{s}"><span class="ic">{ICON[s]}</span><span><b>{t['sec'][s][0]}</b><small>{count(sum(1 for o in P if o['sec']==s), lang)} · {t['sec'][s][1]}</small></span></button>''' for s in SECTIONS)
+    secbtn = ''.join(f'''<button class="sec-btn" type="button" aria-pressed="false" data-s="{s}"><span class="ic">{ICON[s]}</span><span><b>{t['sec'][s][0]}</b><small>{count(sum(1 for o in P if o['sec']==s), lang)} · {t['sec'][s][1]}</small></span></button>''' for s in SECTIONS)
     groups = ''
     for s in SECTIONS:
         for ty in TYPES:
@@ -336,19 +352,19 @@ def projects(lang):
             if not items: continue
             groups += f'''<div class="group" data-s="{s}" data-t="{ty}" id="{s}-{ty}"><div class="subhead"><h2>{t['typ'][ty]}</h2><span class="cnt">{count(len(items), lang)}</span></div>
 <div class="grid">{''.join(card(o, lang, up) for o in items)}</div></div>'''
-    chips = f'<button class="chip on" data-t="*">{t["all_types"]}</button>' + ''.join(f'<button class="chip" data-t="{ty}">{t["typ"][ty]} <i></i></button>' for ty in TYPES)
+    chips = f'<button class="chip on" type="button" aria-pressed="true" data-t="*">{t["all_types"]}</button>' + ''.join(f'<button class="chip" type="button" aria-pressed="false" data-t="{ty}">{t["typ"][ty]} <i></i></button>' for ty in TYPES)
     yrs = sorted({o['year'] for o in P if o['year']}, reverse=True)
     govs = sorted({o['gov'] for o in P if o['gov'] in GOV}, key=lambda k: gname(k, lang))
     ysel = f'<select class="fsel" data-f="y" aria-label="{t["d_year"]}"><option value="">{t["all_years"]}</option>' + ''.join(f'<option value="{y}">{y}</option>' for y in yrs) + '</select>'
     gsel = f'<select class="fsel" data-f="g" aria-label="{t["d_gov"]}"><option value="">{t["all_govs"]}</option>' + ''.join(f'<option value="{k}">{gname(k, lang)}</option>' for k in govs) + '</select>'
     body = f"""
-<div class="phero"><img src="{up}assets/img/engineer-plant.jpg" alt=""><div class="wrap" style="padding-bottom:40px">
+<div class="phero"><img src="{up}assets/img/engineer-plant.jpg" alt="" width="1400" height="933"><div class="wrap" style="padding-bottom:40px">
 <div class="crumb"><a href="{up}{lang}/">{t['home']}</a> / {t['proj_title']}</div><h1>{t['proj_title']}</h1><p class="lead" style="color:#C9D4EA;margin-top:10px">{t['proj_lead']}</p></div></div>
 <section style="padding-top:0"><div class="wrap">
 <div class="sections">{secbtn}</div>
 <div class="subs">{chips}</div>
-<div class="filters">{gsel}{ysel}<div class="search"><input type="search" placeholder="{t['search']}" aria-label="{t['search']}"></div></div>
-<div id="groups">{groups}</div><div class="empty">{t['empty']}</div>
+<div class="filters">{gsel}{ysel}<div class="search"><input type="search" name="q" autocomplete="off" placeholder="{t['search']}" aria-label="{t['search']}"></div></div>
+<div id="groups">{groups}</div><div class="empty">{t['empty']}</div><p class="sr" id="res" aria-live="polite"></p>
 </div></section>
 <script>
 (function(){{
@@ -358,9 +374,9 @@ def projects(lang):
      ys=document.querySelector('.fsel[data-f=y]'),gs=document.querySelector('.fsel[data-f=g]');
  function hit(c){{return (!q||c.dataset.q.indexOf(q)>-1)&&(!Y||c.dataset.y===Y)&&(!G||c.dataset.g===G)}}
  function apply(push){{
-  secs.forEach(function(b){{b.classList.toggle('on',b.dataset.s===S)}});
+  secs.forEach(function(b){{var on=b.dataset.s===S;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)}});
   ys.value=Y;gs.value=G;
-  chips.forEach(function(c){{c.classList.toggle('on',c.dataset.t===Ty);
+  chips.forEach(function(c){{var on=c.dataset.t===Ty;c.classList.toggle('on',on);c.setAttribute('aria-pressed',on);
     if(c.dataset.t!=='*'){{var n=[].filter.call(document.querySelectorAll('.group[data-s="'+S+'"][data-t="'+c.dataset.t+'"] .card'),hit).length;c.style.display=n?'':'none';c.querySelector('i').textContent=n}}}});
   var shown=0;
   groups.forEach(function(g){{
@@ -369,14 +385,16 @@ def projects(lang):
     g.querySelector('.cnt').textContent=cnt(n);g.style.display=ok&&n?'':'none';if(ok)shown+=n;
   }});
   document.querySelector('.empty').style.display=shown?'none':'block';
-  if(push)history.replaceState(null,'','#'+S+'/'+(Ty==='*'?'all':Ty)+(Y?'/'+Y:'')+(G?'/'+G:''));
+  if(push)document.getElementById('res').textContent=shown?cnt(shown):document.querySelector('.empty').textContent;
+  if(push)history.replaceState(null,'',location.pathname+(q?'?q='+encodeURIComponent(q):'')+'#'+S+'/'+(Ty==='*'?'all':Ty)+(Y?'/'+Y:'')+(G?'/'+G:''));
  }}
  function fromHash(){{var h=location.hash.slice(1).split('/');if(h[0]==='automation'||h[0]==='electromechanical')S=h[0];Ty=['wwtp','wtp','lifting'].indexOf(h[1])>-1?h[1]:'*';Y='';G='';
    h.slice(2).forEach(function(x){{if(/^\d{{4}}$/.test(x))Y=x;else if(gs.querySelector('option[value="'+x+'"]'))G=x}});apply(false)}}
  secs.forEach(function(b){{b.onclick=function(){{S=b.dataset.s;Ty='*';apply(true)}}}});
  chips.forEach(function(c){{c.onclick=function(){{Ty=c.dataset.t;apply(true)}}}});
  ys.onchange=function(){{Y=ys.value;apply(true)}};gs.onchange=function(){{G=gs.value;apply(true)}};
- inp.oninput=function(){{q=inp.value.trim().toLowerCase();apply(false)}};
+ inp.oninput=function(){{q=inp.value.trim().toLowerCase();apply(true)}};
+ var q0=new URLSearchParams(location.search).get('q');if(q0){{inp.value=q0;q=q0.trim().toLowerCase()}}
  window.addEventListener('hashchange',fromHash);fromHash();
 }})();
 </script>"""
@@ -389,7 +407,7 @@ def detail(o, lang):
     rel = [x for x in P if x['sec'] == o['sec'] and x['type'] == o['type'] and x['slug'] != o['slug']][:3]
     relh = ''.join(card(x, lang, up) for x in rel)
     body = f'''
-<div class="phero"><img src="{up}{o['img']}" alt=""><div class="wrap">
+<div class="phero"><img src="{up}{o['img']}" alt="" width="720" height="576"><div class="wrap">
 <div class="crumb"><a href="{up}{lang}/">{t['home']}</a> / <a href="{up}{lang}/projects/">{t['proj_title']}</a> / <a href="{up}{lang}/projects/#{o['sec']}/{o['type']}">{t['typ'][o['type']]}</a></div>
 <h1 style="font-size:clamp(26px,3.4vw,42px);text-transform:none;max-width:900px">{e(title)}</h1></div></div>
 <section style="padding-top:60px"><div class="wrap detail">
@@ -414,7 +432,7 @@ def photo(src, dst, w):
 
 def gallery(o, up, title):
     if not o['gal']: return ''
-    imgs = ''.join(f'<a href="{up}{g}" target="_blank"><img src="{up}{g}" alt="{e(title)}" loading="lazy"></a>' for g in o['gal'])
+    imgs = ''.join(f'<a href="{up}{g}" target="_blank"><img src="{up}{g}" alt="{e(title)}" loading="lazy" width="1600" height="1200"></a>' for g in o['gal'])
     return f'<div class="gallery">{imgs}</div>'
 
 def main():
@@ -432,7 +450,7 @@ def main():
         (d / 'index.html').write_text(projects(lang), encoding='utf-8')
         for o in P:
             (d / f"{o['slug']}.html").write_text(detail(o, lang), encoding='utf-8')
-    (OUT / 'index.html').write_text('<!doctype html><meta charset="utf-8"><title>RMG</title><script>location.replace((navigator.language||"").slice(0,2)==="ar"?"ar/":"en/")</script><a href="en/">English</a> · <a href="ar/">العربية</a>', encoding='utf-8')
+    (OUT / 'index.html').write_text('<!doctype html><meta charset="utf-8"><title>RMG</title><script>location.replace(((navigator.languages||[navigator.language||""])[0]||"").slice(0,2)==="ar"?"ar/":"en/")</script><a href="en/">English</a> · <a href="ar/">العربية</a>', encoding='utf-8')
     urls = [''] + ['projects/'] + [f"projects/{o['slug']}.html" for o in P]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">']
     for u in urls:
