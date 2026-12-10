@@ -13,6 +13,8 @@ ROOT = Path(__file__).parent
 OUT = ROOT / 'site'
 # PREVIEW=1 (trial copy on GitHub Pages): hide from search engines so it doesn't compete with the live site
 PREVIEW = os.environ.get('PREVIEW') == '1'
+# Where the site is served, for social preview images (og:image). Set SITE_URL in deploy.yml while on the trial address.
+SITE_URL = os.environ.get('SITE_URL', 'https://rmg-eg.com').rstrip('/')
 ST = yaml.safe_load(open(ROOT / 'content/settings.yml', encoding='utf-8'))
 import hashlib as _h
 CSSV = _h.md5((ROOT / 'assets/css/site.css').read_bytes()).hexdigest()[:8]  # cache-buster
@@ -203,7 +205,7 @@ def page(lang, path, title, desc, body, active, alt_path, depth, og_img='assets/
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="en" href="{hl['en']}"><link rel="alternate" hreflang="ar" href="{hl['ar']}"><link rel="alternate" hreflang="x-default" href="{hl['en']}">
 <meta property="og:type" content="website"><meta property="og:title" content="{e(title)}"><meta property="og:description" content="{e(desc)}">
-<meta property="og:url" content="{canon}"><meta property="og:image" content="https://rmg-eg.com/{og_img}"><meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="{SITE_URL}/{lang}/{path}"><meta property="og:image" content="{SITE_URL}/{og_img}"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{up}assets/img/rmg-logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family={t['font']}&display=swap" rel="stylesheet">
@@ -216,7 +218,8 @@ def page(lang, path, title, desc, body, active, alt_path, depth, og_img='assets/
 <a class="logo" href="{up}{lang}/"><img src="{up}assets/img/rmg-logo.svg" alt="{e(t['brand'])}" width="110" height="52"></a>
 <nav class="menu" id="menu">{nav}</nav>
 <div class="nav-end"><a class="lang" href="{up}{t['other']}/{alt_path}" hreflang="{t['other']}">{t['other_label']}</a>
-<a class="btn btn-primary" href="{up}{lang}/#contact" style="padding:10px 20px;font-size:14px">{t['cta_nav']}</a>
+<a class="btn btn-primary" href="{up}{lang}/#quote" style="padding:10px 20px;font-size:14px">{t['cta_nav']}</a>
+<a class="call" href="tel:{tel(ST['phone_1'])}" aria-label="{'Call us' if lang=='en' else 'اتصل بنا'}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></a>
 <button class="burger" type="button" aria-label="{'Menu' if lang=='en' else 'القائمة'}" aria-controls="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('menu').classList.toggle('open'))"><span></span><span></span><span></span></button></div>
 </div></header>
 <main id="main" tabindex="-1">
@@ -244,7 +247,7 @@ def footer(lang, up):
 <li><a href="tel:{tel(ST['phone_1'])}" dir="ltr">{ST['phone_1']}</a></li><li><a href="tel:{tel(ST['phone_2'])}" dir="ltr">{ST['phone_2']}</a></li>
 <li>{t['hours']}</li>{f'<li><a href="{ST["linkedin"]}" rel="noopener">LinkedIn</a></li>' if ST.get('linkedin') else ''}</ul></div>
 </div>
-<div class="copy"><span>© 2026 {t['brand']}. {t['rights']}</span><span>rmg-eg.com</span></div>
+<div class="copy"><span>© 2026 {t['brand']}. {t['rights']}</span></div>
 </div></footer>'''
 
 CAPACITY = re.compile(r'm³|م³|l/s|ل/ث|/day|/يوم', re.I)
@@ -296,6 +299,57 @@ def chart(lang):
 <script>(function(){{var c=document.querySelector('.chart');if(!('IntersectionObserver' in window)){{c.classList.add('in');return}}
 new IntersectionObserver(function(e,o){{if(e[0].isIntersecting){{c.classList.add('in');o.disconnect()}}}},{{threshold:.3}}).observe(c)}})();</script>"""
 
+
+FORM_TO = ST['email']  # FormSubmit forwards submissions here; the first one sends an activation email
+Q = {
+ 'en': dict(eye='Request a quote', h='Tell us about your project', p='Send the scope and our engineers will reply within one working day. For drawings or tender documents, email them to {mail}.',
+            name='Full name', company='Company', phone='Phone', email='Email', kind='Project type', msg='Scope of work',
+            kinds=['Wastewater treatment plant', 'Water treatment plant', 'Pumping station', 'Automation / SCADA', 'Electromechanical works', 'Other'],
+            choose='Choose…', ph_msg='e.g. 3 lifting stations, MCP + SCADA, Giza…', send='Send request', sending='Sending…',
+            ok='Thank you. Your request has reached us and an engineer will contact you soon.',
+            err='We couldn’t send your request. Please try again, or email us at {mail}.', req='Required',
+            call='Prefer to talk?', subj='New quote request from the RMG website'),
+ 'ar': dict(eye='اطلب عرض سعر', h='احكِ لنا عن مشروعك', p='أرسل نطاق العمل وسيرد عليك مهندسونا خلال يوم عمل. لإرسال الرسومات أو كراسة الشروط، أرسلها إلى {mail}.',
+            name='الاسم بالكامل', company='الشركة', phone='رقم الهاتف', email='البريد الإلكتروني', kind='نوع المشروع', msg='نطاق العمل',
+            kinds=['محطة معالجة صرف صحي', 'محطة تنقية مياه', 'محطة رفع', 'أتمتة / SCADA', 'أعمال كهروميكانيكية', 'أخرى'],
+            choose='اختر…', ph_msg='مثال: 3 محطات رفع، لوحات MCP ونظام SCADA، الجيزة…', send='أرسل الطلب', sending='جارٍ الإرسال…',
+            ok='شكرًا لك. وصلنا طلبك وسيتواصل معك أحد مهندسينا قريبًا.',
+            err='تعذّر إرسال الطلب. حاول مرة أخرى، أو راسلنا على {mail}.', req='مطلوب',
+            call='تفضّل الاتصال؟', subj='طلب عرض سعر جديد من موقع RMG'),
+}
+
+def quote(lang):
+    q = Q[lang]; t = T[lang]; mail = ST['email']
+    ml = f'<a href="mailto:{mail}" dir="ltr">{mail}</a>'
+    opts = ''.join(f'<option>{k}</option>' for k in q['kinds'])
+    def fld(n, lbl, typ='text', ac='', req=True, extra=''):
+        star = f' <span class="req" aria-hidden="true">*</span>' if req else ''
+        return (f'<label class="fld"><span>{lbl}{star}</span><input name="{n}" type="{typ}" autocomplete="{ac}" '
+                f'{"required" if req else ""} {extra}></label>')
+    return f"""<section id="quote" class="quote-sec"><div class="wrap quote">
+<div class="q-info"><span class="eyebrow">{q['eye']}</span><h2 class="title">{q['h']}</h2><p class="lead">{q['p'].format(mail=ml)}</p>
+<div class="q-call"><b>{q['call']}</b><a href="tel:{tel(ST['phone_1'])}" dir="ltr">{ST['phone_1']}</a><a href="tel:{tel(ST['phone_2'])}" dir="ltr">{ST['phone_2']}</a><span>{t['hours']}</span></div></div>
+<form class="q-form" action="https://formsubmit.co/{mail}" method="POST" data-ajax="https://formsubmit.co/ajax/{mail}" novalidate>
+<input type="hidden" name="_subject" value="{q['subj']}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+<div class="row2">{fld('name', q['name'], ac='name')}{fld('company', q['company'], ac='organization', req=False)}</div>
+<div class="row2">{fld('phone', q['phone'], 'tel', 'tel', extra='inputmode="tel" dir="ltr"')}{fld('email', q['email'], 'email', 'email', req=False, extra='spellcheck="false" dir="ltr"')}</div>
+<label class="fld"><span>{q['kind']}</span><select name="project_type"><option value="">{q['choose']}</option>{opts}</select></label>
+<label class="fld"><span>{q['msg']} <span class="req" aria-hidden="true">*</span></span><textarea name="message" rows="4" required placeholder="{q['ph_msg']}"></textarea></label>
+<button class="btn btn-primary" type="submit">{q['send']} {ARROW}</button>
+<p class="q-status" role="status" aria-live="polite"></p>
+</form></div></section>
+<script>(function(){{var f=document.querySelector('.q-form'),b=f.querySelector('button'),st=f.querySelector('.q-status'),lbl=b.innerHTML;
+f.addEventListener('submit',function(ev){{ev.preventDefault();st.className='q-status';st.textContent='';
+ var bad=[].filter.call(f.querySelectorAll('[required]'),function(i){{var v=!i.value.trim();i.setAttribute('aria-invalid',v);return v}});
+ if(bad.length){{bad[0].focus();st.className='q-status err';st.textContent={json.dumps(q['req'])}+': '+bad.map(function(i){{return i.closest('label').querySelector('span').firstChild.textContent.trim()}}).join('، ');return}}
+ b.disabled=true;b.textContent={json.dumps(q['sending'])};
+ fetch(f.dataset.ajax,{{method:'POST',body:new FormData(f),headers:{{Accept:'application/json'}}}}).then(function(r){{return r.json()}})
+ .then(function(d){{if(String(d.success)!=='true')throw 0;f.reset();st.className='q-status ok';st.textContent={json.dumps(q['ok'])}}})
+ .catch(function(){{st.className='q-status err';st.innerHTML={json.dumps(q['err'].format(mail=ml))}}})
+ .then(function(){{b.disabled=false;b.innerHTML=lbl}})}});
+f.addEventListener('input',function(ev){{if(ev.target.value.trim())ev.target.removeAttribute('aria-invalid')}})}})();</script>"""
+
 def home(lang):
     t = T[lang]; up = '../'
     n = len(P)
@@ -308,7 +362,7 @@ def home(lang):
     lrow = ''.join(f'<img src="{up}assets/clients/{f}" alt="{e(CLIENTS.get(f.rsplit(".", 1)[0], ""))}" loading="lazy" width="130" height="130">' for f in logos)
     lrow2 = ''.join(f'<img src="{up}assets/clients/{f}" alt="" aria-hidden="true" loading="lazy" width="130" height="130">' for f in logos)
     body = f'''
-<section class="hero" style="padding:0"><img src="{up}assets/img/hero.jpg" alt="" fetchpriority="high" width="2200" height="1467">
+<section class="hero" style="padding:0"><img src="{up}assets/img/hero.jpg" srcset="{up}assets/img/hero-800.jpg 800w, {up}assets/img/hero-1400.jpg 1400w, {up}assets/img/hero.jpg 2200w" sizes="100vw" alt="" fetchpriority="high" width="2200" height="1467">
 <div class="wrap"><span class="eyebrow">{t['hero_eye']}</span><h1>{t['hero_h']}</h1><p>{t['hero_p']}</p>
 <div class="ctas"><a class="btn btn-primary" href="{up}{lang}/projects/">{t['hero_b1']} {ARROW}</a><a class="btn btn-ghost" href="#about">{t['hero_b2']}</a></div></div></section>
 <div class="wrap"><div class="stats">{stats}</div></div>
@@ -338,7 +392,7 @@ def home(lang):
 <div class="logos"><div class="row">{lrow}{lrow2}</div></div>
 </div></section>
 
-<section style="padding-bottom:0"><div class="wrap"><div class="cta"><h2>{t['cta_h']}</h2><a class="btn" href="mailto:{ST['email']}">{t['cta_b']} {ARROW}</a></div></div></section>
+{quote(lang)}
 '''
     return page(lang, '', t['title_home'], t['desc_home'], body, 'home', '', 1)
 
@@ -414,7 +468,7 @@ def detail(o, lang):
 <div><img class="cover" src="{up}{o['img']}" alt="{e(title)}" width="720" height="576"><div class="rich" style="margin-top:36px">{rich}</div>{gallery(o, up, title)}</div>
 <aside class="side">
 <div class="box"><ul class="facts"><li>{t['d_section']}: <b>{t['sec'][o['sec']][0]}</b></li><li>{t['d_type']}: <b>{t['typ'][o['type']]}</b></li>{f"<li>{t['d_gov']}: <b>{gname(o['gov'], lang)}</b></li>" if o['gov'] in GOV else ''}{f"<li>{t['d_year']}: <b>{o['year']}</b></li>" if o['year'] else ''}</ul></div>
-<div class="box" style="background:var(--blue);color:#fff"><h4 style="color:#fff;font-size:20px">{t['d_quote']}</h4><p style="color:#DCE8FF;font-size:15px;margin-bottom:18px">{t['d_quote_p']}</p><a class="btn" style="background:#fff;color:var(--blue)" href="mailto:{ST['email']}">{t['cta_b']} {ARROW}</a></div>
+<div class="box" style="background:var(--blue);color:#fff"><h4 style="color:#fff;font-size:20px">{t['d_quote']}</h4><p style="color:#DCE8FF;font-size:15px;margin-bottom:18px">{t['d_quote_p']}</p><a class="btn" style="background:#fff;color:var(--blue)" href="{up}{lang}/#quote">{t['cta_b']} {ARROW}</a></div>
 <a class="btn btn-outline" href="{up}{lang}/projects/#{o['sec']}/{o['type']}">{t['back']}</a>
 </aside></div></section>
 {f'<section class="pale"><div class="wrap"><h2 class="title" style="font-size:28px">{t["related"]}</h2><div class="grid" style="margin-top:28px">{relh}</div></div></section>' if rel else ''}'''
@@ -439,6 +493,8 @@ def main():
     if OUT.exists(): shutil.rmtree(OUT)
     (OUT).mkdir()
     shutil.copytree(ROOT / 'assets', OUT / 'assets', ignore=shutil.ignore_patterns('uploads'))
+    for w in (800, 1400):  # smaller hero for phones and laptops
+        photo('assets/img/hero.jpg', OUT / f'assets/img/hero-{w}.jpg', w)
     (OUT / 'assets/p').mkdir()
     for o in P:
         photo(o['cover'], OUT / o['img'], 900)
