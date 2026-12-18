@@ -307,14 +307,14 @@ Q = {
             kinds=['Wastewater treatment plant', 'Water treatment plant', 'Pumping station', 'Automation / SCADA', 'Electromechanical works', 'Other'],
             choose='Choose…', ph_msg='e.g. 3 lifting stations, MCP + SCADA, Giza…', send='Send request', sending='Sending…',
             ok='Thank you. Your request has reached us and an engineer will contact you soon.',
-            err='We couldn’t send your request. Please try again, or email us at {mail}.', req='Required',
+            err='We couldn’t send your request online. Send it by email instead: your details are already filled in.', mailbtn='Email the request', req='Required',
             call='Prefer to talk?', subj='New quote request from the RMG website'),
  'ar': dict(eye='اطلب عرض سعر', h='احكِ لنا عن مشروعك', p='أرسل نطاق العمل وسيرد عليك مهندسونا خلال يوم عمل. لإرسال الرسومات أو كراسة الشروط، أرسلها إلى {mail}.',
             name='الاسم بالكامل', company='الشركة', phone='رقم الهاتف', email='البريد الإلكتروني', kind='نوع المشروع', msg='نطاق العمل',
             kinds=['محطة معالجة صرف صحي', 'محطة تنقية مياه', 'محطة رفع', 'أتمتة / SCADA', 'أعمال كهروميكانيكية', 'أخرى'],
             choose='اختر…', ph_msg='مثال: 3 محطات رفع، لوحات MCP ونظام SCADA، الجيزة…', send='أرسل الطلب', sending='جارٍ الإرسال…',
             ok='شكرًا لك. وصلنا طلبك وسيتواصل معك أحد مهندسينا قريبًا.',
-            err='تعذّر إرسال الطلب. حاول مرة أخرى، أو راسلنا على {mail}.', req='مطلوب',
+            err='تعذّر إرسال الطلب من الموقع. أرسله بالبريد الإلكتروني بدلًا من ذلك، وبياناتك مكتوبة فيه جاهزة.', mailbtn='أرسل الطلب بالبريد', req='مطلوب',
             call='تفضّل الاتصال؟', subj='طلب عرض سعر جديد من موقع RMG'),
 }
 
@@ -344,9 +344,13 @@ f.addEventListener('submit',function(ev){{ev.preventDefault();st.className='q-st
  var bad=[].filter.call(f.querySelectorAll('[required]'),function(i){{var v=!i.value.trim();i.setAttribute('aria-invalid',v);return v}});
  if(bad.length){{bad[0].focus();st.className='q-status err';st.textContent={json.dumps(q['req'])}+': '+bad.map(function(i){{return i.closest('label').querySelector('span').firstChild.textContent.trim()}}).join('، ');return}}
  b.disabled=true;b.textContent={json.dumps(q['sending'])};
- fetch(f.dataset.ajax,{{method:'POST',body:new FormData(f),headers:{{Accept:'application/json'}}}}).then(function(r){{return r.json()}})
+ var ac=window.AbortController?new AbortController():null,tm=setTimeout(function(){{if(ac)ac.abort()}},20000);
+ fetch(f.dataset.ajax,{{method:'POST',body:new FormData(f),headers:{{Accept:'application/json'}},signal:ac?ac.signal:undefined}}).then(function(r){{clearTimeout(tm);return r.json()}})
  .then(function(d){{if(String(d.success)!=='true')throw 0;f.reset();st.className='q-status ok';st.textContent={json.dumps(q['ok'])}}})
- .catch(function(){{st.className='q-status err';st.innerHTML={json.dumps(q['err'].format(mail=ml))}}})
+ .catch(function(){{clearTimeout(tm);st.className='q-status err';
+  var body=[].map.call(f.querySelectorAll('.fld'),function(l){{var i=l.querySelector('input,select,textarea');return i&&i.value.trim()?l.querySelector('span').firstChild.textContent.trim()+': '+i.value.trim():''}}).filter(Boolean).join('\\n');
+  var a=document.createElement('a');a.className='btn btn-outline q-mail';a.href='mailto:'+{json.dumps(mail)}+'?subject='+encodeURIComponent(f._subject.value)+'&body='+encodeURIComponent(body);a.textContent={json.dumps(q['mailbtn'])};
+  st.textContent={json.dumps(q['err'])};st.appendChild(document.createElement('br'));st.appendChild(a)}})
  .then(function(){{b.disabled=false;b.innerHTML=lbl}})}});
 f.addEventListener('input',function(ev){{if(ev.target.value.trim())ev.target.removeAttribute('aria-invalid')}})}})();</script>"""
 

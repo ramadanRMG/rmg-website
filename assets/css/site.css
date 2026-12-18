@@ -301,3 +301,4 @@ html[dir=rtl] .fld input[dir=ltr]{text-align:right}
 @media (max-width:980px){.quote{grid-template-columns:1fr;gap:32px}}
 @media (max-width:640px){.call{display:grid}.row2{grid-template-columns:1fr}.q-form{padding:22px}.quote-sec{padding-bottom:70px}}
 main:has(.quote-sec) + footer{margin-top:0}
+.q-status .q-mail{margin-top:12px;text-decoration:none;font-size:15px}
