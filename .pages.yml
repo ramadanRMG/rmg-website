@@ -147,3 +147,4 @@ content:
       - { name: hours_ar, label: مواعيد العمل (عربي), type: string }
       - { name: hours_en, label: Working hours (English), type: string }
       - { name: linkedin, label: رابط صفحة LinkedIn للشركة, type: string }
+      - { name: web3forms_key, label: مفتاح Web3Forms لفورم طلب عرض السعر, type: string, description: الصق هنا المفتاح اللي وصل على info@rmg-eg.com من web3forms.com. لو فاضي، الفورم بيستخدم FormSubmit. }

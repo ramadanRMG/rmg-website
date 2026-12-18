@@ -300,7 +300,8 @@ def chart(lang):
 new IntersectionObserver(function(e,o){{if(e[0].isIntersecting){{c.classList.add('in');o.disconnect()}}}},{{threshold:.3}}).observe(c)}})();</script>"""
 
 
-FORM_TO = ST['email']  # FormSubmit forwards submissions here; the first one sends an activation email
+# Quote form backend: Web3Forms when an access key is set in settings (dashboard), else FormSubmit to the company email.
+W3F_KEY = str(ST.get('web3forms_key') or '').strip()
 Q = {
  'en': dict(eye='Request a quote', h='Tell us about your project', p='Send the scope and our engineers will reply within one working day. For drawings or tender documents, email them to {mail}.',
             name='Full name', company='Company', phone='Phone', email='Email', kind='Project type', msg='Scope of work',
@@ -322,6 +323,14 @@ def quote(lang):
     q = Q[lang]; t = T[lang]; mail = ST['email']
     ml = f'<a href="mailto:{mail}" dir="ltr">{mail}</a>'
     opts = ''.join(f'<option>{k}</option>' for k in q['kinds'])
+    if W3F_KEY:
+        backend = (f'<form class="q-form" action="https://api.web3forms.com/submit" method="POST" data-ajax="https://api.web3forms.com/submit" novalidate>'
+                   f'<input type="hidden" name="access_key" value="{e(W3F_KEY)}"><input type="hidden" name="subject" value="{q["subj"]}">'
+                   f'<input type="hidden" name="from_name" value="RMG website"><input type="checkbox" name="botcheck" tabindex="-1" class="hp" aria-hidden="true">')
+    else:
+        backend = (f'<form class="q-form" action="https://formsubmit.co/{mail}" method="POST" data-ajax="https://formsubmit.co/ajax/{mail}" novalidate>'
+                   f'<input type="hidden" name="_subject" value="{q["subj"]}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">'
+                   f'<input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">')
     def fld(n, lbl, typ='text', ac='', req=True, extra=''):
         star = f' <span class="req" aria-hidden="true">*</span>' if req else ''
         return (f'<label class="fld"><span>{lbl}{star}</span><input name="{n}" type="{typ}" autocomplete="{ac}" '
@@ -329,9 +338,7 @@ def quote(lang):
     return f"""<section id="quote" class="quote-sec"><div class="wrap quote">
 <div class="q-info"><span class="eyebrow">{q['eye']}</span><h2 class="title">{q['h']}</h2><p class="lead">{q['p'].format(mail=ml)}</p>
 <div class="q-call"><b>{q['call']}</b><a href="tel:{tel(ST['phone_1'])}" dir="ltr">{ST['phone_1']}</a><a href="tel:{tel(ST['phone_2'])}" dir="ltr">{ST['phone_2']}</a><span>{t['hours']}</span></div></div>
-<form class="q-form" action="https://formsubmit.co/{mail}" method="POST" data-ajax="https://formsubmit.co/ajax/{mail}" novalidate>
-<input type="hidden" name="_subject" value="{q['subj']}"><input type="hidden" name="_template" value="table"><input type="hidden" name="_captcha" value="false">
-<input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+{backend}
 <div class="row2">{fld('name', q['name'], ac='name')}{fld('company', q['company'], ac='organization', req=False)}</div>
 <div class="row2">{fld('phone', q['phone'], 'tel', 'tel', extra='inputmode="tel" dir="ltr"')}{fld('email', q['email'], 'email', 'email', req=False, extra='spellcheck="false" dir="ltr"')}</div>
 <label class="fld"><span>{q['kind']}</span><select name="project_type"><option value="">{q['choose']}</option>{opts}</select></label>
@@ -349,7 +356,7 @@ f.addEventListener('submit',function(ev){{ev.preventDefault();st.className='q-st
  .then(function(d){{if(String(d.success)!=='true')throw 0;f.reset();st.className='q-status ok';st.textContent={json.dumps(q['ok'])}}})
  .catch(function(){{clearTimeout(tm);st.className='q-status err';
   var body=[].map.call(f.querySelectorAll('.fld'),function(l){{var i=l.querySelector('input,select,textarea');return i&&i.value.trim()?l.querySelector('span').firstChild.textContent.trim()+': '+i.value.trim():''}}).filter(Boolean).join('\\n');
-  var a=document.createElement('a');a.className='btn btn-outline q-mail';a.href='mailto:'+{json.dumps(mail)}+'?subject='+encodeURIComponent(f._subject.value)+'&body='+encodeURIComponent(body);a.textContent={json.dumps(q['mailbtn'])};
+  var a=document.createElement('a');a.className='btn btn-outline q-mail';a.href='mailto:'+{json.dumps(mail)}+'?subject='+encodeURIComponent(f.querySelector('[name=subject],[name=_subject]').value)+'&body='+encodeURIComponent(body);a.textContent={json.dumps(q['mailbtn'])};
   st.textContent={json.dumps(q['err'])};st.appendChild(document.createElement('br'));st.appendChild(a)}})
  .then(function(){{b.disabled=false;b.innerHTML=lbl}})}});
 f.addEventListener('input',function(ev){{if(ev.target.value.trim())ev.target.removeAttribute('aria-invalid')}})}})();</script>"""
